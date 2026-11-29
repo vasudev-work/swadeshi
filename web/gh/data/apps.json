@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-28T11:46:16Z",
+ "generated": "2026-11-29T11:58:06Z",
  "source": "GitHub Releases",
- "count": 195,
+ "count": 193,
  "apps": [
   {
    "name": "Bruno",
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48624,
+   "stars": 48632,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 5998,
+   "stars": 6002,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 347,
+   "stars": 348,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -517,7 +517,7 @@
    ],
    "updated": "2026-10-12",
    "license": "AGPL-3.0",
-   "stars": 50,
+   "stars": 51,
    "language": "HTML",
    "icon": "https://raw.githubusercontent.com/xanb-ship-it/RezeDesign-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -914,37 +914,37 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.151",
+   "version": "v1.0.152",
    "platforms": [
     "android"
    ],
    "file_size": 18515820,
    "size_human": "17.7 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.151",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.151/BansifyBrowser-v1.0.151-Debug.apk",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.152",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.152/BansifyBrowser-v1.0.152-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.151-Debug.apk",
+     "name": "BansifyBrowser-v1.0.152-Debug.apk",
      "size": 18515820,
      "size_human": "17.7 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.151/BansifyBrowser-v1.0.151-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.152/BansifyBrowser-v1.0.152-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.151-Debug.apk",
+     "name": "BansifyBrowser-v1.0.152-Debug.apk",
      "size": 18515820,
      "size_human": "17.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.151/BansifyBrowser-v1.0.151-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.152/BansifyBrowser-v1.0.152-Debug.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.151-Release.apk",
+     "name": "BansifyBrowser-v1.0.152-Release.apk",
      "size": 12304372,
      "size_human": "11.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.151/BansifyBrowser-v1.0.151-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.152/BansifyBrowser-v1.0.152-Release.apk"
     }
    ],
    "updated": "2026-11-28",
@@ -4011,89 +4011,6 @@
    "icon": "https://raw.githubusercontent.com/nijatva/nijatva-photos/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
-   "name": "Nijatva Video Player Multiplatform",
-   "description": "Nijatva Video Player - multiplatform (Android, Windows, macOS, Linux, Web) via Compose Multiplatform",
-   "developer": "nijatva",
-   "repo": "nijatva/nijatva-video-player-multiplatform",
-   "repo_url": "https://github.com/nijatva/nijatva-video-player-multiplatform",
-   "version": "v1.0.0",
-   "platforms": [
-    "android",
-    "windows",
-    "macos",
-    "linux"
-   ],
-   "file_size": 23644073,
-   "size_human": "22.5 MB",
-   "release_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/tag/v1.0.0",
-   "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-android.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "nijatva-video-player-android.apk",
-     "size": 23644073,
-     "size_human": "22.5 MB",
-     "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-android.apk"
-    },
-    {
-     "platform": "windows",
-     "name": "nijatva-video-player-windows.msi",
-     "size": 62503387,
-     "size_human": "59.6 MB",
-     "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-windows.msi"
-    },
-    {
-     "platform": "macos",
-     "name": "nijatva-video-player-macos.dmg",
-     "size": 71705598,
-     "size_human": "68.4 MB",
-     "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-macos.dmg"
-    },
-    {
-     "platform": "linux",
-     "name": "nijatva-video-player-linux.deb",
-     "size": 57686342,
-     "size_human": "55.0 MB",
-     "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-linux.deb"
-    }
-   ],
-   "assets": [
-    {
-     "name": "nijatva-video-player-android.apk",
-     "size": 23644073,
-     "size_human": "22.5 MB",
-     "platform": "android",
-     "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-android.apk"
-    },
-    {
-     "name": "nijatva-video-player-windows.msi",
-     "size": 62503387,
-     "size_human": "59.6 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-windows.msi"
-    },
-    {
-     "name": "nijatva-video-player-macos.dmg",
-     "size": 71705598,
-     "size_human": "68.4 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-macos.dmg"
-    },
-    {
-     "name": "nijatva-video-player-linux.deb",
-     "size": 57686342,
-     "size_human": "55.0 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/nijatva/nijatva-video-player-multiplatform/releases/download/v1.0.0/nijatva-video-player-linux.deb"
-    }
-   ],
-   "updated": "2026-11-07",
-   "license": "Apache-2.0",
-   "stars": 1,
-   "language": "Kotlin",
-   "icon": ""
-  },
-  {
    "name": "Nivesh Diary",
    "description": "Privacy-first investment tracker for India — available as a PWA and native Android app.",
    "developer": "curiousnish",
@@ -4386,40 +4303,40 @@
    "developer": "Bansify",
    "repo": "GothwadTech/storeapp",
    "repo_url": "https://github.com/Bansify/storeapp",
-   "version": "v1.0.24",
+   "version": "v1.0.26",
    "platforms": [
     "android"
    ],
-   "file_size": 20744201,
-   "size_human": "19.8 MB",
-   "release_url": "https://github.com/Bansify/storeapp/releases/tag/v1.0.24",
-   "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.24/KiwiStore-v1.0.24-Debug.apk",
+   "file_size": 20946045,
+   "size_human": "20.0 MB",
+   "release_url": "https://github.com/Bansify/storeapp/releases/tag/v1.0.26",
+   "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.26/KiwiStore-v1.0.26-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "KiwiStore-v1.0.24-Debug.apk",
-     "size": 20744201,
-     "size_human": "19.8 MB",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.24/KiwiStore-v1.0.24-Debug.apk"
+     "name": "KiwiStore-v1.0.26-Debug.apk",
+     "size": 20946045,
+     "size_human": "20.0 MB",
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.26/KiwiStore-v1.0.26-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "KiwiStore-v1.0.24-Debug.apk",
-     "size": 20744201,
-     "size_human": "19.8 MB",
+     "name": "KiwiStore-v1.0.26-Debug.apk",
+     "size": 20946045,
+     "size_human": "20.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.24/KiwiStore-v1.0.24-Debug.apk"
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.26/KiwiStore-v1.0.26-Debug.apk"
     },
     {
-     "name": "KiwiStore-v1.0.24-Release.apk",
-     "size": 13959941,
+     "name": "KiwiStore-v1.0.26-Release.apk",
+     "size": 13964037,
      "size_human": "13.3 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.24/KiwiStore-v1.0.24-Release.apk"
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.26/KiwiStore-v1.0.26-Release.apk"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "license": "",
    "stars": 1,
    "language": "Kotlin",
@@ -4462,44 +4379,6 @@
    "stars": 1,
    "language": "Java",
    "icon": "https://raw.githubusercontent.com/vasudev-work/swadeshi-store-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Tally",
-   "description": "Private, offline Android money tracker: accounts, shared bills with friends, itemised receipt PDFs, budgets and on-device expense suggestions. No internet permission.",
-   "developer": "zack005-design",
-   "repo": "zack005-design/Tally",
-   "repo_url": "https://github.com/zack005-design/Tally",
-   "version": "v0.2.7-20261126",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 69796742,
-   "size_human": "66.6 MB",
-   "release_url": "https://github.com/zack005-design/Tally/releases/tag/v0.2.7-20261126",
-   "download_url": "https://github.com/zack005-design/Tally/releases/download/v0.2.7-20261126/tally-0.2.7-debug.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "tally-0.2.7-debug.apk",
-     "size": 69796742,
-     "size_human": "66.6 MB",
-     "download_url": "https://github.com/zack005-design/Tally/releases/download/v0.2.7-20261126/tally-0.2.7-debug.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "tally-0.2.7-debug.apk",
-     "size": 69796742,
-     "size_human": "66.6 MB",
-     "platform": "android",
-     "download_url": "https://github.com/zack005-design/Tally/releases/download/v0.2.7-20261126/tally-0.2.7-debug.apk"
-    }
-   ],
-   "updated": "2026-11-26",
-   "license": "MIT",
-   "stars": 1,
-   "language": "Kotlin",
-   "icon": ""
   },
   {
    "name": "VisionMate V2",
@@ -7207,91 +7086,98 @@
    "developer": "zenithblue-oss",
    "repo": "zenithblue-oss/openbill",
    "repo_url": "https://github.com/zenithblue-oss/openbill",
-   "version": "v1.0.1",
+   "version": "v1.1.0",
    "platforms": [
     "android",
     "windows",
     "linux"
    ],
-   "file_size": 18259325,
-   "size_human": "17.4 MB",
-   "release_url": "https://github.com/zenithblue-oss/openbill/releases/tag/v1.0.1",
-   "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/OpenBill-v1.0.1-android.apk",
+   "file_size": 19939840,
+   "size_human": "19.0 MB",
+   "release_url": "https://github.com/zenithblue-oss/openbill/releases/tag/v1.1.0",
+   "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/OpenBill-v1.1.0-android.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "OpenBill-v1.0.1-android.apk",
-     "size": 18259325,
-     "size_human": "17.4 MB",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/OpenBill-v1.0.1-android.apk"
+     "name": "OpenBill-v1.1.0-android.apk",
+     "size": 19939840,
+     "size_human": "19.0 MB",
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/OpenBill-v1.1.0-android.apk"
     },
     {
      "platform": "windows",
-     "name": "OpenBill-v1.0.1-windows-arm64-setup.exe",
-     "size": 75806720,
-     "size_human": "72.3 MB",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/OpenBill-v1.0.1-windows-arm64-setup.exe"
+     "name": "OpenBill-v1.1.0-windows-arm64-setup.exe",
+     "size": 82109440,
+     "size_human": "78.3 MB",
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/OpenBill-v1.1.0-windows-arm64-setup.exe"
     },
     {
      "platform": "linux",
-     "name": "openbill_1.0.1_arm64.deb",
-     "size": 70728098,
-     "size_human": "67.5 MB",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/openbill_1.0.1_arm64.deb"
+     "name": "openbill_1.1.0_arm64.deb",
+     "size": 76985712,
+     "size_human": "73.4 MB",
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/openbill_1.1.0_arm64.deb"
     }
    ],
    "assets": [
     {
-     "name": "OpenBill-v1.0.1-android.apk",
-     "size": 18259325,
-     "size_human": "17.4 MB",
+     "name": "OpenBill-v1.1.0-android.apk",
+     "size": 19939840,
+     "size_human": "19.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/OpenBill-v1.0.1-android.apk"
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/OpenBill-v1.1.0-android.apk"
     },
     {
-     "name": "OpenBill-v1.0.1-windows-arm64-setup.exe",
-     "size": 75806720,
-     "size_human": "72.3 MB",
+     "name": "OpenBill-v1.1.0-windows-arm64-setup.exe",
+     "size": 82109440,
+     "size_human": "78.3 MB",
      "platform": "windows",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/OpenBill-v1.0.1-windows-arm64-setup.exe"
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/OpenBill-v1.1.0-windows-arm64-setup.exe"
     },
     {
-     "name": "OpenBill-v1.0.1-windows-arm64.msi",
-     "size": 75208003,
-     "size_human": "71.7 MB",
+     "name": "OpenBill-v1.1.0-windows-arm64.msi",
+     "size": 81510628,
+     "size_human": "77.7 MB",
      "platform": "windows",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/OpenBill-v1.0.1-windows-arm64.msi"
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/OpenBill-v1.1.0-windows-arm64.msi"
     },
     {
-     "name": "OpenBill-v1.0.1-windows-x64-setup.exe",
-     "size": 78459904,
-     "size_human": "74.8 MB",
+     "name": "OpenBill-v1.1.0-windows-x64-setup.exe",
+     "size": 84869632,
+     "size_human": "80.9 MB",
      "platform": "windows",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/OpenBill-v1.0.1-windows-x64-setup.exe"
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/OpenBill-v1.1.0-windows-x64-setup.exe"
     },
     {
-     "name": "OpenBill-v1.0.1-windows-x64.msi",
-     "size": 77861768,
-     "size_human": "74.3 MB",
+     "name": "OpenBill-v1.1.0-windows-x64.msi",
+     "size": 84271697,
+     "size_human": "80.4 MB",
      "platform": "windows",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/OpenBill-v1.0.1-windows-x64.msi"
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/OpenBill-v1.1.0-windows-x64.msi"
     },
     {
-     "name": "openbill_1.0.1_arm64.deb",
-     "size": 70728098,
-     "size_human": "67.5 MB",
+     "name": "openbill_1.1.0_arm64.deb",
+     "size": 76985712,
+     "size_human": "73.4 MB",
      "platform": "linux",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/openbill_1.0.1_arm64.deb"
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/openbill_1.1.0_arm64.deb"
     },
     {
-     "name": "openbill_1.0.1_amd64.deb",
-     "size": 71553322,
-     "size_human": "68.2 MB",
+     "name": "openbill_1.1.0_amd64.deb",
+     "size": 77740298,
+     "size_human": "74.1 MB",
      "platform": "linux",
-     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.0.1/openbill_1.0.1_amd64.deb"
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/openbill_1.1.0_amd64.deb"
+    },
+    {
+     "name": "openbill-cli_1.1.0_all.deb",
+     "size": 20855182,
+     "size_human": "19.9 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/zenithblue-oss/openbill/releases/download/v1.1.0/openbill-cli_1.1.0_all.deb"
     }
    ],
-   "updated": "2026-10-27",
+   "updated": "2026-11-29",
    "license": "Apache-2.0",
    "stars": 0,
    "language": "Kotlin",
@@ -7994,33 +7880,33 @@
    "developer": "dharmendra3840",
    "repo": "dharmendra3840/takkar-app",
    "repo_url": "https://github.com/dharmendra3840/takkar-app",
-   "version": "v0.12.0",
+   "version": "v0.12.1",
    "platforms": [
     "android"
    ],
-   "file_size": 7517492,
+   "file_size": 7519362,
    "size_human": "7.2 MB",
-   "release_url": "https://github.com/dharmendra3840/takkar-app/releases/tag/v0.12.0",
-   "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.0/Takkar-beta.apk",
+   "release_url": "https://github.com/dharmendra3840/takkar-app/releases/tag/v0.12.1",
+   "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.1/Takkar-beta.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "Takkar-beta.apk",
-     "size": 7517492,
+     "size": 7519362,
      "size_human": "7.2 MB",
-     "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.0/Takkar-beta.apk"
+     "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.1/Takkar-beta.apk"
     }
    ],
    "assets": [
     {
      "name": "Takkar-beta.apk",
-     "size": 7517492,
+     "size": 7519362,
      "size_human": "7.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.0/Takkar-beta.apk"
+     "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.1/Takkar-beta.apk"
     }
    ],
-   "updated": "2026-11-27",
+   "updated": "2026-11-28",
    "license": "",
    "stars": 0,
    "language": "",
