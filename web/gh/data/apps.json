@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:58:06Z",
+ "generated": "2026-11-30T13:41:37Z",
  "source": "GitHub Releases",
  "count": 193,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48632,
+   "stars": 48654,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6002,
+   "stars": 6010,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -517,7 +517,7 @@
    ],
    "updated": "2026-10-12",
    "license": "AGPL-3.0",
-   "stars": 51,
+   "stars": 52,
    "language": "HTML",
    "icon": "https://raw.githubusercontent.com/xanb-ship-it/RezeDesign-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -560,6 +560,44 @@
    "icon": "https://raw.githubusercontent.com/rezonance-india/app/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
+   "name": "Wikisource Reader",
+   "description": "Read Wikisource offline on Android.",
+   "developer": "cis-india",
+   "repo": "cis-india/Wikisource-Reader",
+   "repo_url": "https://github.com/cis-india/Wikisource-Reader",
+   "version": "v1.5.2",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 27655347,
+   "size_human": "26.4 MB",
+   "release_url": "https://github.com/cis-india/Wikisource-Reader/releases/tag/v1.5.2",
+   "download_url": "https://github.com/cis-india/Wikisource-Reader/releases/download/v1.5.2/Wikisource-Reader-v1.5.2.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "Wikisource-Reader-v1.5.2.apk",
+     "size": 27655347,
+     "size_human": "26.4 MB",
+     "download_url": "https://github.com/cis-india/Wikisource-Reader/releases/download/v1.5.2/Wikisource-Reader-v1.5.2.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "Wikisource-Reader-v1.5.2.apk",
+     "size": 27655347,
+     "size_human": "26.4 MB",
+     "platform": "android",
+     "download_url": "https://github.com/cis-india/Wikisource-Reader/releases/download/v1.5.2/Wikisource-Reader-v1.5.2.apk"
+    }
+   ],
+   "updated": "2026-09-01",
+   "license": "Apache-2.0",
+   "stars": 41,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/cis-india/Wikisource-Reader/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
    "name": "Covid 19 Tracker",
    "description": "This is an Covid-19 tracker especially made for India",
    "developer": "ankithans",
@@ -596,44 +634,6 @@
    "stars": 40,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/ankithans/Covid-19-Tracker/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Wikisource Reader",
-   "description": "Read Wikisource offline on Android.",
-   "developer": "cis-india",
-   "repo": "cis-india/Wikisource-Reader",
-   "repo_url": "https://github.com/cis-india/Wikisource-Reader",
-   "version": "v1.5.2",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 27655347,
-   "size_human": "26.4 MB",
-   "release_url": "https://github.com/cis-india/Wikisource-Reader/releases/tag/v1.5.2",
-   "download_url": "https://github.com/cis-india/Wikisource-Reader/releases/download/v1.5.2/Wikisource-Reader-v1.5.2.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "Wikisource-Reader-v1.5.2.apk",
-     "size": 27655347,
-     "size_human": "26.4 MB",
-     "download_url": "https://github.com/cis-india/Wikisource-Reader/releases/download/v1.5.2/Wikisource-Reader-v1.5.2.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "Wikisource-Reader-v1.5.2.apk",
-     "size": 27655347,
-     "size_human": "26.4 MB",
-     "platform": "android",
-     "download_url": "https://github.com/cis-india/Wikisource-Reader/releases/download/v1.5.2/Wikisource-Reader-v1.5.2.apk"
-    }
-   ],
-   "updated": "2026-09-01",
-   "license": "Apache-2.0",
-   "stars": 40,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/cis-india/Wikisource-Reader/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Manglish",
@@ -914,44 +914,89 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.152",
+   "version": "v1.0.153",
    "platforms": [
     "android"
    ],
-   "file_size": 18515820,
+   "file_size": 18515824,
    "size_human": "17.7 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.152",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.152/BansifyBrowser-v1.0.152-Debug.apk",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.153",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.153/BansifyBrowser-v1.0.153-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.152-Debug.apk",
-     "size": 18515820,
+     "name": "BansifyBrowser-v1.0.153-Debug.apk",
+     "size": 18515824,
      "size_human": "17.7 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.152/BansifyBrowser-v1.0.152-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.153/BansifyBrowser-v1.0.153-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.152-Debug.apk",
-     "size": 18515820,
+     "name": "BansifyBrowser-v1.0.153-Debug.apk",
+     "size": 18515824,
      "size_human": "17.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.152/BansifyBrowser-v1.0.152-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.153/BansifyBrowser-v1.0.153-Debug.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.152-Release.apk",
+     "name": "BansifyBrowser-v1.0.153-Release.apk",
      "size": 12304372,
      "size_human": "11.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.152/BansifyBrowser-v1.0.152-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.153/BansifyBrowser-v1.0.153-Release.apk"
     }
    ],
-   "updated": "2026-11-28",
+   "updated": "2026-11-30",
    "license": "",
    "stars": 12,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+   "name": "Gpay India Accessibility Fix",
+   "description": "No-root Android fix for Google Pay India blocking payments when a legitimate accessibility app (MacroDroid, launchers, etc.) is enabled. Toggles accessibility off while you pay and back on after.",
+   "developer": "gdr1999",
+   "repo": "gdr1999/gpay-india-accessibility-fix",
+   "repo_url": "https://github.com/gdr1999/gpay-india-accessibility-fix",
+   "version": "v1.1",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 30742611,
+   "size_human": "29.3 MB",
+   "release_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/tag/v1.1",
+   "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "GPayReady-v1.1.apk",
+     "size": 30742611,
+     "size_human": "29.3 MB",
+     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "GPayReady-v1.1.apk",
+     "size": 30742611,
+     "size_human": "29.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk"
+    },
+    {
+     "name": "GPayReady.apk",
+     "size": 30742611,
+     "size_human": "29.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady.apk"
+    }
+   ],
+   "updated": "2026-11-07",
+   "license": "MIT",
+   "stars": 12,
+   "language": "Kotlin",
+   "icon": ""
   },
   {
    "name": "MentalHealthApp",
@@ -1028,51 +1073,6 @@
    "stars": 11,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/AseemBhutra/Covid19-Status-Flutter/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Gpay India Accessibility Fix",
-   "description": "No-root Android fix for Google Pay India blocking payments when a legitimate accessibility app (MacroDroid, launchers, etc.) is enabled. Toggles accessibility off while you pay and back on after.",
-   "developer": "gdr1999",
-   "repo": "gdr1999/gpay-india-accessibility-fix",
-   "repo_url": "https://github.com/gdr1999/gpay-india-accessibility-fix",
-   "version": "v1.1",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 30742611,
-   "size_human": "29.3 MB",
-   "release_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/tag/v1.1",
-   "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "GPayReady-v1.1.apk",
-     "size": 30742611,
-     "size_human": "29.3 MB",
-     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "GPayReady-v1.1.apk",
-     "size": 30742611,
-     "size_human": "29.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk"
-    },
-    {
-     "name": "GPayReady.apk",
-     "size": 30742611,
-     "size_human": "29.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady.apk"
-    }
-   ],
-   "updated": "2026-11-07",
-   "license": "MIT",
-   "stars": 11,
-   "language": "Kotlin",
-   "icon": ""
   },
   {
    "name": "Covid 19 Tracker",
@@ -3932,7 +3932,7 @@
    "license": "Apache-2.0",
    "stars": 1,
    "language": "Java",
-   "icon": "https://raw.githubusercontent.com/nijatva/nijatva-notes/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+   "icon": "https://raw.githubusercontent.com/nijatva/nijatva-notes/main/store/icon-512.png"
   },
   {
    "name": "Nijatva Photo Editor",
@@ -4299,41 +4299,41 @@
   },
   {
    "name": "Storeapp",
-   "description": "Kiwi Store - Biggest App Store For India - Made In India - Open Source Apps HUB - Gothwad Ecosystem By Gothwad Accounts Login - Managed by Gothwad Tech & Dark Root.",
+   "description": "Bansify Store for Android (com.bansify.store) - the app store built for India. Browse and install open source and first-party APKs, follow releases from your favourite apps and keep them updated without Play Store. Kotlin and Jetpack Compose, lightweight, ad-free and open source, by Gothwad Tech...",
    "developer": "Bansify",
    "repo": "GothwadTech/storeapp",
    "repo_url": "https://github.com/Bansify/storeapp",
-   "version": "v1.0.26",
+   "version": "v1.0.30",
    "platforms": [
     "android"
    ],
-   "file_size": 20946045,
-   "size_human": "20.0 MB",
-   "release_url": "https://github.com/Bansify/storeapp/releases/tag/v1.0.26",
-   "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.26/KiwiStore-v1.0.26-Debug.apk",
+   "file_size": 21109885,
+   "size_human": "20.1 MB",
+   "release_url": "https://github.com/Bansify/storeapp/releases/tag/v1.0.30",
+   "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "KiwiStore-v1.0.26-Debug.apk",
-     "size": 20946045,
-     "size_human": "20.0 MB",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.26/KiwiStore-v1.0.26-Debug.apk"
+     "name": "KiwiStore-v1.0.30-Debug.apk",
+     "size": 21109885,
+     "size_human": "20.1 MB",
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "KiwiStore-v1.0.26-Debug.apk",
-     "size": 20946045,
-     "size_human": "20.0 MB",
+     "name": "KiwiStore-v1.0.30-Debug.apk",
+     "size": 21109885,
+     "size_human": "20.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.26/KiwiStore-v1.0.26-Debug.apk"
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk"
     },
     {
-     "name": "KiwiStore-v1.0.26-Release.apk",
-     "size": 13964037,
-     "size_human": "13.3 MB",
+     "name": "KiwiStore-v1.0.30-Release.apk",
+     "size": 14062341,
+     "size_human": "13.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.26/KiwiStore-v1.0.26-Release.apk"
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Release.apk"
     }
    ],
    "updated": "2026-11-29",
@@ -5977,24 +5977,24 @@
    "platforms": [
     "android"
    ],
-   "file_size": 44072179,
-   "size_human": "42.0 MB",
+   "file_size": 51850742,
+   "size_human": "49.4 MB",
    "release_url": "https://github.com/shakshindustries/IndiGram-Made-In-India/releases/tag/IndiGram",
    "download_url": "https://github.com/shakshindustries/IndiGram-Made-In-India/releases/download/IndiGram/IndiGram.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "IndiGram.apk",
-     "size": 44072179,
-     "size_human": "42.0 MB",
+     "size": 51850742,
+     "size_human": "49.4 MB",
      "download_url": "https://github.com/shakshindustries/IndiGram-Made-In-India/releases/download/IndiGram/IndiGram.apk"
     }
    ],
    "assets": [
     {
      "name": "IndiGram.apk",
-     "size": 44072179,
-     "size_human": "42.0 MB",
+     "size": 51850742,
+     "size_human": "49.4 MB",
      "platform": "android",
      "download_url": "https://github.com/shakshindustries/IndiGram-Made-In-India/releases/download/IndiGram/IndiGram.apk"
     }
