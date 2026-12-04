@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:18:20Z",
+ "generated": "2026-12-04T04:19:13Z",
  "source": "GitHub Releases",
  "count": 192,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48709,
+   "stars": 48720,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6029,
+   "stars": 6039,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -409,6 +409,44 @@
    "icon": "https://raw.githubusercontent.com/Coders-Of-XDA-OT/covid19-status-android/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
+   "name": "RezeDesign Mobile",
+   "description": "Android 上的 MMD 场景编辑器：PMX/VMD 模型与动作、4K 60 帧视频导出、舞台场景、多种渲染风格、实时特效、时间轴与曲线编辑、歌词生成口型及发布分享。基于 AmyangXYZ/reze-design 与 reze-engine。",
+   "developer": "xanb-ship-it",
+   "repo": "xanb-ship-it/RezeDesign-Mobile",
+   "repo_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile",
+   "version": "v3.3.1",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 20077681,
+   "size_human": "19.1 MB",
+   "release_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile/releases/tag/v3.3.1",
+   "download_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile/releases/download/v3.3.1/RezeDesignMobile_v3.3.1.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "RezeDesignMobile_v3.3.1.apk",
+     "size": 20077681,
+     "size_human": "19.1 MB",
+     "download_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile/releases/download/v3.3.1/RezeDesignMobile_v3.3.1.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "RezeDesignMobile_v3.3.1.apk",
+     "size": 20077681,
+     "size_human": "19.1 MB",
+     "platform": "android",
+     "download_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile/releases/download/v3.3.1/RezeDesignMobile_v3.3.1.apk"
+    }
+   ],
+   "updated": "2026-10-12",
+   "license": "AGPL-3.0",
+   "stars": 54,
+   "language": "HTML",
+   "icon": "https://raw.githubusercontent.com/xanb-ship-it/RezeDesign-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
    "name": "Covid19",
    "description": "COVID 19 - React Native app for displaying your country's stats on Corona Virus available on Android, iOS and Web",
    "developer": "sarthakpranesh",
@@ -482,44 +520,6 @@
    "stars": 53,
    "language": "TypeScript",
    "icon": "https://raw.githubusercontent.com/sarthakpranesh/Covid19/master/assets/icon.png"
-  },
-  {
-   "name": "RezeDesign Mobile",
-   "description": "Android 上的 MMD 场景编辑器：PMX/VMD 模型与动作、4K 60 帧视频导出、舞台场景、多种渲染风格、实时特效、时间轴与曲线编辑、歌词生成口型及发布分享。基于 AmyangXYZ/reze-design 与 reze-engine。",
-   "developer": "xanb-ship-it",
-   "repo": "xanb-ship-it/RezeDesign-Mobile",
-   "repo_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile",
-   "version": "v3.3.1",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 20077681,
-   "size_human": "19.1 MB",
-   "release_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile/releases/tag/v3.3.1",
-   "download_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile/releases/download/v3.3.1/RezeDesignMobile_v3.3.1.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "RezeDesignMobile_v3.3.1.apk",
-     "size": 20077681,
-     "size_human": "19.1 MB",
-     "download_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile/releases/download/v3.3.1/RezeDesignMobile_v3.3.1.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "RezeDesignMobile_v3.3.1.apk",
-     "size": 20077681,
-     "size_human": "19.1 MB",
-     "platform": "android",
-     "download_url": "https://github.com/xanb-ship-it/RezeDesign-Mobile/releases/download/v3.3.1/RezeDesignMobile_v3.3.1.apk"
-    }
-   ],
-   "updated": "2026-10-12",
-   "license": "AGPL-3.0",
-   "stars": 52,
-   "language": "HTML",
-   "icon": "https://raw.githubusercontent.com/xanb-ship-it/RezeDesign-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Rezonance",
@@ -876,40 +876,40 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.160",
+   "version": "v1.0.162",
    "platforms": [
     "android"
    ],
-   "file_size": 18509851,
-   "size_human": "17.7 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.160",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.160/BansifyBrowser-v1.0.160-Debug.apk",
+   "file_size": 61925583,
+   "size_human": "59.1 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.162",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.162/BansifyBrowser-v1.0.162-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.160-Debug.apk",
-     "size": 18509851,
-     "size_human": "17.7 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.160/BansifyBrowser-v1.0.160-Debug.apk"
+     "name": "BansifyBrowser-v1.0.162-Debug.apk",
+     "size": 61925583,
+     "size_human": "59.1 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.162/BansifyBrowser-v1.0.162-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.160-Debug.apk",
-     "size": 18509851,
-     "size_human": "17.7 MB",
+     "name": "BansifyBrowser-v1.0.162-Debug.apk",
+     "size": 61925583,
+     "size_human": "59.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.160/BansifyBrowser-v1.0.160-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.162/BansifyBrowser-v1.0.162-Debug.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.160-Release.apk",
-     "size": 12279796,
-     "size_human": "11.7 MB",
+     "name": "BansifyBrowser-v1.0.162-Release.apk",
+     "size": 44900980,
+     "size_human": "42.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.160/BansifyBrowser-v1.0.160-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.162/BansifyBrowser-v1.0.162-Release.apk"
     }
    ],
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "license": "",
    "stars": 13,
    "language": "Kotlin",
@@ -5238,62 +5238,62 @@
   },
   {
    "name": "Devalay",
-   "description": "Free, open-source, ad-free Hindu devotional app for Android: aarti & bhajans, Bhagavad Gita, accurate Panchang, virtual Mandir, japa mala, Rashifal. Flutter + FastAPI.",
+   "description": "Devalay: downloads, songs, pictures and their credits",
    "developer": "ChandraChaan",
    "repo": "ChandraChaan/devalay",
    "repo_url": "https://github.com/ChandraChaan/devalay",
-   "version": "v1.5.13",
+   "version": "v1.5.16",
    "platforms": [
     "android"
    ],
-   "file_size": 50517687,
-   "size_human": "48.2 MB",
-   "release_url": "https://github.com/ChandraChaan/devalay/releases/tag/v1.5.13",
-   "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.13/devalay-arm64-v8a.apk",
+   "file_size": 56952771,
+   "size_human": "54.3 MB",
+   "release_url": "https://github.com/ChandraChaan/devalay/releases/tag/v1.5.16",
+   "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-arm64-v8a.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "devalay-arm64-v8a.apk",
-     "size": 50517687,
-     "size_human": "48.2 MB",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.13/devalay-arm64-v8a.apk"
+     "size": 56952771,
+     "size_human": "54.3 MB",
+     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-arm64-v8a.apk"
     }
    ],
    "assets": [
     {
      "name": "devalay-arm64-v8a.apk",
-     "size": 50517687,
-     "size_human": "48.2 MB",
+     "size": 56952771,
+     "size_human": "54.3 MB",
      "platform": "android",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.13/devalay-arm64-v8a.apk"
+     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-arm64-v8a.apk"
     },
     {
      "name": "devalay-armeabi-v7a.apk",
-     "size": 43979609,
-     "size_human": "41.9 MB",
+     "size": 50480225,
+     "size_human": "48.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.13/devalay-armeabi-v7a.apk"
+     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-armeabi-v7a.apk"
     },
     {
      "name": "devalay-x86_64.apk",
-     "size": 53117508,
-     "size_human": "50.7 MB",
+     "size": 59552588,
+     "size_human": "56.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.13/devalay-x86_64.apk"
+     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-x86_64.apk"
     },
     {
      "name": "devalay.apk",
-     "size": 130237770,
-     "size_human": "124.2 MB",
+     "size": 138049110,
+     "size_human": "131.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.13/devalay.apk"
+     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay.apk"
     }
    ],
-   "updated": "2026-12-02",
+   "updated": "2026-12-04",
    "license": "NOASSERTION",
    "stars": 0,
-   "language": "Dart",
-   "icon": "https://raw.githubusercontent.com/ChandraChaan/devalay/main/app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+   "language": "",
+   "icon": ""
   },
   {
    "name": "Easy Life",
@@ -5301,54 +5301,54 @@
    "developer": "hashimfowad2010",
    "repo": "hashimfowad2010/easy-life",
    "repo_url": "https://github.com/hashimfowad2010/easy-life",
-   "version": "v0.9.5",
+   "version": "v0.10.0",
    "platforms": [
     "android"
    ],
-   "file_size": 30232038,
+   "file_size": 30232054,
    "size_human": "28.8 MB",
-   "release_url": "https://github.com/hashimfowad2010/easy-life/releases/tag/v0.9.5",
-   "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.9.5/EasyLife-with-SMS-v0.9.5.apk",
+   "release_url": "https://github.com/hashimfowad2010/easy-life/releases/tag/v0.10.0",
+   "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.10.0/EasyLife-with-SMS-v0.10.0.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "EasyLife-with-SMS-v0.9.5.apk",
-     "size": 30232038,
+     "name": "EasyLife-with-SMS-v0.10.0.apk",
+     "size": 30232054,
      "size_human": "28.8 MB",
-     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.9.5/EasyLife-with-SMS-v0.9.5.apk"
+     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.10.0/EasyLife-with-SMS-v0.10.0.apk"
     }
    ],
    "assets": [
     {
-     "name": "EasyLife-with-SMS-v0.9.5.apk",
-     "size": 30232038,
+     "name": "EasyLife-with-SMS-v0.10.0.apk",
+     "size": 30232054,
      "size_human": "28.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.9.5/EasyLife-with-SMS-v0.9.5.apk"
+     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.10.0/EasyLife-with-SMS-v0.10.0.apk"
     },
     {
      "name": "EasyLife-with-SMS.apk",
-     "size": 30232038,
+     "size": 30232054,
      "size_human": "28.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.9.5/EasyLife-with-SMS.apk"
+     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.10.0/EasyLife-with-SMS.apk"
     },
     {
-     "name": "EasyLife-v0.9.5.apk",
-     "size": 30229682,
+     "name": "EasyLife-v0.10.0.apk",
+     "size": 30229658,
      "size_human": "28.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.9.5/EasyLife-v0.9.5.apk"
+     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.10.0/EasyLife-v0.10.0.apk"
     },
     {
      "name": "EasyLife.apk",
-     "size": 30229682,
+     "size": 30229658,
      "size_human": "28.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.9.5/EasyLife.apk"
+     "download_url": "https://github.com/hashimfowad2010/easy-life/releases/download/v0.10.0/EasyLife.apk"
     }
    ],
-   "updated": "2026-10-24",
+   "updated": "2026-12-03",
    "license": "",
    "stars": 0,
    "language": "Kotlin",
@@ -5939,24 +5939,24 @@
    "platforms": [
     "android"
    ],
-   "file_size": 51864406,
-   "size_human": "49.5 MB",
+   "file_size": 69629663,
+   "size_human": "66.4 MB",
    "release_url": "https://github.com/shakshindustries/IndiGram-Made-In-India/releases/tag/IndiGram",
    "download_url": "https://github.com/shakshindustries/IndiGram-Made-In-India/releases/download/IndiGram/IndiGram.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "IndiGram.apk",
-     "size": 51864406,
-     "size_human": "49.5 MB",
+     "size": 69629663,
+     "size_human": "66.4 MB",
      "download_url": "https://github.com/shakshindustries/IndiGram-Made-In-India/releases/download/IndiGram/IndiGram.apk"
     }
    ],
    "assets": [
     {
      "name": "IndiGram.apk",
-     "size": 51864406,
-     "size_human": "49.5 MB",
+     "size": 69629663,
+     "size_human": "66.4 MB",
      "platform": "android",
      "download_url": "https://github.com/shakshindustries/IndiGram-Made-In-India/releases/download/IndiGram/IndiGram.apk"
     }
