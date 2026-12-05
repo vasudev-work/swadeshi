@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:19:13Z",
+ "generated": "2026-12-05T11:58:32Z",
  "source": "GitHub Releases",
  "count": 192,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48720,
+   "stars": 48741,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6039,
+   "stars": 6052,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -795,6 +795,96 @@
    "icon": "https://raw.githubusercontent.com/irshadm/volta-android/main/app/src/main/res/drawable-nodpi/ic_launcher_foreground.webp"
   },
   {
+   "name": "Gothwad Browser",
+   "description": "A small Android browser from GothwadTech.",
+   "developer": "Bansify",
+   "repo": "GothwadTech/browser",
+   "repo_url": "https://github.com/Bansify/browser",
+   "version": "v1.0.193",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 63177779,
+   "size_human": "60.3 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.193",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.193/BansifyBrowser-v1.0.193-Debug.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "BansifyBrowser-v1.0.193-Debug.apk",
+     "size": 63177779,
+     "size_human": "60.3 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.193/BansifyBrowser-v1.0.193-Debug.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "BansifyBrowser-v1.0.193-Debug.apk",
+     "size": 63177779,
+     "size_human": "60.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.193/BansifyBrowser-v1.0.193-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.193-Release.apk",
+     "size": 45475132,
+     "size_human": "43.4 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.193/BansifyBrowser-v1.0.193-Release.apk"
+    }
+   ],
+   "updated": "2026-12-05",
+   "license": "GPL-3.0",
+   "stars": 14,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+   "name": "Gpay India Accessibility Fix",
+   "description": "No-root Android fix for Google Pay India blocking payments when a legitimate accessibility app (MacroDroid, launchers, etc.) is enabled. Toggles accessibility off while you pay and back on after.",
+   "developer": "gdr1999",
+   "repo": "gdr1999/gpay-india-accessibility-fix",
+   "repo_url": "https://github.com/gdr1999/gpay-india-accessibility-fix",
+   "version": "v1.1",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 30742611,
+   "size_human": "29.3 MB",
+   "release_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/tag/v1.1",
+   "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "GPayReady-v1.1.apk",
+     "size": 30742611,
+     "size_human": "29.3 MB",
+     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "GPayReady-v1.1.apk",
+     "size": 30742611,
+     "size_human": "29.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk"
+    },
+    {
+     "name": "GPayReady.apk",
+     "size": 30742611,
+     "size_human": "29.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady.apk"
+    }
+   ],
+   "updated": "2026-11-07",
+   "license": "MIT",
+   "stars": 14,
+   "language": "Kotlin",
+   "icon": ""
+  },
+  {
    "name": "Covid19 Stats IN",
    "description": "This app helps in tracking COVID-19 cases in India using covid19India apis",
    "developer": "adityasonel",
@@ -866,96 +956,6 @@
    ],
    "updated": "2020-07-26",
    "license": "Apache-2.0",
-   "stars": 13,
-   "language": "Kotlin",
-   "icon": ""
-  },
-  {
-   "name": "Gothwad Browser",
-   "description": "A small Android browser from GothwadTech.",
-   "developer": "Bansify",
-   "repo": "GothwadTech/browser",
-   "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.162",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 61925583,
-   "size_human": "59.1 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.162",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.162/BansifyBrowser-v1.0.162-Debug.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "BansifyBrowser-v1.0.162-Debug.apk",
-     "size": 61925583,
-     "size_human": "59.1 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.162/BansifyBrowser-v1.0.162-Debug.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "BansifyBrowser-v1.0.162-Debug.apk",
-     "size": 61925583,
-     "size_human": "59.1 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.162/BansifyBrowser-v1.0.162-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.162-Release.apk",
-     "size": 44900980,
-     "size_human": "42.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.162/BansifyBrowser-v1.0.162-Release.apk"
-    }
-   ],
-   "updated": "2026-12-03",
-   "license": "",
-   "stars": 13,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Gpay India Accessibility Fix",
-   "description": "No-root Android fix for Google Pay India blocking payments when a legitimate accessibility app (MacroDroid, launchers, etc.) is enabled. Toggles accessibility off while you pay and back on after.",
-   "developer": "gdr1999",
-   "repo": "gdr1999/gpay-india-accessibility-fix",
-   "repo_url": "https://github.com/gdr1999/gpay-india-accessibility-fix",
-   "version": "v1.1",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 30742611,
-   "size_human": "29.3 MB",
-   "release_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/tag/v1.1",
-   "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "GPayReady-v1.1.apk",
-     "size": 30742611,
-     "size_human": "29.3 MB",
-     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "GPayReady-v1.1.apk",
-     "size": 30742611,
-     "size_human": "29.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady-v1.1.apk"
-    },
-    {
-     "name": "GPayReady.apk",
-     "size": 30742611,
-     "size_human": "29.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/gdr1999/gpay-india-accessibility-fix/releases/download/v1.1/GPayReady.apk"
-    }
-   ],
-   "updated": "2026-11-07",
-   "license": "MIT",
    "stars": 13,
    "language": "Kotlin",
    "icon": ""
@@ -1208,33 +1208,33 @@
    "developer": "codegeasse1",
    "repo": "codegeasse1/kotoba-learn",
    "repo_url": "https://github.com/codegeasse1/kotoba-learn",
-   "version": "v1.18.2",
+   "version": "v2.0.0",
    "platforms": [
     "android"
    ],
-   "file_size": 29241006,
-   "size_human": "27.9 MB",
-   "release_url": "https://github.com/codegeasse1/kotoba-learn/releases/tag/v1.18.2",
-   "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v1.18.2/app-release.apk",
+   "file_size": 29380712,
+   "size_human": "28.0 MB",
+   "release_url": "https://github.com/codegeasse1/kotoba-learn/releases/tag/v2.0.0",
+   "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.0/app-release.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "app-release.apk",
-     "size": 29241006,
-     "size_human": "27.9 MB",
-     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v1.18.2/app-release.apk"
+     "size": 29380712,
+     "size_human": "28.0 MB",
+     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.0/app-release.apk"
     }
    ],
    "assets": [
     {
      "name": "app-release.apk",
-     "size": 29241006,
-     "size_human": "27.9 MB",
+     "size": 29380712,
+     "size_human": "28.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v1.18.2/app-release.apk"
+     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.0/app-release.apk"
     }
    ],
-   "updated": "2026-09-14",
+   "updated": "2026-12-05",
    "license": "MIT",
    "stars": 9,
    "language": "Kotlin",
@@ -2114,6 +2114,109 @@
    "stars": 2,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/DarkAbhi/COVID-Karnataka/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+   "name": "Invoiceo",
+   "description": "Invoiceo: free offline billing and GST invoice software for Windows, macOS and Linux (based on Invoiso, MIT)",
+   "developer": "madhanprasath1307",
+   "repo": "madhanprasath1307/invoiceo",
+   "repo_url": "https://github.com/madhanprasath1307/invoiceo",
+   "version": "v1.0.15",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "file_size": 19632474,
+   "size_human": "18.7 MB",
+   "release_url": "https://github.com/madhanprasath1307/invoiceo/releases/tag/v1.0.15",
+   "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/invoiceo-1.0.15-windows-setup.exe",
+   "downloads": [
+    {
+     "platform": "windows",
+     "name": "invoiceo-1.0.15-windows-setup.exe",
+     "size": 19632474,
+     "size_human": "18.7 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/invoiceo-1.0.15-windows-setup.exe"
+    },
+    {
+     "platform": "macos",
+     "name": "invoiceo-1.0.15-macos.dmg",
+     "size": 34436828,
+     "size_human": "32.8 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/invoiceo-1.0.15-macos.dmg"
+    },
+    {
+     "platform": "linux",
+     "name": "Invoiceo-1.0.15-x86_64.AppImage",
+     "size": 29841912,
+     "size_human": "28.5 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/Invoiceo-1.0.15-x86_64.AppImage"
+    }
+   ],
+   "assets": [
+    {
+     "name": "invoiceo-1.0.15-windows-setup.exe",
+     "size": 19632474,
+     "size_human": "18.7 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/invoiceo-1.0.15-windows-setup.exe"
+    },
+    {
+     "name": "Invoiceo-Setup-Windows.exe",
+     "size": 19632474,
+     "size_human": "18.7 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/Invoiceo-Setup-Windows.exe"
+    },
+    {
+     "name": "invoiceo-1.0.15-macos.dmg",
+     "size": 34436828,
+     "size_human": "32.8 MB",
+     "platform": "macos",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/invoiceo-1.0.15-macos.dmg"
+    },
+    {
+     "name": "Invoiceo-macOS.dmg",
+     "size": 34436828,
+     "size_human": "32.8 MB",
+     "platform": "macos",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/Invoiceo-macOS.dmg"
+    },
+    {
+     "name": "Invoiceo-1.0.15-x86_64.AppImage",
+     "size": 29841912,
+     "size_human": "28.5 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/Invoiceo-1.0.15-x86_64.AppImage"
+    },
+    {
+     "name": "Invoiceo-Linux.AppImage",
+     "size": 29841912,
+     "size_human": "28.5 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/Invoiceo-Linux.AppImage"
+    },
+    {
+     "name": "Invoiceo-1.0.15-ubuntu22.deb",
+     "size": 24812762,
+     "size_human": "23.7 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/Invoiceo-1.0.15-ubuntu22.deb"
+    },
+    {
+     "name": "Invoiceo-Linux.deb",
+     "size": 24812762,
+     "size_human": "23.7 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.15/Invoiceo-Linux.deb"
+    }
+   ],
+   "updated": "2026-12-04",
+   "license": "MIT",
+   "stars": 2,
+   "language": "Dart",
+   "icon": "https://raw.githubusercontent.com/madhanprasath1307/invoiceo/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Ipfreetv",
@@ -3329,109 +3432,6 @@
    "stars": 1,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/vishalsimar6701/Injustice/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Invoiceo",
-   "description": "Invoiceo: free offline billing and GST invoice software for Windows, macOS and Linux (based on Invoiso, MIT)",
-   "developer": "madhanprasath1307",
-   "repo": "madhanprasath1307/invoiceo",
-   "repo_url": "https://github.com/madhanprasath1307/invoiceo",
-   "version": "v1.0.14",
-   "platforms": [
-    "windows",
-    "macos",
-    "linux"
-   ],
-   "file_size": 19621365,
-   "size_human": "18.7 MB",
-   "release_url": "https://github.com/madhanprasath1307/invoiceo/releases/tag/v1.0.14",
-   "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/invoiceo-1.0.14-windows-setup.exe",
-   "downloads": [
-    {
-     "platform": "windows",
-     "name": "invoiceo-1.0.14-windows-setup.exe",
-     "size": 19621365,
-     "size_human": "18.7 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/invoiceo-1.0.14-windows-setup.exe"
-    },
-    {
-     "platform": "macos",
-     "name": "invoiceo-1.0.14-macos.dmg",
-     "size": 34409113,
-     "size_human": "32.8 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/invoiceo-1.0.14-macos.dmg"
-    },
-    {
-     "platform": "linux",
-     "name": "Invoiceo-1.0.14-x86_64.AppImage",
-     "size": 29821432,
-     "size_human": "28.4 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/Invoiceo-1.0.14-x86_64.AppImage"
-    }
-   ],
-   "assets": [
-    {
-     "name": "invoiceo-1.0.14-windows-setup.exe",
-     "size": 19621365,
-     "size_human": "18.7 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/invoiceo-1.0.14-windows-setup.exe"
-    },
-    {
-     "name": "Invoiceo-Setup-Windows.exe",
-     "size": 19621365,
-     "size_human": "18.7 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/Invoiceo-Setup-Windows.exe"
-    },
-    {
-     "name": "invoiceo-1.0.14-macos.dmg",
-     "size": 34409113,
-     "size_human": "32.8 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/invoiceo-1.0.14-macos.dmg"
-    },
-    {
-     "name": "Invoiceo-macOS.dmg",
-     "size": 34409113,
-     "size_human": "32.8 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/Invoiceo-macOS.dmg"
-    },
-    {
-     "name": "Invoiceo-1.0.14-x86_64.AppImage",
-     "size": 29821432,
-     "size_human": "28.4 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/Invoiceo-1.0.14-x86_64.AppImage"
-    },
-    {
-     "name": "Invoiceo-Linux.AppImage",
-     "size": 29821432,
-     "size_human": "28.4 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/Invoiceo-Linux.AppImage"
-    },
-    {
-     "name": "Invoiceo-1.0.14-ubuntu22.deb",
-     "size": 24798020,
-     "size_human": "23.6 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/Invoiceo-1.0.14-ubuntu22.deb"
-    },
-    {
-     "name": "Invoiceo-Linux.deb",
-     "size": 24798020,
-     "size_human": "23.6 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.14/Invoiceo-Linux.deb"
-    }
-   ],
-   "updated": "2026-11-17",
-   "license": "MIT",
-   "stars": 1,
-   "language": "Dart",
-   "icon": "https://raw.githubusercontent.com/madhanprasath1307/invoiceo/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "KavyaKanaja",
@@ -7143,7 +7143,7 @@
    "license": "Apache-2.0",
    "stars": 0,
    "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/zenithblue-oss/openbill/main/branding/icons/openbill.png"
+   "icon": "https://raw.githubusercontent.com/zenithblue-oss/openbill/main/docs/assets/icon.png"
   },
   {
    "name": "Paattu Music Player",
@@ -7500,33 +7500,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "live-guard-v3.13",
+   "version": "secret-message-v1.2.0",
    "platforms": [
     "android"
    ],
-   "file_size": 14849199,
-   "size_human": "14.2 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/live-guard-v3.13",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.13/CleanSweep-v3.13.apk",
+   "file_size": 78457786,
+   "size_human": "74.8 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/secret-message-v1.2.0",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.2.0/Secret-Message-v1.2.0.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "CleanSweep-v3.13.apk",
-     "size": 14849199,
-     "size_human": "14.2 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.13/CleanSweep-v3.13.apk"
+     "name": "Secret-Message-v1.2.0.apk",
+     "size": 78457786,
+     "size_human": "74.8 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.2.0/Secret-Message-v1.2.0.apk"
     }
    ],
    "assets": [
     {
-     "name": "CleanSweep-v3.13.apk",
-     "size": 14849199,
-     "size_human": "14.2 MB",
+     "name": "Secret-Message-v1.2.0.apk",
+     "size": 78457786,
+     "size_human": "74.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.13/CleanSweep-v3.13.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.2.0/Secret-Message-v1.2.0.apk"
     }
    ],
-   "updated": "2026-12-02",
+   "updated": "2026-12-04",
    "license": "GPL-3.0",
    "stars": 0,
    "language": "Kotlin",
