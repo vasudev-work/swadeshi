@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:58:32Z",
+ "generated": "2026-12-06T11:57:04Z",
  "source": "GitHub Releases",
  "count": 192,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48741,
+   "stars": 48753,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6052,
+   "stars": 6060,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 349,
+   "stars": 348,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -442,7 +442,7 @@
    ],
    "updated": "2026-10-12",
    "license": "AGPL-3.0",
-   "stars": 54,
+   "stars": 55,
    "language": "HTML",
    "icon": "https://raw.githubusercontent.com/xanb-ship-it/RezeDesign-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -800,42 +800,42 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.193",
+   "version": "v1.0.209",
    "platforms": [
     "android"
    ],
-   "file_size": 63177779,
-   "size_human": "60.3 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.193",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.193/BansifyBrowser-v1.0.193-Debug.apk",
+   "file_size": 45411163,
+   "size_human": "43.3 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.209",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.209/BansifyBrowser-v1.0.209-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.193-Debug.apk",
-     "size": 63177779,
-     "size_human": "60.3 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.193/BansifyBrowser-v1.0.193-Debug.apk"
+     "name": "BansifyBrowser-v1.0.209-Debug.apk",
+     "size": 45411163,
+     "size_human": "43.3 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.209/BansifyBrowser-v1.0.209-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.193-Debug.apk",
-     "size": 63177779,
-     "size_human": "60.3 MB",
+     "name": "BansifyBrowser-v1.0.209-Debug.apk",
+     "size": 45411163,
+     "size_human": "43.3 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.193/BansifyBrowser-v1.0.193-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.209/BansifyBrowser-v1.0.209-Debug.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.193-Release.apk",
-     "size": 45475132,
-     "size_human": "43.4 MB",
+     "name": "BansifyBrowser-v1.0.209-Release.apk",
+     "size": 19297404,
+     "size_human": "18.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.193/BansifyBrowser-v1.0.193-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.209/BansifyBrowser-v1.0.209-Release.apk"
     }
    ],
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "license": "GPL-3.0",
-   "stars": 14,
+   "stars": 15,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -1208,33 +1208,33 @@
    "developer": "codegeasse1",
    "repo": "codegeasse1/kotoba-learn",
    "repo_url": "https://github.com/codegeasse1/kotoba-learn",
-   "version": "v2.0.0",
+   "version": "v2.0.1",
    "platforms": [
     "android"
    ],
-   "file_size": 29380712,
+   "file_size": 29397116,
    "size_human": "28.0 MB",
-   "release_url": "https://github.com/codegeasse1/kotoba-learn/releases/tag/v2.0.0",
-   "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.0/app-release.apk",
+   "release_url": "https://github.com/codegeasse1/kotoba-learn/releases/tag/v2.0.1",
+   "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.1/app-release.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "app-release.apk",
-     "size": 29380712,
+     "size": 29397116,
      "size_human": "28.0 MB",
-     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.0/app-release.apk"
+     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.1/app-release.apk"
     }
    ],
    "assets": [
     {
      "name": "app-release.apk",
-     "size": 29380712,
+     "size": 29397116,
      "size_human": "28.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.0/app-release.apk"
+     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.1/app-release.apk"
     }
    ],
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "license": "MIT",
    "stars": 9,
    "language": "Kotlin",
@@ -1246,47 +1246,47 @@
    "developer": "Sharib20006",
    "repo": "Sharib20006/speechflow---android-text-to-speech-app",
    "repo_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app",
-   "version": "v1.8.5",
+   "version": "v1.8.7",
    "platforms": [
     "android"
    ],
-   "file_size": 19374771,
-   "size_human": "18.5 MB",
-   "release_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/tag/v1.8.5",
-   "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.5/SpeechFlow-v1.8.5-universal-release.apk",
+   "file_size": 18224633,
+   "size_human": "17.4 MB",
+   "release_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/tag/v1.8.7",
+   "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.7/SpeechFlow-v1.8.7-universal-release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "SpeechFlow-v1.8.5-universal-release.apk",
-     "size": 19374771,
-     "size_human": "18.5 MB",
-     "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.5/SpeechFlow-v1.8.5-universal-release.apk"
+     "name": "SpeechFlow-v1.8.7-universal-release.apk",
+     "size": 18224633,
+     "size_human": "17.4 MB",
+     "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.7/SpeechFlow-v1.8.7-universal-release.apk"
     }
    ],
    "assets": [
     {
-     "name": "SpeechFlow-v1.8.5-universal-release.apk",
-     "size": 19374771,
-     "size_human": "18.5 MB",
+     "name": "SpeechFlow-v1.8.7-universal-release.apk",
+     "size": 18224633,
+     "size_human": "17.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.5/SpeechFlow-v1.8.5-universal-release.apk"
+     "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.7/SpeechFlow-v1.8.7-universal-release.apk"
     },
     {
-     "name": "SpeechFlow-v1.8.5-arm64-v8a-release.apk",
-     "size": 11507852,
-     "size_human": "11.0 MB",
+     "name": "SpeechFlow-v1.8.7-arm64-v8a-release.apk",
+     "size": 10875844,
+     "size_human": "10.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.5/SpeechFlow-v1.8.5-arm64-v8a-release.apk"
+     "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.7/SpeechFlow-v1.8.7-arm64-v8a-release.apk"
     },
     {
-     "name": "SpeechFlow-v1.8.5-armeabi-v7a-release.apk",
-     "size": 11266284,
-     "size_human": "10.7 MB",
+     "name": "SpeechFlow-v1.8.7-armeabi-v7a-release.apk",
+     "size": 10642756,
+     "size_human": "10.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.5/SpeechFlow-v1.8.5-armeabi-v7a-release.apk"
+     "download_url": "https://github.com/Sharib20006/speechflow---android-text-to-speech-app/releases/download/v1.8.7/SpeechFlow-v1.8.7-armeabi-v7a-release.apk"
     }
    ],
-   "updated": "2026-11-20",
+   "updated": "2026-12-06",
    "license": "",
    "stars": 9,
    "language": "",
@@ -1792,61 +1792,47 @@
    "developer": "FresherFlow",
    "repo": "FresherFlow/FresherFlow",
    "repo_url": "https://github.com/FresherFlow/FresherFlow",
-   "version": "v1.2.0",
+   "version": "v1.3.0",
    "platforms": [
     "android"
    ],
-   "file_size": 130899718,
-   "size_human": "124.8 MB",
-   "release_url": "https://github.com/FresherFlow/FresherFlow/releases/tag/v1.2.0",
-   "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.2.0/FresherFlow-universal.apk",
+   "file_size": 67049062,
+   "size_human": "63.9 MB",
+   "release_url": "https://github.com/FresherFlow/FresherFlow/releases/tag/v1.3.0",
+   "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "FresherFlow-universal.apk",
-     "size": 130899718,
-     "size_human": "124.8 MB",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.2.0/FresherFlow-universal.apk"
+     "size": 67049062,
+     "size_human": "63.9 MB",
+     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk"
     }
    ],
    "assets": [
     {
      "name": "FresherFlow-universal.apk",
-     "size": 130899718,
-     "size_human": "124.8 MB",
+     "size": 67049062,
+     "size_human": "63.9 MB",
      "platform": "android",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.2.0/FresherFlow-universal.apk"
+     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk"
     },
     {
      "name": "app-armeabi-v7a-release.apk",
-     "size": 49392025,
-     "size_human": "47.1 MB",
+     "size": 42192315,
+     "size_human": "40.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.2.0/app-armeabi-v7a-release.apk"
-    },
-    {
-     "name": "app-x86_64-release.apk",
-     "size": 59917894,
-     "size_human": "57.1 MB",
-     "platform": "android",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.2.0/app-x86_64-release.apk"
-    },
-    {
-     "name": "app-x86-release.apk",
-     "size": 59912449,
-     "size_human": "57.1 MB",
-     "platform": "android",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.2.0/app-x86-release.apk"
+     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/app-armeabi-v7a-release.apk"
     },
     {
      "name": "FresherFlow.apk",
-     "size": 57357143,
-     "size_human": "54.7 MB",
+     "size": 49811855,
+     "size_human": "47.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.2.0/FresherFlow.apk"
+     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow.apk"
     }
    ],
-   "updated": "2026-06-09",
+   "updated": "2026-12-06",
    "license": "MIT",
    "stars": 3,
    "language": "TypeScript",
@@ -4047,58 +4033,6 @@
    "stars": 1,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/curiousnish/nivesh-diary/main/icons/icon-192.png"
-  },
-  {
-   "name": "Offline Reel Captions",
-   "description": "Android app that adds captions to your Reels and Shorts automatically, fully offline. Speak Tamil, Tanglish, Telugu, Kannada, Malayalam, Hindi or English and get captions in English letters, English meaning or the original script, burned into the video. No upload, no account, free.",
-   "developer": "R-Dilipkumar",
-   "repo": "R-Dilipkumar/offline-reel-captions",
-   "repo_url": "https://github.com/R-Dilipkumar/offline-reel-captions",
-   "version": "v0.3.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 77018077,
-   "size_human": "73.5 MB",
-   "release_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/tag/v0.3.0",
-   "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-universal.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "SubtitleStudio-v0.3.0-universal.apk",
-     "size": 77018077,
-     "size_human": "73.5 MB",
-     "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-universal.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "SubtitleStudio-v0.3.0-universal.apk",
-     "size": 77018077,
-     "size_human": "73.5 MB",
-     "platform": "android",
-     "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-universal.apk"
-    },
-    {
-     "name": "SubtitleStudio-v0.3.0-arm64-v8a.apk",
-     "size": 32242155,
-     "size_human": "30.7 MB",
-     "platform": "android",
-     "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-arm64-v8a.apk"
-    },
-    {
-     "name": "SubtitleStudio-v0.3.0-armeabi-v7a.apk",
-     "size": 30096307,
-     "size_human": "28.7 MB",
-     "platform": "android",
-     "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-armeabi-v7a.apk"
-    }
-   ],
-   "updated": "2026-10-19",
-   "license": "MIT",
-   "stars": 1,
-   "language": "Kotlin",
-   "icon": ""
   },
   {
    "name": "Personal Portfolio Mobile",
@@ -7037,6 +6971,58 @@
     }
    ],
    "updated": "2026-10-14",
+   "license": "MIT",
+   "stars": 0,
+   "language": "Kotlin",
+   "icon": ""
+  },
+  {
+   "name": "Offline Reel Captions",
+   "description": "Android app that adds captions to your Reels and Shorts automatically, fully offline. Speak Tamil, Tanglish, Telugu, Kannada, Malayalam, Hindi or English and get captions in English letters, English meaning or the original script, burned into the video. No upload, no account, free.",
+   "developer": "R-Dilipkumar",
+   "repo": "R-Dilipkumar/offline-reel-captions",
+   "repo_url": "https://github.com/R-Dilipkumar/offline-reel-captions",
+   "version": "v0.3.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 77018077,
+   "size_human": "73.5 MB",
+   "release_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/tag/v0.3.0",
+   "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-universal.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "SubtitleStudio-v0.3.0-universal.apk",
+     "size": 77018077,
+     "size_human": "73.5 MB",
+     "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-universal.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "SubtitleStudio-v0.3.0-universal.apk",
+     "size": 77018077,
+     "size_human": "73.5 MB",
+     "platform": "android",
+     "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-universal.apk"
+    },
+    {
+     "name": "SubtitleStudio-v0.3.0-arm64-v8a.apk",
+     "size": 32242155,
+     "size_human": "30.7 MB",
+     "platform": "android",
+     "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-arm64-v8a.apk"
+    },
+    {
+     "name": "SubtitleStudio-v0.3.0-armeabi-v7a.apk",
+     "size": 30096307,
+     "size_human": "28.7 MB",
+     "platform": "android",
+     "download_url": "https://github.com/R-Dilipkumar/offline-reel-captions/releases/download/v0.3.0/SubtitleStudio-v0.3.0-armeabi-v7a.apk"
+    }
+   ],
+   "updated": "2026-10-19",
    "license": "MIT",
    "stars": 0,
    "language": "Kotlin",
