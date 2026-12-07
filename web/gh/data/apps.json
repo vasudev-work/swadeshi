@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-06T11:57:04Z",
+ "generated": "2026-12-07T13:26:24Z",
  "source": "GitHub Releases",
- "count": 192,
+ "count": 189,
  "apps": [
   {
    "name": "Bruno",
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48753,
+   "stars": 48772,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6060,
+   "stars": 6070,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -752,9 +752,54 @@
    ],
    "updated": "2026-10-22",
    "license": "GPL-3.0",
-   "stars": 21,
+   "stars": 22,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/AIM-IT4/kosh/main/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+   "name": "Gothwad Browser",
+   "description": "A small Android browser from GothwadTech.",
+   "developer": "Bansify",
+   "repo": "GothwadTech/browser",
+   "repo_url": "https://github.com/Bansify/browser",
+   "version": "v1.0.217",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 45870050,
+   "size_human": "43.7 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.217",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.217/BansifyBrowser-v1.0.217-Debug.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "BansifyBrowser-v1.0.217-Debug.apk",
+     "size": 45870050,
+     "size_human": "43.7 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.217/BansifyBrowser-v1.0.217-Debug.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "BansifyBrowser-v1.0.217-Debug.apk",
+     "size": 45870050,
+     "size_human": "43.7 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.217/BansifyBrowser-v1.0.217-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.217-Release.apk",
+     "size": 19453052,
+     "size_human": "18.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.217/BansifyBrowser-v1.0.217-Release.apk"
+    }
+   ],
+   "updated": "2026-12-07",
+   "license": "GPL-3.0",
+   "stars": 16,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Volta",
@@ -793,51 +838,6 @@
    "stars": 16,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/irshadm/volta-android/main/app/src/main/res/drawable-nodpi/ic_launcher_foreground.webp"
-  },
-  {
-   "name": "Gothwad Browser",
-   "description": "A small Android browser from GothwadTech.",
-   "developer": "Bansify",
-   "repo": "GothwadTech/browser",
-   "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.209",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 45411163,
-   "size_human": "43.3 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.209",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.209/BansifyBrowser-v1.0.209-Debug.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "BansifyBrowser-v1.0.209-Debug.apk",
-     "size": 45411163,
-     "size_human": "43.3 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.209/BansifyBrowser-v1.0.209-Debug.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "BansifyBrowser-v1.0.209-Debug.apk",
-     "size": 45411163,
-     "size_human": "43.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.209/BansifyBrowser-v1.0.209-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.209-Release.apk",
-     "size": 19297404,
-     "size_human": "18.4 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.209/BansifyBrowser-v1.0.209-Release.apk"
-    }
-   ],
-   "updated": "2026-12-06",
-   "license": "GPL-3.0",
-   "stars": 15,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Gpay India Accessibility Fix",
@@ -880,7 +880,7 @@
    ],
    "updated": "2026-11-07",
    "license": "MIT",
-   "stars": 14,
+   "stars": 15,
    "language": "Kotlin",
    "icon": ""
   },
@@ -1331,6 +1331,44 @@
    "icon": "https://raw.githubusercontent.com/adword01/Krishi-Mitra/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
+   "name": "QRail Apk",
+   "description": "QRail-Apk is a inspection system built with Flutter, Firebase, and Node.js for Smart India Hackathon. It enables role-based workflows for vendors, inspectors, and users to generate, scan, and manage QR-tagged railway parts with real-time data sync, inventory tracking, and detailed inspection hist...",
+   "developer": "hariomgupta70427",
+   "repo": "hariomgupta70427/QRail-Apk",
+   "repo_url": "https://github.com/hariomgupta70427/QRail-Apk",
+   "version": "V1.0.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 72124930,
+   "size_human": "68.8 MB",
+   "release_url": "https://github.com/hariomgupta70427/QRail-Apk/releases/tag/V1.0.0",
+   "download_url": "https://github.com/hariomgupta70427/QRail-Apk/releases/download/V1.0.0/QRail.1.1.0_2.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "QRail.1.1.0_2.apk",
+     "size": 72124930,
+     "size_human": "68.8 MB",
+     "download_url": "https://github.com/hariomgupta70427/QRail-Apk/releases/download/V1.0.0/QRail.1.1.0_2.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "QRail.1.1.0_2.apk",
+     "size": 72124930,
+     "size_human": "68.8 MB",
+     "platform": "android",
+     "download_url": "https://github.com/hariomgupta70427/QRail-Apk/releases/download/V1.0.0/QRail.1.1.0_2.apk"
+    }
+   ],
+   "updated": "2026-01-21",
+   "license": "",
+   "stars": 8,
+   "language": "Dart",
+   "icon": "https://raw.githubusercontent.com/hariomgupta70427/QRail-Apk/main/web/icons/Icon-192.png"
+  },
+  {
    "name": "COVID19 Stats India",
    "description": "A simple android widget that shows the number of COVID19 cases in India",
    "developer": "shaikharfan7",
@@ -1443,44 +1481,6 @@
    "stars": 7,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/PixxySynchronous/Promise-keeper/gnani-challenge/web/public/icon-192.png"
-  },
-  {
-   "name": "QRail Apk",
-   "description": "QRail-Apk is a inspection system built with Flutter, Firebase, and Node.js for Smart India Hackathon. It enables role-based workflows for vendors, inspectors, and users to generate, scan, and manage QR-tagged railway parts with real-time data sync, inventory tracking, and detailed inspection hist...",
-   "developer": "hariomgupta70427",
-   "repo": "hariomgupta70427/QRail-Apk",
-   "repo_url": "https://github.com/hariomgupta70427/QRail-Apk",
-   "version": "V1.0.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 72124930,
-   "size_human": "68.8 MB",
-   "release_url": "https://github.com/hariomgupta70427/QRail-Apk/releases/tag/V1.0.0",
-   "download_url": "https://github.com/hariomgupta70427/QRail-Apk/releases/download/V1.0.0/QRail.1.1.0_2.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "QRail.1.1.0_2.apk",
-     "size": 72124930,
-     "size_human": "68.8 MB",
-     "download_url": "https://github.com/hariomgupta70427/QRail-Apk/releases/download/V1.0.0/QRail.1.1.0_2.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "QRail.1.1.0_2.apk",
-     "size": 72124930,
-     "size_human": "68.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/hariomgupta70427/QRail-Apk/releases/download/V1.0.0/QRail.1.1.0_2.apk"
-    }
-   ],
-   "updated": "2026-01-21",
-   "license": "",
-   "stars": 7,
-   "language": "Dart",
-   "icon": "https://raw.githubusercontent.com/hariomgupta70427/QRail-Apk/main/web/icons/Icon-192.png"
   },
   {
    "name": "TurantPay",
@@ -1796,7 +1796,7 @@
    "platforms": [
     "android"
    ],
-   "file_size": 67049062,
+   "file_size": 67049294,
    "size_human": "63.9 MB",
    "release_url": "https://github.com/FresherFlow/FresherFlow/releases/tag/v1.3.0",
    "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk",
@@ -1804,7 +1804,7 @@
     {
      "platform": "android",
      "name": "FresherFlow-universal.apk",
-     "size": 67049062,
+     "size": 67049294,
      "size_human": "63.9 MB",
      "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk"
     }
@@ -1812,21 +1812,21 @@
    "assets": [
     {
      "name": "FresherFlow-universal.apk",
-     "size": 67049062,
+     "size": 67049294,
      "size_human": "63.9 MB",
      "platform": "android",
      "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk"
     },
     {
      "name": "app-armeabi-v7a-release.apk",
-     "size": 42192315,
+     "size": 42192547,
      "size_human": "40.2 MB",
      "platform": "android",
      "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/app-armeabi-v7a-release.apk"
     },
     {
      "name": "FresherFlow.apk",
-     "size": 49811855,
+     "size": 49812087,
      "size_human": "47.5 MB",
      "platform": "android",
      "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow.apk"
@@ -3093,44 +3093,6 @@
    "stars": 1,
    "language": "Kotlin",
    "icon": ""
-  },
-  {
-   "name": "Ekant Browser",
-   "description": "Aekant - a Kotlin Android browser on the system WebView: ~133k ad-filter rules, userscripts with a GM_ bridge, containers, media sniffer, background playback, four-part downloads, and a zero-dependency drop-in kit. Ships Qmamu, a keyless meta-search app and backend.",
-   "developer": "vasudev-work",
-   "repo": "vasudev-work/Ekant-Browser",
-   "repo_url": "https://github.com/vasudev-work/Ekant-Browser",
-   "version": "latest",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 8974185,
-   "size_human": "8.6 MB",
-   "release_url": "https://github.com/vasudev-work/Ekant-Browser/releases/tag/latest",
-   "download_url": "https://github.com/vasudev-work/Ekant-Browser/releases/download/latest/Aekant-debug.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "Aekant-debug.apk",
-     "size": 8974185,
-     "size_human": "8.6 MB",
-     "download_url": "https://github.com/vasudev-work/Ekant-Browser/releases/download/latest/Aekant-debug.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "Aekant-debug.apk",
-     "size": 8974185,
-     "size_human": "8.6 MB",
-     "platform": "android",
-     "download_url": "https://github.com/vasudev-work/Ekant-Browser/releases/download/latest/Aekant-debug.apk"
-    }
-   ],
-   "updated": "2026-10-20",
-   "license": "MIT",
-   "stars": 1,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/vasudev-work/Ekant-Browser/main/qmamu-app/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Fleetora",
@@ -5171,65 +5133,6 @@
    "icon": ""
   },
   {
-   "name": "Devalay",
-   "description": "Devalay: downloads, songs, pictures and their credits",
-   "developer": "ChandraChaan",
-   "repo": "ChandraChaan/devalay",
-   "repo_url": "https://github.com/ChandraChaan/devalay",
-   "version": "v1.5.16",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 56952771,
-   "size_human": "54.3 MB",
-   "release_url": "https://github.com/ChandraChaan/devalay/releases/tag/v1.5.16",
-   "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-arm64-v8a.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "devalay-arm64-v8a.apk",
-     "size": 56952771,
-     "size_human": "54.3 MB",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-arm64-v8a.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "devalay-arm64-v8a.apk",
-     "size": 56952771,
-     "size_human": "54.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-arm64-v8a.apk"
-    },
-    {
-     "name": "devalay-armeabi-v7a.apk",
-     "size": 50480225,
-     "size_human": "48.1 MB",
-     "platform": "android",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-armeabi-v7a.apk"
-    },
-    {
-     "name": "devalay-x86_64.apk",
-     "size": 59552588,
-     "size_human": "56.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay-x86_64.apk"
-    },
-    {
-     "name": "devalay.apk",
-     "size": 138049110,
-     "size_human": "131.7 MB",
-     "platform": "android",
-     "download_url": "https://github.com/ChandraChaan/devalay/releases/download/v1.5.16/devalay.apk"
-    }
-   ],
-   "updated": "2026-12-04",
-   "license": "NOASSERTION",
-   "stars": 0,
-   "language": "",
-   "icon": ""
-  },
-  {
    "name": "Easy Life",
    "description": "Easy Life (آسان زندگی) — an Urdu-first Android app for Pakistani households: electricity slab guard, bills, budget, Urdu helper, smart shopping. ILAP 2027.",
    "developer": "hashimfowad2010",
@@ -5422,44 +5325,6 @@
    "stars": 0,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/ChandraChaan/fakepay/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Fatawa Razviya App",
-   "description": "Fatawa Razviya — Aasan Urdu: original text + easy-Urdu tashreeh, all 30 jilds, fully offline Android reader",
-   "developer": "imran866565-debug",
-   "repo": "imran866565-debug/fatawa-razviya-app",
-   "repo_url": "https://github.com/imran866565-debug/fatawa-razviya-app",
-   "version": "v1.1.4",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 63217894,
-   "size_human": "60.3 MB",
-   "release_url": "https://github.com/imran866565-debug/fatawa-razviya-app/releases/tag/v1.1.4",
-   "download_url": "https://github.com/imran866565-debug/fatawa-razviya-app/releases/download/v1.1.4/app-debug.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "app-debug.apk",
-     "size": 63217894,
-     "size_human": "60.3 MB",
-     "download_url": "https://github.com/imran866565-debug/fatawa-razviya-app/releases/download/v1.1.4/app-debug.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "app-debug.apk",
-     "size": 63217894,
-     "size_human": "60.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/imran866565-debug/fatawa-razviya-app/releases/download/v1.1.4/app-debug.apk"
-    }
-   ],
-   "updated": "2026-11-19",
-   "license": "",
-   "stars": 0,
-   "language": "JavaScript",
-   "icon": "https://raw.githubusercontent.com/imran866565-debug/fatawa-razviya-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Free Tv Channels",
@@ -6584,7 +6449,7 @@
     },
     {
      "name": "Master-Sahib-PDF-Viewer.apk",
-     "size": 89928184,
+     "size": 89977336,
      "size_human": "85.8 MB",
      "platform": "android",
      "download_url": "https://github.com/mohammadfaisalpirzada/master-sahib-pdf-viewer/releases/download/latest/Master-Sahib-PDF-Viewer.apk"
@@ -7486,33 +7351,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "secret-message-v1.2.0",
+   "version": "live-guard-v3.14",
    "platforms": [
     "android"
    ],
-   "file_size": 78457786,
-   "size_human": "74.8 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/secret-message-v1.2.0",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.2.0/Secret-Message-v1.2.0.apk",
+   "file_size": 14853603,
+   "size_human": "14.2 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/live-guard-v3.14",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.14/CleanSweep-v3.14.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Secret-Message-v1.2.0.apk",
-     "size": 78457786,
-     "size_human": "74.8 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.2.0/Secret-Message-v1.2.0.apk"
+     "name": "CleanSweep-v3.14.apk",
+     "size": 14853603,
+     "size_human": "14.2 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.14/CleanSweep-v3.14.apk"
     }
    ],
    "assets": [
     {
-     "name": "Secret-Message-v1.2.0.apk",
-     "size": 78457786,
-     "size_human": "74.8 MB",
+     "name": "CleanSweep-v3.14.apk",
+     "size": 14853603,
+     "size_human": "14.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.2.0/Secret-Message-v1.2.0.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.14/CleanSweep-v3.14.apk"
     }
    ],
-   "updated": "2026-12-04",
+   "updated": "2026-12-07",
    "license": "GPL-3.0",
    "stars": 0,
    "language": "Kotlin",
