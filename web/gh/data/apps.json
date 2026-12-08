@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:26:24Z",
+ "generated": "2026-12-08T14:27:32Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48772,
+   "stars": 48794,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6070,
+   "stars": 6076,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 348,
+   "stars": 349,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -712,6 +712,51 @@
    "icon": "https://raw.githubusercontent.com/PyPiSan/Sanchitra/master/tv/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
+   "name": "Gothwad Browser",
+   "description": "A small Android browser from GothwadTech.",
+   "developer": "Bansify",
+   "repo": "GothwadTech/browser",
+   "repo_url": "https://github.com/Bansify/browser",
+   "version": "v1.0.224",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 45896589,
+   "size_human": "43.8 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.224",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.224/BansifyBrowser-v1.0.224-Debug.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "BansifyBrowser-v1.0.224-Debug.apk",
+     "size": 45896589,
+     "size_human": "43.8 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.224/BansifyBrowser-v1.0.224-Debug.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "BansifyBrowser-v1.0.224-Debug.apk",
+     "size": 45896589,
+     "size_human": "43.8 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.224/BansifyBrowser-v1.0.224-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.224-Release.apk",
+     "size": 19989492,
+     "size_human": "19.1 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.224/BansifyBrowser-v1.0.224-Release.apk"
+    }
+   ],
+   "updated": "2026-12-08",
+   "license": "GPL-3.0",
+   "stars": 22,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
    "name": "Kosh",
    "description": "Open-source Android app from AIM-IT4.",
    "developer": "AIM-IT4",
@@ -755,51 +800,6 @@
    "stars": 22,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/AIM-IT4/kosh/main/fastlane/metadata/android/en-US/images/icon.png"
-  },
-  {
-   "name": "Gothwad Browser",
-   "description": "A small Android browser from GothwadTech.",
-   "developer": "Bansify",
-   "repo": "GothwadTech/browser",
-   "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.217",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 45870050,
-   "size_human": "43.7 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.217",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.217/BansifyBrowser-v1.0.217-Debug.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "BansifyBrowser-v1.0.217-Debug.apk",
-     "size": 45870050,
-     "size_human": "43.7 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.217/BansifyBrowser-v1.0.217-Debug.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "BansifyBrowser-v1.0.217-Debug.apk",
-     "size": 45870050,
-     "size_human": "43.7 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.217/BansifyBrowser-v1.0.217-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.217-Release.apk",
-     "size": 19453052,
-     "size_human": "18.6 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.217/BansifyBrowser-v1.0.217-Release.apk"
-    }
-   ],
-   "updated": "2026-12-07",
-   "license": "GPL-3.0",
-   "stars": 16,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Volta",
@@ -1208,33 +1208,33 @@
    "developer": "codegeasse1",
    "repo": "codegeasse1/kotoba-learn",
    "repo_url": "https://github.com/codegeasse1/kotoba-learn",
-   "version": "v2.0.1",
+   "version": "v2.0.2",
    "platforms": [
     "android"
    ],
-   "file_size": 29397116,
-   "size_human": "28.0 MB",
-   "release_url": "https://github.com/codegeasse1/kotoba-learn/releases/tag/v2.0.1",
-   "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.1/app-release.apk",
+   "file_size": 36309096,
+   "size_human": "34.6 MB",
+   "release_url": "https://github.com/codegeasse1/kotoba-learn/releases/tag/v2.0.2",
+   "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "app-release.apk",
-     "size": 29397116,
-     "size_human": "28.0 MB",
-     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.1/app-release.apk"
+     "size": 36309096,
+     "size_human": "34.6 MB",
+     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk"
     }
    ],
    "assets": [
     {
      "name": "app-release.apk",
-     "size": 29397116,
-     "size_human": "28.0 MB",
+     "size": 36309096,
+     "size_human": "34.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.1/app-release.apk"
+     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk"
     }
    ],
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "license": "MIT",
    "stars": 9,
    "language": "Kotlin",
@@ -2244,55 +2244,41 @@
   },
   {
    "name": "Kharcha",
-   "description": "Kharcha, India-first UPI expense tracker for Android. Auto-captures bank SMS plus UPI notifications via on-device Rust parser, 220 merchant logos, budgets, reports, shareable cards. Native Kotlin plus Jetpack Compose, Room, offline-first.",
+   "description": "Kharcha — offline-first India UPI & SMS expense tracker for Android. Auto-captures bank SMS and UPI alerts via an on-device Rust parser (UniFFI), SQLite ledger, Safe-to-Spend pace, budgets, and debt split. Expo (React Native) + Kotlin + Rust.",
    "developer": "AkashPriyadarshii",
    "repo": "AkashPriyadarshii/kharcha",
    "repo_url": "https://github.com/AkashPriyadarshii/kharcha",
-   "version": "v0.1.4",
+   "version": "v1.0.0",
    "platforms": [
     "android"
    ],
-   "file_size": 33723329,
-   "size_human": "32.2 MB",
-   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v0.1.4",
-   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v0.1.4/kharcha-v0.1.4-arm64-v8a.apk",
+   "file_size": 42116116,
+   "size_human": "40.2 MB",
+   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.0",
+   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.0/app-release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "kharcha-v0.1.4-arm64-v8a.apk",
-     "size": 33723329,
-     "size_human": "32.2 MB",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v0.1.4/kharcha-v0.1.4-arm64-v8a.apk"
+     "name": "app-release.apk",
+     "size": 42116116,
+     "size_human": "40.2 MB",
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.0/app-release.apk"
     }
    ],
    "assets": [
     {
-     "name": "kharcha-v0.1.4-arm64-v8a.apk",
-     "size": 33723329,
-     "size_human": "32.2 MB",
-     "platform": "android",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v0.1.4/kharcha-v0.1.4-arm64-v8a.apk"
-    },
-    {
      "name": "app-release.apk",
-     "size": 33723329,
-     "size_human": "32.2 MB",
+     "size": 42116116,
+     "size_human": "40.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v0.1.4/app-release.apk"
-    },
-    {
-     "name": "kharcha-armv8a-release.apk",
-     "size": 33723329,
-     "size_human": "32.2 MB",
-     "platform": "android",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v0.1.4/kharcha-armv8a-release.apk"
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.0/app-release.apk"
     }
    ],
-   "updated": "2026-10-09",
-   "license": "Apache-2.0",
+   "updated": "2026-12-07",
+   "license": "NOASSERTION",
    "stars": 2,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/AkashPriyadarshii/kharcha/main/android-app/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+   "language": "TypeScript",
+   "icon": "https://raw.githubusercontent.com/AkashPriyadarshii/kharcha/main/assets/images/icon.png"
   },
   {
    "name": "NeoFit",
@@ -2445,6 +2431,51 @@
    "stars": 2,
    "language": "Jupyter Notebook",
    "icon": "https://raw.githubusercontent.com/Dev-VardhanX/PyazLens/main/PyazLens/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+  },
+  {
+   "name": "Storeapp",
+   "description": "Bansify Store for Android (com.bansify.store) - the app store built for India. Browse and install open source and first-party APKs, follow releases from your favourite apps and keep them updated without Play Store. Kotlin and Jetpack Compose, lightweight, ad-free and open source, by Gothwad Tech...",
+   "developer": "Bansify",
+   "repo": "GothwadTech/storeapp",
+   "repo_url": "https://github.com/Bansify/storeapp",
+   "version": "v1.0.30",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 21109885,
+   "size_human": "20.1 MB",
+   "release_url": "https://github.com/Bansify/storeapp/releases/tag/v1.0.30",
+   "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "KiwiStore-v1.0.30-Debug.apk",
+     "size": 21109885,
+     "size_human": "20.1 MB",
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "KiwiStore-v1.0.30-Debug.apk",
+     "size": 21109885,
+     "size_human": "20.1 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk"
+    },
+    {
+     "name": "KiwiStore-v1.0.30-Release.apk",
+     "size": 14062341,
+     "size_human": "13.4 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Release.apk"
+    }
+   ],
+   "updated": "2026-11-29",
+   "license": "",
+   "stars": 2,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/GothwadTech/storeapp/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Syntropy",
@@ -4192,51 +4223,6 @@
    "stars": 1,
    "language": "Java",
    "icon": "https://raw.githubusercontent.com/sajalverma17/Spring/master/app/src/main/res/mipmap-xxxhdpi/app_icon1.png"
-  },
-  {
-   "name": "Storeapp",
-   "description": "Bansify Store for Android (com.bansify.store) - the app store built for India. Browse and install open source and first-party APKs, follow releases from your favourite apps and keep them updated without Play Store. Kotlin and Jetpack Compose, lightweight, ad-free and open source, by Gothwad Tech...",
-   "developer": "Bansify",
-   "repo": "GothwadTech/storeapp",
-   "repo_url": "https://github.com/Bansify/storeapp",
-   "version": "v1.0.30",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 21109885,
-   "size_human": "20.1 MB",
-   "release_url": "https://github.com/Bansify/storeapp/releases/tag/v1.0.30",
-   "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "KiwiStore-v1.0.30-Debug.apk",
-     "size": 21109885,
-     "size_human": "20.1 MB",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "KiwiStore-v1.0.30-Debug.apk",
-     "size": 21109885,
-     "size_human": "20.1 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Debug.apk"
-    },
-    {
-     "name": "KiwiStore-v1.0.30-Release.apk",
-     "size": 14062341,
-     "size_human": "13.4 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/storeapp/releases/download/v1.0.30/KiwiStore-v1.0.30-Release.apk"
-    }
-   ],
-   "updated": "2026-11-29",
-   "license": "",
-   "stars": 1,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/GothwadTech/storeapp/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Swadeshi Store Android",
@@ -7161,33 +7147,33 @@
    "developer": "JyotirmoyLaha",
    "repo": "JyotirmoyLaha/phatak-live",
    "repo_url": "https://github.com/JyotirmoyLaha/phatak-live",
-   "version": "v1.3.8",
+   "version": "v1.4.0",
    "platforms": [
     "android"
    ],
    "file_size": 8035262,
    "size_human": "7.7 MB",
-   "release_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/tag/v1.3.8",
-   "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.3.8/PhatakLive-v1.3.8.apk",
+   "release_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/tag/v1.4.0",
+   "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.0/PhatakLive-v1.4.0.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "PhatakLive-v1.3.8.apk",
+     "name": "PhatakLive-v1.4.0.apk",
      "size": 8035262,
      "size_human": "7.7 MB",
-     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.3.8/PhatakLive-v1.3.8.apk"
+     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.0/PhatakLive-v1.4.0.apk"
     }
    ],
    "assets": [
     {
-     "name": "PhatakLive-v1.3.8.apk",
+     "name": "PhatakLive-v1.4.0.apk",
      "size": 8035262,
      "size_human": "7.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.3.8/PhatakLive-v1.3.8.apk"
+     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.0/PhatakLive-v1.4.0.apk"
     }
    ],
-   "updated": "2026-11-15",
+   "updated": "2026-12-07",
    "license": "MIT",
    "stars": 0,
    "language": "Kotlin",
