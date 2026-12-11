@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:12:31Z",
+ "generated": "2026-12-11T19:35:25Z",
  "source": "GitHub Releases",
  "count": 188,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48831,
+   "stars": 48845,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6102,
+   "stars": 6105,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -328,7 +328,7 @@
    ],
    "updated": "2026-10-14",
    "license": "MIT",
-   "stars": 164,
+   "stars": 163,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/coding-parrot/pothole-reporter/main/android-app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -555,7 +555,7 @@
    ],
    "updated": "2026-09-01",
    "license": "Apache-2.0",
-   "stars": 43,
+   "stars": 44,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/cis-india/Wikisource-Reader/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -717,42 +717,42 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.350",
+   "version": "v1.0.358",
    "platforms": [
     "android"
    ],
-   "file_size": 198800665,
-   "size_human": "189.6 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.350",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.350/BansifyBrowser-v1.0.350-Debug.apk",
+   "file_size": 199290555,
+   "size_human": "190.1 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.358",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.358/BansifyBrowser-v1.0.358-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.350-Debug.apk",
-     "size": 198800665,
-     "size_human": "189.6 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.350/BansifyBrowser-v1.0.350-Debug.apk"
+     "name": "BansifyBrowser-v1.0.358-Debug.apk",
+     "size": 199290555,
+     "size_human": "190.1 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.358/BansifyBrowser-v1.0.358-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.350-Debug.apk",
-     "size": 198800665,
-     "size_human": "189.6 MB",
+     "name": "BansifyBrowser-v1.0.358-Debug.apk",
+     "size": 199290555,
+     "size_human": "190.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.350/BansifyBrowser-v1.0.350-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.358/BansifyBrowser-v1.0.358-Debug.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.350-Release.apk",
-     "size": 91782683,
-     "size_human": "87.5 MB",
+     "name": "BansifyBrowser-v1.0.358-Release.apk",
+     "size": 92081793,
+     "size_human": "87.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.350/BansifyBrowser-v1.0.350-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.358/BansifyBrowser-v1.0.358-Release.apk"
     }
    ],
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "license": "GPL-3.0",
-   "stars": 23,
+   "stars": 24,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -1521,6 +1521,58 @@
    "icon": "https://raw.githubusercontent.com/rajureddi/TurantPay/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
   },
   {
+   "name": "FresherFlow",
+   "description": "Verified jobs, internships, and walk-in opportunities for students and fresh graduates across India.",
+   "developer": "FresherFlow",
+   "repo": "FresherFlow/FresherFlow",
+   "repo_url": "https://github.com/FresherFlow/FresherFlow",
+   "version": "v1.3.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 67049294,
+   "size_human": "63.9 MB",
+   "release_url": "https://github.com/FresherFlow/FresherFlow/releases/tag/v1.3.0",
+   "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "FresherFlow-universal.apk",
+     "size": 67049294,
+     "size_human": "63.9 MB",
+     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "FresherFlow-universal.apk",
+     "size": 67049294,
+     "size_human": "63.9 MB",
+     "platform": "android",
+     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk"
+    },
+    {
+     "name": "app-armeabi-v7a-release.apk",
+     "size": 42192547,
+     "size_human": "40.2 MB",
+     "platform": "android",
+     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/app-armeabi-v7a-release.apk"
+    },
+    {
+     "name": "FresherFlow.apk",
+     "size": 49812087,
+     "size_human": "47.5 MB",
+     "platform": "android",
+     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow.apk"
+    }
+   ],
+   "updated": "2026-12-06",
+   "license": "MIT",
+   "stars": 5,
+   "language": "TypeScript",
+   "icon": "https://raw.githubusercontent.com/FresherFlow/FresherFlow/main/apps/mobile/assets/icon.png"
+  },
+  {
    "name": "Movix",
    "description": "🎬 MOVIX - High-Speed 4K Movie & Series Streaming App for Android, Windows & Mac with Universal Multi-Language Regional Audio (Hindi, Tamil, Telugu), Ad-Free Cinema Engine & PWA",
    "developer": "muthumanikandanb2005-ux",
@@ -1709,58 +1761,6 @@
    "stars": 4,
    "language": "Java",
    "icon": "https://raw.githubusercontent.com/shaheennamboori/CovidHotspotsKerala/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "FresherFlow",
-   "description": "Verified jobs, internships, and walk-in opportunities for students and fresh graduates across India.",
-   "developer": "FresherFlow",
-   "repo": "FresherFlow/FresherFlow",
-   "repo_url": "https://github.com/FresherFlow/FresherFlow",
-   "version": "v1.3.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 67049294,
-   "size_human": "63.9 MB",
-   "release_url": "https://github.com/FresherFlow/FresherFlow/releases/tag/v1.3.0",
-   "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "FresherFlow-universal.apk",
-     "size": 67049294,
-     "size_human": "63.9 MB",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "FresherFlow-universal.apk",
-     "size": 67049294,
-     "size_human": "63.9 MB",
-     "platform": "android",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow-universal.apk"
-    },
-    {
-     "name": "app-armeabi-v7a-release.apk",
-     "size": 42192547,
-     "size_human": "40.2 MB",
-     "platform": "android",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/app-armeabi-v7a-release.apk"
-    },
-    {
-     "name": "FresherFlow.apk",
-     "size": 49812087,
-     "size_human": "47.5 MB",
-     "platform": "android",
-     "download_url": "https://github.com/FresherFlow/FresherFlow/releases/download/v1.3.0/FresherFlow.apk"
-    }
-   ],
-   "updated": "2026-12-06",
-   "license": "MIT",
-   "stars": 4,
-   "language": "TypeScript",
-   "icon": "https://raw.githubusercontent.com/FresherFlow/FresherFlow/main/apps/mobile/assets/icon.png"
   },
   {
    "name": "ScreenSaathi",
@@ -2293,33 +2293,33 @@
    "developer": "AkashPriyadarshii",
    "repo": "AkashPriyadarshii/kharcha",
    "repo_url": "https://github.com/AkashPriyadarshii/kharcha",
-   "version": "v1.0.2",
+   "version": "v1.0.5",
    "platforms": [
     "android"
    ],
-   "file_size": 55434270,
+   "file_size": 55456874,
    "size_human": "52.9 MB",
-   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.2",
-   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.2/kharcha-v1.0.2-arm64-v8a.apk",
+   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.5",
+   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.5/kharcha-v1.0.5-arm64-v8a.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "kharcha-v1.0.2-arm64-v8a.apk",
-     "size": 55434270,
+     "name": "kharcha-v1.0.5-arm64-v8a.apk",
+     "size": 55456874,
      "size_human": "52.9 MB",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.2/kharcha-v1.0.2-arm64-v8a.apk"
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.5/kharcha-v1.0.5-arm64-v8a.apk"
     }
    ],
    "assets": [
     {
-     "name": "kharcha-v1.0.2-arm64-v8a.apk",
-     "size": 55434270,
+     "name": "kharcha-v1.0.5-arm64-v8a.apk",
+     "size": 55456874,
      "size_human": "52.9 MB",
      "platform": "android",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.2/kharcha-v1.0.2-arm64-v8a.apk"
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.5/kharcha-v1.0.5-arm64-v8a.apk"
     }
    ],
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "license": "NOASSERTION",
    "stars": 2,
    "language": "TypeScript",
@@ -7146,33 +7146,33 @@
    "developer": "JyotirmoyLaha",
    "repo": "JyotirmoyLaha/phatak-live",
    "repo_url": "https://github.com/JyotirmoyLaha/phatak-live",
-   "version": "v1.4.0",
+   "version": "v1.4.1",
    "platforms": [
     "android"
    ],
    "file_size": 8035262,
    "size_human": "7.7 MB",
-   "release_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/tag/v1.4.0",
-   "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.0/PhatakLive-v1.4.0.apk",
+   "release_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/tag/v1.4.1",
+   "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.1/PhatakLive-v1.4.1.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "PhatakLive-v1.4.0.apk",
+     "name": "PhatakLive-v1.4.1.apk",
      "size": 8035262,
      "size_human": "7.7 MB",
-     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.0/PhatakLive-v1.4.0.apk"
+     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.1/PhatakLive-v1.4.1.apk"
     }
    ],
    "assets": [
     {
-     "name": "PhatakLive-v1.4.0.apk",
+     "name": "PhatakLive-v1.4.1.apk",
      "size": 8035262,
      "size_human": "7.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.0/PhatakLive-v1.4.0.apk"
+     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.1/PhatakLive-v1.4.1.apk"
     }
    ],
-   "updated": "2026-12-07",
+   "updated": "2026-12-11",
    "license": "MIT",
    "stars": 0,
    "language": "Kotlin",
@@ -7336,33 +7336,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "sms-guard-v1.1.20",
+   "version": "kurippu-v1.4",
    "platforms": [
     "android"
    ],
-   "file_size": 12791772,
-   "size_human": "12.2 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/sms-guard-v1.1.20",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.20/SMS-Guard-v1.1.20.apk",
+   "file_size": 7302471,
+   "size_human": "7.0 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/kurippu-v1.4",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/kurippu-v1.4/Kurippu-v1.4.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "SMS-Guard-v1.1.20.apk",
-     "size": 12791772,
-     "size_human": "12.2 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.20/SMS-Guard-v1.1.20.apk"
+     "name": "Kurippu-v1.4.apk",
+     "size": 7302471,
+     "size_human": "7.0 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/kurippu-v1.4/Kurippu-v1.4.apk"
     }
    ],
    "assets": [
     {
-     "name": "SMS-Guard-v1.1.20.apk",
-     "size": 12791772,
-     "size_human": "12.2 MB",
+     "name": "Kurippu-v1.4.apk",
+     "size": 7302471,
+     "size_human": "7.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.20/SMS-Guard-v1.1.20.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/kurippu-v1.4/Kurippu-v1.4.apk"
     }
    ],
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "license": "GPL-3.0",
    "stars": 0,
    "language": "Kotlin",
