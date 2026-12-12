@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:35:25Z",
+ "generated": "2026-12-12T18:13:30Z",
  "source": "GitHub Releases",
  "count": 188,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48845,
+   "stars": 48857,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6105,
+   "stars": 6113,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -717,40 +717,40 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.358",
+   "version": "v1.0.359",
    "platforms": [
     "android"
    ],
    "file_size": 199290555,
    "size_human": "190.1 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.358",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.358/BansifyBrowser-v1.0.358-Debug.apk",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.359",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.359/BansifyBrowser-v1.0.359-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.358-Debug.apk",
+     "name": "BansifyBrowser-v1.0.359-Debug.apk",
      "size": 199290555,
      "size_human": "190.1 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.358/BansifyBrowser-v1.0.358-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.359/BansifyBrowser-v1.0.359-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.358-Debug.apk",
+     "name": "BansifyBrowser-v1.0.359-Debug.apk",
      "size": 199290555,
      "size_human": "190.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.358/BansifyBrowser-v1.0.358-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.359/BansifyBrowser-v1.0.359-Debug.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.358-Release.apk",
+     "name": "BansifyBrowser-v1.0.359-Release.apk",
      "size": 92081793,
      "size_human": "87.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.358/BansifyBrowser-v1.0.358-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.359/BansifyBrowser-v1.0.359-Release.apk"
     }
    ],
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "license": "GPL-3.0",
    "stars": 24,
    "language": "Kotlin",
@@ -797,7 +797,7 @@
    ],
    "updated": "2026-10-22",
    "license": "GPL-3.0",
-   "stars": 23,
+   "stars": 24,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/AIM-IT4/kosh/main/fastlane/metadata/android/en-US/images/icon.png"
   },
@@ -1521,6 +1521,44 @@
    "icon": "https://raw.githubusercontent.com/rajureddi/TurantPay/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
   },
   {
+   "name": "Movix",
+   "description": "🎬 MOVIX - High-Speed 4K Movie & Series Streaming App for Android, Windows & Mac with Universal Multi-Language Regional Audio (Hindi, Tamil, Telugu), Ad-Free Cinema Engine & PWA",
+   "developer": "muthumanikandanb2005-ux",
+   "repo": "muthumanikandanb2005-ux/Movix",
+   "repo_url": "https://github.com/muthumanikandanb2005-ux/Movix",
+   "version": "v2.3.2",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 16001457,
+   "size_human": "15.3 MB",
+   "release_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/tag/v2.3.2",
+   "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "movix-app-v2.3.2.apk",
+     "size": 16001457,
+     "size_human": "15.3 MB",
+     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "movix-app-v2.3.2.apk",
+     "size": 16001457,
+     "size_human": "15.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
+    }
+   ],
+   "updated": "2026-11-24",
+   "license": "",
+   "stars": 6,
+   "language": "TypeScript",
+   "icon": "https://raw.githubusercontent.com/muthumanikandanb2005-ux/Movix/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
    "name": "FresherFlow",
    "description": "Verified jobs, internships, and walk-in opportunities for students and fresh graduates across India.",
    "developer": "FresherFlow",
@@ -1571,44 +1609,6 @@
    "stars": 5,
    "language": "TypeScript",
    "icon": "https://raw.githubusercontent.com/FresherFlow/FresherFlow/main/apps/mobile/assets/icon.png"
-  },
-  {
-   "name": "Movix",
-   "description": "🎬 MOVIX - High-Speed 4K Movie & Series Streaming App for Android, Windows & Mac with Universal Multi-Language Regional Audio (Hindi, Tamil, Telugu), Ad-Free Cinema Engine & PWA",
-   "developer": "muthumanikandanb2005-ux",
-   "repo": "muthumanikandanb2005-ux/Movix",
-   "repo_url": "https://github.com/muthumanikandanb2005-ux/Movix",
-   "version": "v2.3.2",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 16001457,
-   "size_human": "15.3 MB",
-   "release_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/tag/v2.3.2",
-   "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "movix-app-v2.3.2.apk",
-     "size": 16001457,
-     "size_human": "15.3 MB",
-     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "movix-app-v2.3.2.apk",
-     "size": 16001457,
-     "size_human": "15.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
-    }
-   ],
-   "updated": "2026-11-24",
-   "license": "",
-   "stars": 5,
-   "language": "TypeScript",
-   "icon": "https://raw.githubusercontent.com/muthumanikandanb2005-ux/Movix/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Truth In Song",
@@ -2152,98 +2152,98 @@
    "developer": "madhanprasath1307",
    "repo": "madhanprasath1307/invoiceo",
    "repo_url": "https://github.com/madhanprasath1307/invoiceo",
-   "version": "v1.0.16",
+   "version": "v1.0.17",
    "platforms": [
     "windows",
     "macos",
     "linux"
    ],
-   "file_size": 19632196,
+   "file_size": 19642934,
    "size_human": "18.7 MB",
-   "release_url": "https://github.com/madhanprasath1307/invoiceo/releases/tag/v1.0.16",
-   "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/invoiceo-1.0.16-windows-setup.exe",
+   "release_url": "https://github.com/madhanprasath1307/invoiceo/releases/tag/v1.0.17",
+   "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe",
    "downloads": [
     {
      "platform": "windows",
-     "name": "invoiceo-1.0.16-windows-setup.exe",
-     "size": 19632196,
+     "name": "invoiceo-1.0.17-windows-setup.exe",
+     "size": 19642934,
      "size_human": "18.7 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/invoiceo-1.0.16-windows-setup.exe"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe"
     },
     {
      "platform": "macos",
-     "name": "invoiceo-1.0.16-macos.dmg",
-     "size": 34455574,
+     "name": "invoiceo-1.0.17-macos.dmg",
+     "size": 34486426,
      "size_human": "32.9 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/invoiceo-1.0.16-macos.dmg"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-macos.dmg"
     },
     {
      "platform": "linux",
-     "name": "Invoiceo-1.0.16-x86_64.AppImage",
-     "size": 29837816,
+     "name": "Invoiceo-1.0.17-x86_64.AppImage",
+     "size": 29850104,
      "size_human": "28.5 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/Invoiceo-1.0.16-x86_64.AppImage"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-x86_64.AppImage"
     }
    ],
    "assets": [
     {
-     "name": "invoiceo-1.0.16-windows-setup.exe",
-     "size": 19632196,
+     "name": "invoiceo-1.0.17-windows-setup.exe",
+     "size": 19642934,
      "size_human": "18.7 MB",
      "platform": "windows",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/invoiceo-1.0.16-windows-setup.exe"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe"
     },
     {
      "name": "Invoiceo-Setup-Windows.exe",
-     "size": 19632196,
+     "size": 19642934,
      "size_human": "18.7 MB",
      "platform": "windows",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/Invoiceo-Setup-Windows.exe"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Setup-Windows.exe"
     },
     {
-     "name": "invoiceo-1.0.16-macos.dmg",
-     "size": 34455574,
+     "name": "invoiceo-1.0.17-macos.dmg",
+     "size": 34486426,
      "size_human": "32.9 MB",
      "platform": "macos",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/invoiceo-1.0.16-macos.dmg"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-macos.dmg"
     },
     {
      "name": "Invoiceo-macOS.dmg",
-     "size": 34455574,
+     "size": 34486426,
      "size_human": "32.9 MB",
      "platform": "macos",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/Invoiceo-macOS.dmg"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-macOS.dmg"
     },
     {
-     "name": "Invoiceo-1.0.16-x86_64.AppImage",
-     "size": 29837816,
+     "name": "Invoiceo-1.0.17-x86_64.AppImage",
+     "size": 29850104,
      "size_human": "28.5 MB",
      "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/Invoiceo-1.0.16-x86_64.AppImage"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-x86_64.AppImage"
     },
     {
      "name": "Invoiceo-Linux.AppImage",
-     "size": 29837816,
+     "size": 29850104,
      "size_human": "28.5 MB",
      "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/Invoiceo-Linux.AppImage"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Linux.AppImage"
     },
     {
-     "name": "Invoiceo-1.0.16-ubuntu22.deb",
-     "size": 24817072,
+     "name": "Invoiceo-1.0.17-ubuntu22.deb",
+     "size": 24821398,
      "size_human": "23.7 MB",
      "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/Invoiceo-1.0.16-ubuntu22.deb"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-ubuntu22.deb"
     },
     {
      "name": "Invoiceo-Linux.deb",
-     "size": 24817072,
+     "size": 24821398,
      "size_human": "23.7 MB",
      "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.16/Invoiceo-Linux.deb"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Linux.deb"
     }
    ],
-   "updated": "2026-12-09",
+   "updated": "2026-12-12",
    "license": "MIT",
    "stars": 2,
    "language": "Dart",
@@ -3566,7 +3566,7 @@
   },
   {
    "name": "Nijatva Browser",
-   "description": "Privacy-first Android browser on the system WebView: containers, tracker and ad blocking, reader mode, native text-to-speech. No Google Play Services.",
+   "description": "Android browser on the system WebView: containers, tracker blocking, reader mode, text-to-speech",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-browser",
    "repo_url": "https://github.com/nijatva/nijatva-browser",
@@ -3574,7 +3574,7 @@
    "platforms": [
     "android"
    ],
-   "file_size": 9453424,
+   "file_size": 9453428,
    "size_human": "9.0 MB",
    "release_url": "https://github.com/nijatva/nijatva-browser/releases/tag/latest",
    "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk",
@@ -3582,7 +3582,7 @@
     {
      "platform": "android",
      "name": "Nijatva-debug.apk",
-     "size": 9453424,
+     "size": 9453428,
      "size_human": "9.0 MB",
      "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk"
     }
@@ -3590,21 +3590,21 @@
    "assets": [
     {
      "name": "Nijatva-debug.apk",
-     "size": 9453424,
+     "size": 9453428,
      "size_human": "9.0 MB",
      "platform": "android",
      "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk"
     }
    ],
    "updated": "2026-10-28",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/nijatva/nijatva-browser/main/docs/icon-192.png"
   },
   {
    "name": "Nijatva Camera",
-   "description": "Camera2 camera app for Android: manual controls, RAW, night stacking, exposure fusion, panorama. Package com.nijatva.camera.",
+   "description": "Camera2 app with manual controls, RAW and DNG, night stacking and panorama",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-camera",
    "repo_url": "https://github.com/nijatva/nijatva-camera",
@@ -3642,14 +3642,14 @@
     }
    ],
    "updated": "2026-11-16",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/nijatva/nijatva-camera/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Nijatva Contacts",
-   "description": "Nijatva Contacts - private, offline contacts app for Android with groups, favourites, VCF import/export and optional Zoho sync. Package com.nijatva.contacts.",
+   "description": "Contacts with groups, favourites and VCF import and export",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-contacts",
    "repo_url": "https://github.com/nijatva/nijatva-contacts",
@@ -3680,14 +3680,14 @@
     }
    ],
    "updated": "2026-11-18",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Java",
    "icon": ""
   },
   {
    "name": "Nijatva Dialer",
-   "description": "Nijatva Dialer - private, offline phone call, contacts and SMS app for Android. No ads, no trackers, no internet permission. Package com.nijatva.dialer.",
+   "description": "Phone app with call log, contacts and SMS in one place",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-dialer",
    "repo_url": "https://github.com/nijatva/nijatva-dialer",
@@ -3718,7 +3718,7 @@
     }
    ],
    "updated": "2026-11-18",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Java",
    "icon": ""
@@ -3756,14 +3756,14 @@
     }
    ],
    "updated": "2026-11-16",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/nijatva/nijatva-gallery/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Nijatva Messages",
-   "description": "Nijatva Messages - private SMS app for Android with smart categories, OTP detection, search and a dark interface. Package com.nijatva.messages.",
+   "description": "SMS with categories, OTP detection and search",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-messages",
    "repo_url": "https://github.com/nijatva/nijatva-messages",
@@ -3794,14 +3794,14 @@
     }
    ],
    "updated": "2026-11-18",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Java",
    "icon": ""
   },
   {
    "name": "Nijatva Music Player",
-   "description": "Nijatva Music - offline audio player (Android, Windows, macOS, Linux, Web) via Compose Multiplatform. Package com.nijatva.music.player.",
+   "description": "Offline audio player for Android, desktop and web",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-music-player",
    "repo_url": "https://github.com/nijatva/nijatva-music-player",
@@ -3832,14 +3832,14 @@
     }
    ],
    "updated": "2026-11-15",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/nijatva/nijatva-music-player/main/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Nijatva Notes",
-   "description": "Notes — a Nijatva app. No Google Play Services, no accounts, no ads, no analytics.",
+   "description": "Notes with search, tags and markdown",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-notes",
    "repo_url": "https://github.com/nijatva/nijatva-notes",
@@ -3870,14 +3870,14 @@
     }
    ],
    "updated": "2026-11-18",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Java",
    "icon": "https://raw.githubusercontent.com/nijatva/nijatva-notes/main/store/icon-512.png"
   },
   {
    "name": "Nijatva Photo Editor",
-   "description": "",
+   "description": "Crop, adjust and filter photos on the device",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-photo-editor",
    "repo_url": "https://github.com/nijatva/nijatva-photo-editor",
@@ -3908,14 +3908,14 @@
     }
    ],
    "updated": "2026-11-24",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/nijatva/nijatva-photo-editor/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Nijatva Photos",
-   "description": "Nijatva Photos — local-first Android gallery with on-device AI (ML Kit), Lens, albums, vault, trash and an in-app photo editor.",
+   "description": "Photo library with on-device labelling, albums, a vault and a trash",
    "developer": "nijatva",
    "repo": "nijatva/nijatva-photos",
    "repo_url": "https://github.com/nijatva/nijatva-photos",
@@ -3946,7 +3946,7 @@
     }
    ],
    "updated": "2026-11-15",
-   "license": "Apache-2.0",
+   "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/nijatva/nijatva-photos/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
@@ -5606,33 +5606,33 @@
    "developer": "Skanda-P-R",
    "repo": "Skanda-P-R/HoraJnana-Android-App",
    "repo_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App",
-   "version": "v26.2.30",
+   "version": "v26.3.34",
    "platforms": [
     "android"
    ],
-   "file_size": 20092995,
-   "size_human": "19.2 MB",
-   "release_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App/releases/tag/v26.2.30",
-   "download_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App/releases/download/v26.2.30/app-release.apk",
+   "file_size": 7369723,
+   "size_human": "7.0 MB",
+   "release_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App/releases/tag/v26.3.34",
+   "download_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App/releases/download/v26.3.34/app-release.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "app-release.apk",
-     "size": 20092995,
-     "size_human": "19.2 MB",
-     "download_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App/releases/download/v26.2.30/app-release.apk"
+     "size": 7369723,
+     "size_human": "7.0 MB",
+     "download_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App/releases/download/v26.3.34/app-release.apk"
     }
    ],
    "assets": [
     {
      "name": "app-release.apk",
-     "size": 20092995,
-     "size_human": "19.2 MB",
+     "size": 7369723,
+     "size_human": "7.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App/releases/download/v26.2.30/app-release.apk"
+     "download_url": "https://github.com/Skanda-P-R/HoraJnana-Android-App/releases/download/v26.3.34/app-release.apk"
     }
    ],
-   "updated": "2026-12-09",
+   "updated": "2026-12-12",
    "license": "NOASSERTION",
    "stars": 0,
    "language": "Kotlin",
@@ -7336,33 +7336,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "kurippu-v1.4",
+   "version": "daily-collection-v1.0",
    "platforms": [
     "android"
    ],
-   "file_size": 7302471,
-   "size_human": "7.0 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/kurippu-v1.4",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/kurippu-v1.4/Kurippu-v1.4.apk",
+   "file_size": 7499563,
+   "size_human": "7.2 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/daily-collection-v1.0",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.0/Daily-Collection-v1.0.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Kurippu-v1.4.apk",
-     "size": 7302471,
-     "size_human": "7.0 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/kurippu-v1.4/Kurippu-v1.4.apk"
+     "name": "Daily-Collection-v1.0.apk",
+     "size": 7499563,
+     "size_human": "7.2 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.0/Daily-Collection-v1.0.apk"
     }
    ],
    "assets": [
     {
-     "name": "Kurippu-v1.4.apk",
-     "size": 7302471,
-     "size_human": "7.0 MB",
+     "name": "Daily-Collection-v1.0.apk",
+     "size": 7499563,
+     "size_human": "7.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/kurippu-v1.4/Kurippu-v1.4.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.0/Daily-Collection-v1.0.apk"
     }
    ],
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "license": "GPL-3.0",
    "stars": 0,
    "language": "Kotlin",
