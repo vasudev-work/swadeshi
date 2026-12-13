@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:13:30Z",
+ "generated": "2026-12-13T17:41:47Z",
  "source": "GitHub Releases",
  "count": 188,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48857,
+   "stars": 48864,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6113,
+   "stars": 6120,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 351,
+   "stars": 352,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -717,40 +717,40 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.359",
+   "version": "v1.0.365",
    "platforms": [
     "android"
    ],
-   "file_size": 199290555,
-   "size_human": "190.1 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.359",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.359/BansifyBrowser-v1.0.359-Debug.apk",
+   "file_size": 198724784,
+   "size_human": "189.5 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.365",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.365/BansifyBrowser-v1.0.365-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.359-Debug.apk",
-     "size": 199290555,
-     "size_human": "190.1 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.359/BansifyBrowser-v1.0.359-Debug.apk"
+     "name": "BansifyBrowser-v1.0.365-Debug.apk",
+     "size": 198724784,
+     "size_human": "189.5 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.365/BansifyBrowser-v1.0.365-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.359-Debug.apk",
-     "size": 199290555,
-     "size_human": "190.1 MB",
+     "name": "BansifyBrowser-v1.0.365-Debug.apk",
+     "size": 198724784,
+     "size_human": "189.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.359/BansifyBrowser-v1.0.359-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.365/BansifyBrowser-v1.0.365-Debug.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.359-Release.apk",
-     "size": 92081793,
-     "size_human": "87.8 MB",
+     "name": "BansifyBrowser-v1.0.365-Release.apk",
+     "size": 91606372,
+     "size_human": "87.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.359/BansifyBrowser-v1.0.359-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.365/BansifyBrowser-v1.0.365-Release.apk"
     }
    ],
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "license": "GPL-3.0",
    "stars": 24,
    "language": "Kotlin",
@@ -1839,6 +1839,44 @@
    "icon": "https://raw.githubusercontent.com/dilipsuthar264/echolite-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
   },
   {
+   "name": "NeoFit",
+   "description": "Neo Fit - a science-informed Indian health & fitness app (Kotlin/Compose). Calorie tracking for Indian foods, Health Connect, workouts, wellness. Free for non-commercial use.",
+   "developer": "naveenneog",
+   "repo": "naveenneog/NeoFit",
+   "repo_url": "https://github.com/naveenneog/NeoFit",
+   "version": "v1.4.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 68766443,
+   "size_human": "65.6 MB",
+   "release_url": "https://github.com/naveenneog/NeoFit/releases/tag/v1.4.0",
+   "download_url": "https://github.com/naveenneog/NeoFit/releases/download/v1.4.0/NeoFit-v1.4.0.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "NeoFit-v1.4.0.apk",
+     "size": 68766443,
+     "size_human": "65.6 MB",
+     "download_url": "https://github.com/naveenneog/NeoFit/releases/download/v1.4.0/NeoFit-v1.4.0.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "NeoFit-v1.4.0.apk",
+     "size": 68766443,
+     "size_human": "65.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/naveenneog/NeoFit/releases/download/v1.4.0/NeoFit-v1.4.0.apk"
+    }
+   ],
+   "updated": "2026-07-06",
+   "license": "NOASSERTION",
+   "stars": 3,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/naveenneog/NeoFit/main/tooling/neofit_logo.png"
+  },
+  {
    "name": "Saukhyam VaccineTracker",
    "description": "Saukhyam is an Android Application that notifies users on Vaccine Availability in India based on user preferences and ensures that every user gets the jab",
    "developer": "gauravxdhingra",
@@ -2293,75 +2331,37 @@
    "developer": "AkashPriyadarshii",
    "repo": "AkashPriyadarshii/kharcha",
    "repo_url": "https://github.com/AkashPriyadarshii/kharcha",
-   "version": "v1.0.5",
+   "version": "v1.0.6",
    "platforms": [
     "android"
    ],
-   "file_size": 55456874,
-   "size_human": "52.9 MB",
-   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.5",
-   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.5/kharcha-v1.0.5-arm64-v8a.apk",
+   "file_size": 47745417,
+   "size_human": "45.5 MB",
+   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.6",
+   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.6/kharcha-v1.0.6-arm64-v8a.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "kharcha-v1.0.5-arm64-v8a.apk",
-     "size": 55456874,
-     "size_human": "52.9 MB",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.5/kharcha-v1.0.5-arm64-v8a.apk"
+     "name": "kharcha-v1.0.6-arm64-v8a.apk",
+     "size": 47745417,
+     "size_human": "45.5 MB",
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.6/kharcha-v1.0.6-arm64-v8a.apk"
     }
    ],
    "assets": [
     {
-     "name": "kharcha-v1.0.5-arm64-v8a.apk",
-     "size": 55456874,
-     "size_human": "52.9 MB",
+     "name": "kharcha-v1.0.6-arm64-v8a.apk",
+     "size": 47745417,
+     "size_human": "45.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.5/kharcha-v1.0.5-arm64-v8a.apk"
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.6/kharcha-v1.0.6-arm64-v8a.apk"
     }
    ],
-   "updated": "2026-12-11",
+   "updated": "2026-12-13",
    "license": "NOASSERTION",
    "stars": 2,
    "language": "TypeScript",
    "icon": "https://raw.githubusercontent.com/AkashPriyadarshii/kharcha/main/assets/images/icon.png"
-  },
-  {
-   "name": "NeoFit",
-   "description": "Neo Fit - a science-informed Indian health & fitness app (Kotlin/Compose). Calorie tracking for Indian foods, Health Connect, workouts, wellness. Free for non-commercial use.",
-   "developer": "naveenneog",
-   "repo": "naveenneog/NeoFit",
-   "repo_url": "https://github.com/naveenneog/NeoFit",
-   "version": "v1.4.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 68766443,
-   "size_human": "65.6 MB",
-   "release_url": "https://github.com/naveenneog/NeoFit/releases/tag/v1.4.0",
-   "download_url": "https://github.com/naveenneog/NeoFit/releases/download/v1.4.0/NeoFit-v1.4.0.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "NeoFit-v1.4.0.apk",
-     "size": 68766443,
-     "size_human": "65.6 MB",
-     "download_url": "https://github.com/naveenneog/NeoFit/releases/download/v1.4.0/NeoFit-v1.4.0.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "NeoFit-v1.4.0.apk",
-     "size": 68766443,
-     "size_human": "65.6 MB",
-     "platform": "android",
-     "download_url": "https://github.com/naveenneog/NeoFit/releases/download/v1.4.0/NeoFit-v1.4.0.apk"
-    }
-   ],
-   "updated": "2026-07-06",
-   "license": "NOASSERTION",
-   "stars": 2,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/naveenneog/NeoFit/main/tooling/neofit_logo.png"
   },
   {
    "name": "Notation Translator",
@@ -7336,33 +7336,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "daily-collection-v1.0",
+   "version": "sms-guard-v1.1.26",
    "platforms": [
     "android"
    ],
-   "file_size": 7499563,
-   "size_human": "7.2 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/daily-collection-v1.0",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.0/Daily-Collection-v1.0.apk",
+   "file_size": 56731287,
+   "size_human": "54.1 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/sms-guard-v1.1.26",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.26/SMS-Guard-v1.1.26.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Daily-Collection-v1.0.apk",
-     "size": 7499563,
-     "size_human": "7.2 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.0/Daily-Collection-v1.0.apk"
+     "name": "SMS-Guard-v1.1.26.apk",
+     "size": 56731287,
+     "size_human": "54.1 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.26/SMS-Guard-v1.1.26.apk"
     }
    ],
    "assets": [
     {
-     "name": "Daily-Collection-v1.0.apk",
-     "size": 7499563,
-     "size_human": "7.2 MB",
+     "name": "SMS-Guard-v1.1.26.apk",
+     "size": 56731287,
+     "size_human": "54.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.0/Daily-Collection-v1.0.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.26/SMS-Guard-v1.1.26.apk"
     }
    ],
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "license": "GPL-3.0",
    "stars": 0,
    "language": "Kotlin",
@@ -7374,33 +7374,33 @@
    "developer": "xANTHREXx",
    "repo": "xANTHREXx/saathi-app",
    "repo_url": "https://github.com/xANTHREXx/saathi-app",
-   "version": "v0.4",
+   "version": "v0.5",
    "platforms": [
     "android"
    ],
-   "file_size": 28717319,
-   "size_human": "27.4 MB",
-   "release_url": "https://github.com/xANTHREXx/saathi-app/releases/tag/v0.4",
-   "download_url": "https://github.com/xANTHREXx/saathi-app/releases/download/v0.4/saathi-v0.4.apk",
+   "file_size": 33185192,
+   "size_human": "31.6 MB",
+   "release_url": "https://github.com/xANTHREXx/saathi-app/releases/tag/v0.5",
+   "download_url": "https://github.com/xANTHREXx/saathi-app/releases/download/v0.5/saathi-v0.5.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "saathi-v0.4.apk",
-     "size": 28717319,
-     "size_human": "27.4 MB",
-     "download_url": "https://github.com/xANTHREXx/saathi-app/releases/download/v0.4/saathi-v0.4.apk"
+     "name": "saathi-v0.5.apk",
+     "size": 33185192,
+     "size_human": "31.6 MB",
+     "download_url": "https://github.com/xANTHREXx/saathi-app/releases/download/v0.5/saathi-v0.5.apk"
     }
    ],
    "assets": [
     {
-     "name": "saathi-v0.4.apk",
-     "size": 28717319,
-     "size_human": "27.4 MB",
+     "name": "saathi-v0.5.apk",
+     "size": 33185192,
+     "size_human": "31.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/xANTHREXx/saathi-app/releases/download/v0.4/saathi-v0.4.apk"
+     "download_url": "https://github.com/xANTHREXx/saathi-app/releases/download/v0.5/saathi-v0.5.apk"
     }
    ],
-   "updated": "2026-11-02",
+   "updated": "2026-12-13",
    "license": "MIT",
    "stars": 0,
    "language": "Kotlin",
