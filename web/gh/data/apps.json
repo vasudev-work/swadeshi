@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:41:47Z",
+ "generated": "2026-12-14T19:16:31Z",
  "source": "GitHub Releases",
  "count": 188,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48864,
+   "stars": 48880,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6120,
+   "stars": 6126,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -442,7 +442,7 @@
    ],
    "updated": "2026-10-12",
    "license": "AGPL-3.0",
-   "stars": 55,
+   "stars": 56,
    "language": "HTML",
    "icon": "https://raw.githubusercontent.com/xanb-ship-it/RezeDesign-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -593,7 +593,7 @@
    ],
    "updated": "2021-08-23",
    "license": "GPL-3.0",
-   "stars": 41,
+   "stars": 42,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/rezonance-india/app/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -717,40 +717,166 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.365",
+   "version": "v1.0.368",
    "platforms": [
     "android"
    ],
-   "file_size": 198724784,
-   "size_human": "189.5 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.365",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.365/BansifyBrowser-v1.0.365-Debug.apk",
+   "file_size": 357731337,
+   "size_human": "341.2 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.368",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-universal-Debug.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.365-Debug.apk",
-     "size": 198724784,
-     "size_human": "189.5 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.365/BansifyBrowser-v1.0.365-Debug.apk"
+     "name": "BansifyBrowser-v1.0.368-DualEngine-universal-Debug.apk",
+     "size": 357731337,
+     "size_human": "341.2 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-universal-Debug.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.365-Debug.apk",
-     "size": 198724784,
-     "size_human": "189.5 MB",
+     "name": "BansifyBrowser-v1.0.368-DualEngine-universal-Debug.apk",
+     "size": 357731337,
+     "size_human": "341.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.365/BansifyBrowser-v1.0.365-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-universal-Debug.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.365-Release.apk",
-     "size": 91606372,
+     "name": "BansifyBrowser-v1.0.368-DualEngine-universal-Release.apk",
+     "size": 314617045,
+     "size_human": "300.0 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-universal-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-DualEngine-arm64-v8a-Debug.apk",
+     "size": 115952759,
+     "size_human": "110.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-arm64-v8a-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-DualEngine-arm64-v8a-Release.apk",
+     "size": 91635147,
      "size_human": "87.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.365/BansifyBrowser-v1.0.365-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-arm64-v8a-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-universal-Debug.apk",
+     "size": 53954916,
+     "size_human": "51.5 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-universal-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-universal-Release.apk",
+     "size": 34167766,
+     "size_human": "32.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-universal-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-arm64-v8a-Debug.apk",
+     "size": 31999577,
+     "size_human": "30.5 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-arm64-v8a-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-arm64-v8a-Release.apk",
+     "size": 13739759,
+     "size_human": "13.1 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-arm64-v8a-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-DualEngine-armeabi-v7a-Debug.apk",
+     "size": 109927569,
+     "size_human": "104.8 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-armeabi-v7a-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-DualEngine-armeabi-v7a-Release.apk",
+     "size": 87879149,
+     "size_human": "83.8 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-armeabi-v7a-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-armeabi-v7a-Debug.apk",
+     "size": 31050287,
+     "size_human": "29.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-armeabi-v7a-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-armeabi-v7a-Release.apk",
+     "size": 12953337,
+     "size_human": "12.4 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-armeabi-v7a-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-DualEngine-x86-Debug.apk",
+     "size": 127459409,
+     "size_human": "121.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-x86-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-DualEngine-x86_64-Debug.apk",
+     "size": 122041512,
+     "size_human": "116.4 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-x86_64-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-DualEngine-x86-Release.apk",
+     "size": 100695397,
+     "size_human": "96.0 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-x86-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-DualEngine-x86_64-Release.apk",
+     "size": 96140696,
+     "size_human": "91.7 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-DualEngine-x86_64-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-x86-Debug.apk",
+     "size": 32701635,
+     "size_human": "31.2 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-x86-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-x86_64-Debug.apk",
+     "size": 32481498,
+     "size_human": "31.0 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-x86_64-Debug.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-x86-Release.apk",
+     "size": 14214865,
+     "size_human": "13.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-x86-Release.apk"
+    },
+    {
+     "name": "BansifyBrowser-v1.0.368-WebView-x86_64-Release.apk",
+     "size": 14063328,
+     "size_human": "13.4 MB",
+     "platform": "android",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.368/BansifyBrowser-v1.0.368-WebView-x86_64-Release.apk"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "license": "GPL-3.0",
    "stars": 24,
    "language": "Kotlin",
@@ -2331,33 +2457,33 @@
    "developer": "AkashPriyadarshii",
    "repo": "AkashPriyadarshii/kharcha",
    "repo_url": "https://github.com/AkashPriyadarshii/kharcha",
-   "version": "v1.0.6",
+   "version": "v1.0.7",
    "platforms": [
     "android"
    ],
-   "file_size": 47745417,
-   "size_human": "45.5 MB",
-   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.6",
-   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.6/kharcha-v1.0.6-arm64-v8a.apk",
+   "file_size": 48039072,
+   "size_human": "45.8 MB",
+   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.7",
+   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.7/kharcha-v1.0.7-arm64-v8a.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "kharcha-v1.0.6-arm64-v8a.apk",
-     "size": 47745417,
-     "size_human": "45.5 MB",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.6/kharcha-v1.0.6-arm64-v8a.apk"
+     "name": "kharcha-v1.0.7-arm64-v8a.apk",
+     "size": 48039072,
+     "size_human": "45.8 MB",
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.7/kharcha-v1.0.7-arm64-v8a.apk"
     }
    ],
    "assets": [
     {
-     "name": "kharcha-v1.0.6-arm64-v8a.apk",
-     "size": 47745417,
-     "size_human": "45.5 MB",
+     "name": "kharcha-v1.0.7-arm64-v8a.apk",
+     "size": 48039072,
+     "size_human": "45.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.6/kharcha-v1.0.6-arm64-v8a.apk"
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.7/kharcha-v1.0.7-arm64-v8a.apk"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "license": "NOASSERTION",
    "stars": 2,
    "language": "TypeScript",
@@ -3574,7 +3700,7 @@
    "platforms": [
     "android"
    ],
-   "file_size": 9453428,
+   "file_size": 9488572,
    "size_human": "9.0 MB",
    "release_url": "https://github.com/nijatva/nijatva-browser/releases/tag/latest",
    "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk",
@@ -3582,7 +3708,7 @@
     {
      "platform": "android",
      "name": "Nijatva-debug.apk",
-     "size": 9453428,
+     "size": 9488572,
      "size_human": "9.0 MB",
      "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk"
     }
@@ -3590,7 +3716,7 @@
    "assets": [
     {
      "name": "Nijatva-debug.apk",
-     "size": 9453428,
+     "size": 9488572,
      "size_human": "9.0 MB",
      "platform": "android",
      "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk"
@@ -6791,7 +6917,7 @@
   },
   {
    "name": "Offline Reel Captions",
-   "description": "Android app that adds captions to your Reels and Shorts automatically, fully offline. Speak Tamil, Tanglish, Telugu, Kannada, Malayalam, Hindi or English and get captions in English letters, English meaning or the original script, burned into the video. No upload, no account, free.",
+   "description": "Privacy-first Android app that adds captions to your Reels and Shorts automatically, fully offline and on-device. Speak Tamil, Tanglish, Telugu, Kannada, Malayalam, Hindi or English and get captions in English letters, English meaning or the original script, burned into the video. Zero data egres...",
    "developer": "R-Dilipkumar",
    "repo": "R-Dilipkumar/offline-reel-captions",
    "repo_url": "https://github.com/R-Dilipkumar/offline-reel-captions",
@@ -7336,33 +7462,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "sms-guard-v1.1.26",
+   "version": "pulseeq-v1.14",
    "platforms": [
     "android"
    ],
-   "file_size": 56731287,
-   "size_human": "54.1 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/sms-guard-v1.1.26",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.26/SMS-Guard-v1.1.26.apk",
+   "file_size": 12231329,
+   "size_human": "11.7 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/pulseeq-v1.14",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/pulseeq-v1.14/PulseEQ-v1.14.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "SMS-Guard-v1.1.26.apk",
-     "size": 56731287,
-     "size_human": "54.1 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.26/SMS-Guard-v1.1.26.apk"
+     "name": "PulseEQ-v1.14.apk",
+     "size": 12231329,
+     "size_human": "11.7 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/pulseeq-v1.14/PulseEQ-v1.14.apk"
     }
    ],
    "assets": [
     {
-     "name": "SMS-Guard-v1.1.26.apk",
-     "size": 56731287,
-     "size_human": "54.1 MB",
+     "name": "PulseEQ-v1.14.apk",
+     "size": 12231329,
+     "size_human": "11.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.26/SMS-Guard-v1.1.26.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/pulseeq-v1.14/PulseEQ-v1.14.apk"
     }
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "license": "GPL-3.0",
    "stars": 0,
    "language": "Kotlin",
