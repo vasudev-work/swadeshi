@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:07:15Z",
+ "generated": "2026-12-16T14:24:59Z",
  "source": "GitHub Releases",
  "count": 188,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48892,
+   "stars": 48899,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6136,
+   "stars": 6139,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -679,166 +679,61 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.376",
+   "version": "v1.0.381",
    "platforms": [
     "android"
    ],
-   "file_size": 357962957,
-   "size_human": "341.4 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.376",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-universal-Debug.apk",
+   "file_size": 91360867,
+   "size_human": "87.1 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.381",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.376-DualEngine-universal-Debug.apk",
-     "size": 357962957,
-     "size_human": "341.4 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-universal-Debug.apk"
+     "name": "BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk",
+     "size": 91360867,
+     "size_human": "87.1 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-universal-Debug.apk",
-     "size": 357962957,
-     "size_human": "341.4 MB",
+     "name": "BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk",
+     "size": 91360867,
+     "size_human": "87.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-universal-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-universal-Release.apk",
-     "size": 314256597,
-     "size_human": "299.7 MB",
+     "name": "BansifyBrowser-v1.0.381-WebView-universal-Release.apk",
+     "size": 33676285,
+     "size_human": "32.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-universal-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-WebView-universal-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-arm64-v8a-Debug.apk",
-     "size": 116184383,
-     "size_human": "110.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-arm64-v8a-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-arm64-v8a-Release.apk",
-     "size": 91270603,
-     "size_human": "87.0 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-arm64-v8a-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-universal-Debug.apk",
-     "size": 54181212,
-     "size_human": "51.7 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-universal-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-universal-Release.apk",
-     "size": 33598309,
-     "size_human": "32.0 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-universal-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-arm64-v8a-Debug.apk",
-     "size": 32225873,
-     "size_human": "30.7 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-arm64-v8a-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-arm64-v8a-Release.apk",
-     "size": 13170302,
+     "name": "BansifyBrowser-v1.0.381-WebView-arm64-v8a-Release.apk",
+     "size": 13248278,
      "size_human": "12.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-WebView-arm64-v8a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-armeabi-v7a-Debug.apk",
-     "size": 110159193,
-     "size_human": "105.1 MB",
+     "name": "BansifyBrowser-v1.0.381-DualEngine-armeabi-v7a-Release.apk",
+     "size": 87608965,
+     "size_human": "83.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-armeabi-v7a-Debug.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-DualEngine-armeabi-v7a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-armeabi-v7a-Release.apk",
-     "size": 87518701,
-     "size_human": "83.5 MB",
+     "name": "BansifyBrowser-v1.0.381-WebView-armeabi-v7a-Release.apk",
+     "size": 12457760,
+     "size_human": "11.9 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-armeabi-v7a-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-armeabi-v7a-Debug.apk",
-     "size": 31276583,
-     "size_human": "29.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-armeabi-v7a-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-armeabi-v7a-Release.apk",
-     "size": 12383880,
-     "size_human": "11.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-armeabi-v7a-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-x86-Debug.apk",
-     "size": 127691033,
-     "size_human": "121.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-x86-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-x86_64-Debug.apk",
-     "size": 122273136,
-     "size_human": "116.6 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-x86_64-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-x86-Release.apk",
-     "size": 100330853,
-     "size_human": "95.7 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-x86-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-DualEngine-x86_64-Release.apk",
-     "size": 95776152,
-     "size_human": "91.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-DualEngine-x86_64-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-x86-Debug.apk",
-     "size": 32927931,
-     "size_human": "31.4 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-x86-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-x86_64-Debug.apk",
-     "size": 32707794,
-     "size_human": "31.2 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-x86_64-Debug.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-x86-Release.apk",
-     "size": 13645408,
-     "size_human": "13.0 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-x86-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.376-WebView-x86_64-Release.apk",
-     "size": 13493871,
-     "size_human": "12.9 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.376/BansifyBrowser-v1.0.376-WebView-x86_64-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-WebView-armeabi-v7a-Release.apk"
     }
    ],
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "license": "GPL-3.0",
    "stars": 26,
    "language": "Kotlin",
