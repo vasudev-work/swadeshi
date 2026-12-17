@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:24:59Z",
+ "generated": "2026-12-17T09:50:50Z",
  "source": "GitHub Releases",
  "count": 188,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48899,
+   "stars": 48900,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6139,
+   "stars": 6143,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 352,
+   "stars": 353,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -679,63 +679,42 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.381",
+   "version": "v1.0.396",
    "platforms": [
     "android"
    ],
-   "file_size": 91360867,
-   "size_human": "87.1 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.381",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk",
+   "file_size": 89003818,
+   "size_human": "84.9 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.396",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.396/BansifyBrowser-v1.0.396-arm64-v8a-Release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk",
-     "size": 91360867,
-     "size_human": "87.1 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk"
+     "name": "BansifyBrowser-v1.0.396-arm64-v8a-Release.apk",
+     "size": 89003818,
+     "size_human": "84.9 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.396/BansifyBrowser-v1.0.396-arm64-v8a-Release.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk",
-     "size": 91360867,
-     "size_human": "87.1 MB",
+     "name": "BansifyBrowser-v1.0.396-arm64-v8a-Release.apk",
+     "size": 89003818,
+     "size_human": "84.9 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-DualEngine-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.396/BansifyBrowser-v1.0.396-arm64-v8a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.381-WebView-universal-Release.apk",
-     "size": 33676285,
-     "size_human": "32.1 MB",
+     "name": "BansifyBrowser-v1.0.396-armeabi-v7a-Release.apk",
+     "size": 86034250,
+     "size_human": "82.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-WebView-universal-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.381-WebView-arm64-v8a-Release.apk",
-     "size": 13248278,
-     "size_human": "12.6 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-WebView-arm64-v8a-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.381-DualEngine-armeabi-v7a-Release.apk",
-     "size": 87608965,
-     "size_human": "83.6 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-DualEngine-armeabi-v7a-Release.apk"
-    },
-    {
-     "name": "BansifyBrowser-v1.0.381-WebView-armeabi-v7a-Release.apk",
-     "size": 12457760,
-     "size_human": "11.9 MB",
-     "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.381/BansifyBrowser-v1.0.381-WebView-armeabi-v7a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.396/BansifyBrowser-v1.0.396-armeabi-v7a-Release.apk"
     }
    ],
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "license": "GPL-3.0",
-   "stars": 26,
+   "stars": 27,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
