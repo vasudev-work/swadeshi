@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:38:06Z",
+ "generated": "2026-12-19T09:14:17Z",
  "source": "GitHub Releases",
  "count": 188,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48908,
+   "stars": 48917,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6150,
+   "stars": 6154,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -442,7 +442,7 @@
    ],
    "updated": "2026-10-12",
    "license": "AGPL-3.0",
-   "stars": 58,
+   "stars": 59,
    "language": "HTML",
    "icon": "https://raw.githubusercontent.com/xanb-ship-it/RezeDesign-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -679,42 +679,42 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.398",
+   "version": "v1.0.406",
    "platforms": [
     "android"
    ],
-   "file_size": 82699993,
-   "size_human": "78.9 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.398",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.398/BansifyBrowser-v1.0.398-arm64-v8a-Release.apk",
+   "file_size": 82798297,
+   "size_human": "79.0 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.406",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.406/BansifyBrowser-v1.0.406-arm64-v8a-Release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.398-arm64-v8a-Release.apk",
-     "size": 82699993,
-     "size_human": "78.9 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.398/BansifyBrowser-v1.0.398-arm64-v8a-Release.apk"
+     "name": "BansifyBrowser-v1.0.406-arm64-v8a-Release.apk",
+     "size": 82798297,
+     "size_human": "79.0 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.406/BansifyBrowser-v1.0.406-arm64-v8a-Release.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.398-arm64-v8a-Release.apk",
-     "size": 82699993,
-     "size_human": "78.9 MB",
+     "name": "BansifyBrowser-v1.0.406-arm64-v8a-Release.apk",
+     "size": 82798297,
+     "size_human": "79.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.398/BansifyBrowser-v1.0.398-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.406/BansifyBrowser-v1.0.406-arm64-v8a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.398-armeabi-v7a-Release.apk",
-     "size": 79730425,
-     "size_human": "76.0 MB",
+     "name": "BansifyBrowser-v1.0.406-armeabi-v7a-Release.apk",
+     "size": 79828729,
+     "size_human": "76.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.398/BansifyBrowser-v1.0.398-armeabi-v7a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.406/BansifyBrowser-v1.0.406-armeabi-v7a-Release.apk"
     }
    ],
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "license": "GPL-3.0",
-   "stars": 28,
+   "stars": 29,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -4116,33 +4116,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "live-guard-v3.21",
+   "version": "tamilan-store-v0.31",
    "platforms": [
     "android"
    ],
-   "file_size": 14922211,
-   "size_human": "14.2 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/live-guard-v3.21",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.21/CleanSweep-v3.21.apk",
+   "file_size": 27692013,
+   "size_human": "26.4 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/tamilan-store-v0.31",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tamilan-store-v0.31/Tamilan-Store-v0.31.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "CleanSweep-v3.21.apk",
-     "size": 14922211,
-     "size_human": "14.2 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.21/CleanSweep-v3.21.apk"
+     "name": "Tamilan-Store-v0.31.apk",
+     "size": 27692013,
+     "size_human": "26.4 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tamilan-store-v0.31/Tamilan-Store-v0.31.apk"
     }
    ],
    "assets": [
     {
-     "name": "CleanSweep-v3.21.apk",
-     "size": 14922211,
-     "size_human": "14.2 MB",
+     "name": "Tamilan-Store-v0.31.apk",
+     "size": 27692013,
+     "size_human": "26.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.21/CleanSweep-v3.21.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tamilan-store-v0.31/Tamilan-Store-v0.31.apk"
     }
    ],
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
