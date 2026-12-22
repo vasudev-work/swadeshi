@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T10:35:47Z",
+ "generated": "2026-12-22T10:16:02Z",
  "source": "GitHub Releases",
- "count": 188,
+ "count": 189,
  "apps": [
   {
    "name": "Bruno",
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48944,
+   "stars": 48962,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6164,
+   "stars": 6170,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -679,42 +679,42 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.432",
+   "version": "v1.0.435",
    "platforms": [
     "android"
    ],
-   "file_size": 98649215,
+   "file_size": 98657407,
    "size_human": "94.1 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.432",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.432/BansifyBrowser-v1.0.432-arm64-v8a-Release.apk",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.435",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.435/BansifyBrowser-v1.0.435-arm64-v8a-Release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.432-arm64-v8a-Release.apk",
-     "size": 98649215,
+     "name": "BansifyBrowser-v1.0.435-arm64-v8a-Release.apk",
+     "size": 98657407,
      "size_human": "94.1 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.432/BansifyBrowser-v1.0.432-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.435/BansifyBrowser-v1.0.435-arm64-v8a-Release.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.432-arm64-v8a-Release.apk",
-     "size": 98649215,
+     "name": "BansifyBrowser-v1.0.435-arm64-v8a-Release.apk",
+     "size": 98657407,
      "size_human": "94.1 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.432/BansifyBrowser-v1.0.432-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.435/BansifyBrowser-v1.0.435-arm64-v8a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.432-armeabi-v7a-Release.apk",
-     "size": 95712417,
+     "name": "BansifyBrowser-v1.0.435-armeabi-v7a-Release.apk",
+     "size": 95716513,
      "size_human": "91.3 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.432/BansifyBrowser-v1.0.432-armeabi-v7a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.435/BansifyBrowser-v1.0.435-armeabi-v7a-Release.apk"
     }
    ],
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "license": "GPL-3.0",
-   "stars": 31,
+   "stars": 32,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -1151,6 +1151,44 @@
    "icon": "https://raw.githubusercontent.com/harinxrn/kerala-tv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
+   "name": "Kotoba Learn",
+   "description": "Kotoba — a free, offline-first language-learning Android app. Learn any of 12 languages (Japanese, English, Spanish, Hindi, Arabic…) with everything explained in your own language: vocabulary, example sentences, grammar patterns, roleplay, an offline dictionary and spaced repetition. Signed APK r...",
+   "developer": "codegeasse1",
+   "repo": "codegeasse1/kotoba-learn",
+   "repo_url": "https://github.com/codegeasse1/kotoba-learn",
+   "version": "v2.0.2",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 36309096,
+   "size_human": "34.6 MB",
+   "release_url": "https://github.com/codegeasse1/kotoba-learn/releases/tag/v2.0.2",
+   "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "app-release.apk",
+     "size": 36309096,
+     "size_human": "34.6 MB",
+     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "app-release.apk",
+     "size": 36309096,
+     "size_human": "34.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk"
+    }
+   ],
+   "updated": "2026-12-07",
+   "license": "MIT",
+   "stars": 10,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/codegeasse1/kotoba-learn/main/app/src/main/res/drawable-nodpi/ic_launcher_foreground.png"
+  },
+  {
    "name": "Newsup",
    "description": "AI fact-checker and crisis tracker for Indian news — Groq/Llama claim verification, RTI & NEET crisis timelines, built with Flutter + Supabase",
    "developer": "begoneeraj",
@@ -1201,44 +1239,6 @@
    "stars": 10,
    "language": "Python",
    "icon": "https://raw.githubusercontent.com/begoneeraj/Newsup/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Kotoba Learn",
-   "description": "Kotoba — a free, offline-first language-learning Android app. Learn any of 12 languages (Japanese, English, Spanish, Hindi, Arabic…) with everything explained in your own language: vocabulary, example sentences, grammar patterns, roleplay, an offline dictionary and spaced repetition. Signed APK r...",
-   "developer": "codegeasse1",
-   "repo": "codegeasse1/kotoba-learn",
-   "repo_url": "https://github.com/codegeasse1/kotoba-learn",
-   "version": "v2.0.2",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 36309096,
-   "size_human": "34.6 MB",
-   "release_url": "https://github.com/codegeasse1/kotoba-learn/releases/tag/v2.0.2",
-   "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "app-release.apk",
-     "size": 36309096,
-     "size_human": "34.6 MB",
-     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "app-release.apk",
-     "size": 36309096,
-     "size_human": "34.6 MB",
-     "platform": "android",
-     "download_url": "https://github.com/codegeasse1/kotoba-learn/releases/download/v2.0.2/app-release.apk"
-    }
-   ],
-   "updated": "2026-12-07",
-   "license": "MIT",
-   "stars": 9,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/codegeasse1/kotoba-learn/main/app/src/main/res/drawable-nodpi/ic_launcher_foreground.png"
   },
   {
    "name": "Speechflow   Android Text To Speech App",
@@ -2010,102 +2010,102 @@
    "developer": "DeepuExplainsAi",
    "repo": "DeepuExplainsAi/ALWAYSWISPR",
    "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
-   "version": "v4.1.12",
+   "version": "v5.1.4",
    "platforms": [
     "android",
     "windows",
     "macos",
     "linux"
    ],
-   "file_size": 381889,
-   "size_human": "373 KB",
-   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v4.1.12",
-   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-v4.1.12.apk",
+   "file_size": 391421,
+   "size_human": "382 KB",
+   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.1.4",
+   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-v5.1.4.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Wispr-by-Deepu-Gupta-v4.1.12.apk",
-     "size": 381889,
-     "size_human": "373 KB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-v4.1.12.apk"
+     "name": "Wispr-by-Deepu-Gupta-v5.1.4.apk",
+     "size": 391421,
+     "size_human": "382 KB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-v5.1.4.apk"
     },
     {
      "platform": "windows",
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-win-x64.exe",
-     "size": 121736528,
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-win-x64.exe",
+     "size": 121739602,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-win-x64.exe"
     },
     {
      "platform": "macos",
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-mac-arm64.dmg",
-     "size": 121701183,
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-mac-arm64.dmg",
+     "size": 121712615,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-mac-arm64.dmg"
     },
     {
      "platform": "linux",
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-linux-x86_64.AppImage",
-     "size": 126448930,
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-linux-x86_64.AppImage",
+     "size": 126453018,
      "size_human": "120.6 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-linux-x86_64.AppImage"
     }
    ],
    "assets": [
     {
-     "name": "Wispr-by-Deepu-Gupta-v4.1.12.apk",
-     "size": 381889,
-     "size_human": "373 KB",
+     "name": "Wispr-by-Deepu-Gupta-v5.1.4.apk",
+     "size": 391421,
+     "size_human": "382 KB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-v4.1.12.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-v5.1.4.apk"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-win-x64.exe",
-     "size": 121736528,
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-win-x64.exe",
+     "size": 121739602,
      "size_human": "116.1 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-win-x64.exe"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-portable.exe",
-     "size": 110708812,
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-portable.exe",
+     "size": 110720025,
      "size_human": "105.6 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-portable.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-portable.exe"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-mac-arm64.dmg",
-     "size": 121701183,
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-mac-arm64.dmg",
+     "size": 121712615,
      "size_human": "116.1 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-mac-arm64.dmg"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-mac-x64.dmg",
-     "size": 125500716,
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-mac-x64.dmg",
+     "size": 125508468,
      "size_human": "119.7 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-mac-x64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-mac-x64.dmg"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-linux-x86_64.AppImage",
-     "size": 126448930,
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-linux-x86_64.AppImage",
+     "size": 126453018,
      "size_human": "120.6 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-linux-x86_64.AppImage"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-4.1.12-linux-amd64.deb",
-     "size": 102067536,
-     "size_human": "97.3 MB",
+     "name": "Wispr-by-Deepu-Gupta-5.1.4-linux-amd64.deb",
+     "size": 102408908,
+     "size_human": "97.7 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v4.1.12/Wispr-by-Deepu-Gupta-4.1.12-linux-amd64.deb"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-linux-amd64.deb"
     }
    ],
-   "updated": "2026-11-17",
+   "updated": "2026-12-22",
    "license": "Apache-2.0",
    "stars": 2,
-   "language": "Kotlin",
+   "language": "HTML",
    "icon": "https://raw.githubusercontent.com/DeepuExplainsAi/ALWAYSWISPR/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -2951,6 +2951,44 @@
    "stars": 1,
    "language": "",
    "icon": "https://raw.githubusercontent.com/simplefysakib/Capify-AI---Auto-Captions-for-Videos/main/icon.png"
+  },
+  {
+   "name": "Civic Voice",
+   "description": "Civic Voice (CVI) - An AI-powered, voice-first civic services platform built with Flutter and AWS, helping Indian citizens access government services, discover welfare schemes, check eligibility, and get multilingual AI assistance.",
+   "developer": "om29dev",
+   "repo": "om29dev/civic_voice",
+   "repo_url": "https://github.com/om29dev/civic_voice",
+   "version": "v1.0.1",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 107238143,
+   "size_human": "102.3 MB",
+   "release_url": "https://github.com/om29dev/civic_voice/releases/tag/v1.0.1",
+   "download_url": "https://github.com/om29dev/civic_voice/releases/download/v1.0.1/civicvoice-v1.0.1.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "civicvoice-v1.0.1.apk",
+     "size": 107238143,
+     "size_human": "102.3 MB",
+     "download_url": "https://github.com/om29dev/civic_voice/releases/download/v1.0.1/civicvoice-v1.0.1.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "civicvoice-v1.0.1.apk",
+     "size": 107238143,
+     "size_human": "102.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/om29dev/civic_voice/releases/download/v1.0.1/civicvoice-v1.0.1.apk"
+    }
+   ],
+   "updated": "2026-11-04",
+   "license": "MIT",
+   "stars": 1,
+   "language": "Dart",
+   "icon": "https://raw.githubusercontent.com/om29dev/civic_voice/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Corona Tiem",
