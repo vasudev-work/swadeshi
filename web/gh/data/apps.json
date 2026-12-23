@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:16:02Z",
+ "generated": "2026-12-23T10:01:04Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48962,
+   "stars": 48976,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6170,
+   "stars": 6174,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 353,
+   "stars": 352,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -2010,102 +2010,102 @@
    "developer": "DeepuExplainsAi",
    "repo": "DeepuExplainsAi/ALWAYSWISPR",
    "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
-   "version": "v5.1.4",
+   "version": "v5.2.1",
    "platforms": [
     "android",
     "windows",
     "macos",
     "linux"
    ],
-   "file_size": 391421,
-   "size_human": "382 KB",
-   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.1.4",
-   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-v5.1.4.apk",
+   "file_size": 401761,
+   "size_human": "392 KB",
+   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.2.1",
+   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-v5.2.1.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Wispr-by-Deepu-Gupta-v5.1.4.apk",
-     "size": 391421,
-     "size_human": "382 KB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-v5.1.4.apk"
+     "name": "Wispr-by-Deepu-Gupta-v5.2.1.apk",
+     "size": 401761,
+     "size_human": "392 KB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-v5.2.1.apk"
     },
     {
      "platform": "windows",
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-win-x64.exe",
-     "size": 121739602,
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-win-x64.exe",
+     "size": 121739359,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-win-x64.exe"
     },
     {
      "platform": "macos",
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-mac-arm64.dmg",
-     "size": 121712615,
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-mac-arm64.dmg",
+     "size": 121712876,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-mac-arm64.dmg"
     },
     {
      "platform": "linux",
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-linux-x86_64.AppImage",
-     "size": 126453018,
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-linux-x86_64.AppImage",
+     "size": 126453052,
      "size_human": "120.6 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-linux-x86_64.AppImage"
     }
    ],
    "assets": [
     {
-     "name": "Wispr-by-Deepu-Gupta-v5.1.4.apk",
-     "size": 391421,
-     "size_human": "382 KB",
+     "name": "Wispr-by-Deepu-Gupta-v5.2.1.apk",
+     "size": 401761,
+     "size_human": "392 KB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-v5.1.4.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-v5.2.1.apk"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-win-x64.exe",
-     "size": 121739602,
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-win-x64.exe",
+     "size": 121739359,
      "size_human": "116.1 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-win-x64.exe"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-portable.exe",
-     "size": 110720025,
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-portable.exe",
+     "size": 110697058,
      "size_human": "105.6 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-portable.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-portable.exe"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-mac-arm64.dmg",
-     "size": 121712615,
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-mac-arm64.dmg",
+     "size": 121712876,
      "size_human": "116.1 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-mac-arm64.dmg"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-mac-x64.dmg",
-     "size": 125508468,
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-mac-x64.dmg",
+     "size": 125508480,
      "size_human": "119.7 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-mac-x64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-mac-x64.dmg"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-linux-x86_64.AppImage",
-     "size": 126453018,
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-linux-x86_64.AppImage",
+     "size": 126453052,
      "size_human": "120.6 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-linux-x86_64.AppImage"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.1.4-linux-amd64.deb",
-     "size": 102408908,
-     "size_human": "97.7 MB",
+     "name": "Wispr-by-Deepu-Gupta-5.2.1-linux-amd64.deb",
+     "size": 102101768,
+     "size_human": "97.4 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.1.4/Wispr-by-Deepu-Gupta-5.1.4-linux-amd64.deb"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-linux-amd64.deb"
     }
    ],
    "updated": "2026-12-22",
    "license": "Apache-2.0",
    "stars": 2,
-   "language": "HTML",
+   "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/DeepuExplainsAi/ALWAYSWISPR/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
