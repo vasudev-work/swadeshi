@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:01:04Z",
+ "generated": "2026-12-24T10:24:00Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48976,
+   "stars": 48995,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-10-13",
    "license": "Apache-2.0",
-   "stars": 6174,
+   "stars": 6176,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 352,
+   "stars": 353,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -679,42 +679,42 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.435",
+   "version": "v1.0.442",
    "platforms": [
     "android"
    ],
-   "file_size": 98657407,
-   "size_human": "94.1 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.435",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.435/BansifyBrowser-v1.0.435-arm64-v8a-Release.apk",
+   "file_size": 98845823,
+   "size_human": "94.3 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.442",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.442/BansifyBrowser-v1.0.442-arm64-v8a-Release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.435-arm64-v8a-Release.apk",
-     "size": 98657407,
-     "size_human": "94.1 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.435/BansifyBrowser-v1.0.435-arm64-v8a-Release.apk"
+     "name": "BansifyBrowser-v1.0.442-arm64-v8a-Release.apk",
+     "size": 98845823,
+     "size_human": "94.3 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.442/BansifyBrowser-v1.0.442-arm64-v8a-Release.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.435-arm64-v8a-Release.apk",
-     "size": 98657407,
-     "size_human": "94.1 MB",
+     "name": "BansifyBrowser-v1.0.442-arm64-v8a-Release.apk",
+     "size": 98845823,
+     "size_human": "94.3 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.435/BansifyBrowser-v1.0.435-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.442/BansifyBrowser-v1.0.442-arm64-v8a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.435-armeabi-v7a-Release.apk",
-     "size": 95716513,
-     "size_human": "91.3 MB",
+     "name": "BansifyBrowser-v1.0.442-armeabi-v7a-Release.apk",
+     "size": 95904929,
+     "size_human": "91.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.435/BansifyBrowser-v1.0.435-armeabi-v7a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.442/BansifyBrowser-v1.0.442-armeabi-v7a-Release.apk"
     }
    ],
-   "updated": "2026-12-21",
+   "updated": "2026-12-24",
    "license": "GPL-3.0",
-   "stars": 32,
+   "stars": 33,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -1450,37 +1450,37 @@
    "developer": "PixxySynchronous",
    "repo": "PixxySynchronous/Promise-keeper",
    "repo_url": "https://github.com/PixxySynchronous/Promise-keeper",
-   "version": "V1.4.3",
+   "version": "V2.0.0",
    "platforms": [
     "android"
    ],
-   "file_size": 129830144,
-   "size_human": "123.8 MB",
-   "release_url": "https://github.com/PixxySynchronous/Promise-keeper/releases/tag/V1.4.3",
-   "download_url": "https://github.com/PixxySynchronous/Promise-keeper/releases/download/V1.4.3/PromiseKeeper-1.4.3.apk",
+   "file_size": 130468404,
+   "size_human": "124.4 MB",
+   "release_url": "https://github.com/PixxySynchronous/Promise-keeper/releases/tag/V2.0.0",
+   "download_url": "https://github.com/PixxySynchronous/Promise-keeper/releases/download/V2.0.0/PromiseKeeper-2.0.0.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "PromiseKeeper-1.4.3.apk",
-     "size": 129830144,
-     "size_human": "123.8 MB",
-     "download_url": "https://github.com/PixxySynchronous/Promise-keeper/releases/download/V1.4.3/PromiseKeeper-1.4.3.apk"
+     "name": "PromiseKeeper-2.0.0.apk",
+     "size": 130468404,
+     "size_human": "124.4 MB",
+     "download_url": "https://github.com/PixxySynchronous/Promise-keeper/releases/download/V2.0.0/PromiseKeeper-2.0.0.apk"
     }
    ],
    "assets": [
     {
-     "name": "PromiseKeeper-1.4.3.apk",
-     "size": 129830144,
-     "size_human": "123.8 MB",
+     "name": "PromiseKeeper-2.0.0.apk",
+     "size": 130468404,
+     "size_human": "124.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/PixxySynchronous/Promise-keeper/releases/download/V1.4.3/PromiseKeeper-1.4.3.apk"
+     "download_url": "https://github.com/PixxySynchronous/Promise-keeper/releases/download/V2.0.0/PromiseKeeper-2.0.0.apk"
     }
    ],
-   "updated": "2026-10-24",
+   "updated": "2026-12-23",
    "license": "",
    "stars": 7,
    "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/PixxySynchronous/Promise-keeper/gnani-challenge/web/public/icon-192.png"
+   "icon": ""
   },
   {
    "name": "TurantPay",
@@ -3202,6 +3202,44 @@
    "icon": "https://raw.githubusercontent.com/Elemental-Beast-1710/flow-inr-android/main/flow_icon.png"
   },
   {
+   "name": "Free Tv Channels",
+   "description": "📺 Free TV India: free IPTV player for Android TV, Google TV, Fire TV & projectors. 94 official free live channels (Aaj Tak, ABP, Zee News, NDTV, DD News, Aastha, 9XM, kids, nature). M3U8/HLS, 560 KB APK, no login.",
+   "developer": "znxare",
+   "repo": "znxare/free-tv-channels",
+   "repo_url": "https://github.com/znxare/free-tv-channels",
+   "version": "v1.1.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 565970,
+   "size_human": "553 KB",
+   "release_url": "https://github.com/znxare/free-tv-channels/releases/tag/v1.1.0",
+   "download_url": "https://github.com/znxare/free-tv-channels/releases/download/v1.1.0/FreeTV.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "FreeTV.apk",
+     "size": 565970,
+     "size_human": "553 KB",
+     "download_url": "https://github.com/znxare/free-tv-channels/releases/download/v1.1.0/FreeTV.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "FreeTV.apk",
+     "size": 565970,
+     "size_human": "553 KB",
+     "platform": "android",
+     "download_url": "https://github.com/znxare/free-tv-channels/releases/download/v1.1.0/FreeTV.apk"
+    }
+   ],
+   "updated": "2026-11-17",
+   "license": "NOASSERTION",
+   "stars": 1,
+   "language": "Java",
+   "icon": ""
+  },
+  {
    "name": "Gaddi",
    "description": "Bluffing card game set in a satirical India corporate-political underworld. Gaddi ke liye kuch bhi karega.",
    "developer": "darkpandawarrior",
@@ -4154,33 +4192,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "tamilan-store-v0.32",
+   "version": "secret-message-v1.3.0",
    "platforms": [
     "android"
    ],
-   "file_size": 27708397,
-   "size_human": "26.4 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/tamilan-store-v0.32",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tamilan-store-v0.32/Tamilan-Store-v0.32.apk",
+   "file_size": 78801832,
+   "size_human": "75.2 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/secret-message-v1.3.0",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.3.0/Secret-Message-v1.3.0.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Tamilan-Store-v0.32.apk",
-     "size": 27708397,
-     "size_human": "26.4 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tamilan-store-v0.32/Tamilan-Store-v0.32.apk"
+     "name": "Secret-Message-v1.3.0.apk",
+     "size": 78801832,
+     "size_human": "75.2 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.3.0/Secret-Message-v1.3.0.apk"
     }
    ],
    "assets": [
     {
-     "name": "Tamilan-Store-v0.32.apk",
-     "size": 27708397,
-     "size_human": "26.4 MB",
+     "name": "Secret-Message-v1.3.0.apk",
+     "size": 78801832,
+     "size_human": "75.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tamilan-store-v0.32/Tamilan-Store-v0.32.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.3.0/Secret-Message-v1.3.0.apk"
     }
    ],
-   "updated": "2026-12-19",
+   "updated": "2026-12-24",
    "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
@@ -4337,6 +4375,44 @@
    "stars": 1,
    "language": "Java",
    "icon": "https://raw.githubusercontent.com/vasudev-work/swadeshi-store-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+   "name": "Umber",
+   "description": "Offline Android expense tracker for India. Reads bank SMS, categorises on-device with a model that learns from your corrections, and ships with no INTERNET permission.",
+   "developer": "DeepakSilaych",
+   "repo": "DeepakSilaych/umber",
+   "repo_url": "https://github.com/DeepakSilaych/umber",
+   "version": "v0.1.3",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 12711405,
+   "size_human": "12.1 MB",
+   "release_url": "https://github.com/DeepakSilaych/umber/releases/tag/v0.1.3",
+   "download_url": "https://github.com/DeepakSilaych/umber/releases/download/v0.1.3/umber-0.1.3.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "umber-0.1.3.apk",
+     "size": 12711405,
+     "size_human": "12.1 MB",
+     "download_url": "https://github.com/DeepakSilaych/umber/releases/download/v0.1.3/umber-0.1.3.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "umber-0.1.3.apk",
+     "size": 12711405,
+     "size_human": "12.1 MB",
+     "platform": "android",
+     "download_url": "https://github.com/DeepakSilaych/umber/releases/download/v0.1.3/umber-0.1.3.apk"
+    }
+   ],
+   "updated": "2026-07-28",
+   "license": "MIT",
+   "stars": 1,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/DeepakSilaych/umber/main/docs/logo.png"
   },
   {
    "name": "VisionMate V2",
@@ -5386,44 +5462,6 @@
    "license": "",
    "stars": 0,
    "language": "",
-   "icon": ""
-  },
-  {
-   "name": "Free Tv Channels",
-   "description": "📺 Free TV India: free IPTV player for Android TV, Google TV, Fire TV & projectors. 94 official free live channels (Aaj Tak, ABP, Zee News, NDTV, DD News, Aastha, 9XM, kids, nature). M3U8/HLS, 560 KB APK, no login.",
-   "developer": "znxare",
-   "repo": "znxare/free-tv-channels",
-   "repo_url": "https://github.com/znxare/free-tv-channels",
-   "version": "v1.1.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 565970,
-   "size_human": "553 KB",
-   "release_url": "https://github.com/znxare/free-tv-channels/releases/tag/v1.1.0",
-   "download_url": "https://github.com/znxare/free-tv-channels/releases/download/v1.1.0/FreeTV.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "FreeTV.apk",
-     "size": 565970,
-     "size_human": "553 KB",
-     "download_url": "https://github.com/znxare/free-tv-channels/releases/download/v1.1.0/FreeTV.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "FreeTV.apk",
-     "size": 565970,
-     "size_human": "553 KB",
-     "platform": "android",
-     "download_url": "https://github.com/znxare/free-tv-channels/releases/download/v1.1.0/FreeTV.apk"
-    }
-   ],
-   "updated": "2026-11-17",
-   "license": "NOASSERTION",
-   "stars": 0,
-   "language": "Java",
    "icon": ""
   },
   {
@@ -6905,7 +6943,7 @@
   },
   {
    "name": "Offline Reel Captions",
-   "description": "Privacy-first Android app that adds captions to your Reels and Shorts automatically, fully offline and on-device. Speak Tamil, Tanglish, Telugu, Kannada, Malayalam, Hindi or English and get captions in English letters, English meaning or the original script, burned into the video. Zero data egres...",
+   "description": "Offline Reel Captions — local, privacy-first auto captions for Reels and Shorts on Android, in Tamil, Tanglish, Hindi and more. On-device speech recognition writes the words and burns them into the video. Runs offline, no upload, no account.",
    "developer": "R-Dilipkumar",
    "repo": "R-Dilipkumar/offline-reel-captions",
    "repo_url": "https://github.com/R-Dilipkumar/offline-reel-captions",
@@ -7260,33 +7298,33 @@
    "developer": "JyotirmoyLaha",
    "repo": "JyotirmoyLaha/phatak-live",
    "repo_url": "https://github.com/JyotirmoyLaha/phatak-live",
-   "version": "v1.4.3",
+   "version": "v1.4.4",
    "platforms": [
     "android"
    ],
-   "file_size": 8051646,
-   "size_human": "7.7 MB",
-   "release_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/tag/v1.4.3",
-   "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.3/PhatakLive-v1.4.3.apk",
+   "file_size": 8943342,
+   "size_human": "8.5 MB",
+   "release_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/tag/v1.4.4",
+   "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.4/PhatakLive-v1.4.4.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "PhatakLive-v1.4.3.apk",
-     "size": 8051646,
-     "size_human": "7.7 MB",
-     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.3/PhatakLive-v1.4.3.apk"
+     "name": "PhatakLive-v1.4.4.apk",
+     "size": 8943342,
+     "size_human": "8.5 MB",
+     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.4/PhatakLive-v1.4.4.apk"
     }
    ],
    "assets": [
     {
-     "name": "PhatakLive-v1.4.3.apk",
-     "size": 8051646,
-     "size_human": "7.7 MB",
+     "name": "PhatakLive-v1.4.4.apk",
+     "size": 8943342,
+     "size_human": "8.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.3/PhatakLive-v1.4.3.apk"
+     "download_url": "https://github.com/JyotirmoyLaha/phatak-live/releases/download/v1.4.4/PhatakLive-v1.4.4.apk"
     }
    ],
-   "updated": "2026-12-15",
+   "updated": "2026-12-23",
    "license": "MIT",
    "stars": 0,
    "language": "Kotlin",
@@ -7899,44 +7937,6 @@
    "stars": 0,
    "language": "TypeScript",
    "icon": "https://raw.githubusercontent.com/imrzaveri-beep/tiffindost-android-app/main/assets/icon.png"
-  },
-  {
-   "name": "Umber",
-   "description": "Offline Android expense tracker for India. Reads bank SMS, categorises on-device with a model that learns from your corrections, and ships with no INTERNET permission.",
-   "developer": "DeepakSilaych",
-   "repo": "DeepakSilaych/umber",
-   "repo_url": "https://github.com/DeepakSilaych/umber",
-   "version": "v0.1.3",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 12711405,
-   "size_human": "12.1 MB",
-   "release_url": "https://github.com/DeepakSilaych/umber/releases/tag/v0.1.3",
-   "download_url": "https://github.com/DeepakSilaych/umber/releases/download/v0.1.3/umber-0.1.3.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "umber-0.1.3.apk",
-     "size": 12711405,
-     "size_human": "12.1 MB",
-     "download_url": "https://github.com/DeepakSilaych/umber/releases/download/v0.1.3/umber-0.1.3.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "umber-0.1.3.apk",
-     "size": 12711405,
-     "size_human": "12.1 MB",
-     "platform": "android",
-     "download_url": "https://github.com/DeepakSilaych/umber/releases/download/v0.1.3/umber-0.1.3.apk"
-    }
-   ],
-   "updated": "2026-07-28",
-   "license": "MIT",
-   "stars": 0,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/DeepakSilaych/umber/main/docs/logo.png"
   },
   {
    "name": "Vedic App",
