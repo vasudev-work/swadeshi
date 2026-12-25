@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:24:00Z",
+ "generated": "2026-12-25T10:33:54Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 48995,
+   "stars": 49005,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -154,98 +154,98 @@
    "developer": "celzero",
    "repo": "celzero/rethink-app",
    "repo_url": "https://github.com/celzero/rethink-app",
-   "version": "v0.5.8",
+   "version": "v0.5.9",
    "platforms": [
     "android"
    ],
-   "file_size": 71306600,
-   "size_human": "68.0 MB",
-   "release_url": "https://github.com/celzero/rethink-app/releases/tag/v0.5.8",
-   "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-v0.5.8-izzy-universal.apk",
+   "file_size": 72912723,
+   "size_human": "69.5 MB",
+   "release_url": "https://github.com/celzero/rethink-app/releases/tag/v0.5.9",
+   "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-v0.5.9-izzy-universal.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "rethink-v0.5.8-izzy-universal.apk",
-     "size": 71306600,
-     "size_human": "68.0 MB",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-v0.5.8-izzy-universal.apk"
+     "name": "rethink-v0.5.9-izzy-universal.apk",
+     "size": 72912723,
+     "size_human": "69.5 MB",
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-v0.5.9-izzy-universal.apk"
     }
    ],
    "assets": [
     {
-     "name": "rethink-v0.5.8-izzy-universal.apk",
-     "size": 71306600,
-     "size_human": "68.0 MB",
+     "name": "rethink-v0.5.9-izzy-universal.apk",
+     "size": 72912723,
+     "size_human": "69.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-v0.5.8-izzy-universal.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-v0.5.9-izzy-universal.apk"
     },
     {
-     "name": "rethink-70-arm64-v8a.apk",
-     "size": 31780409,
-     "size_human": "30.3 MB",
+     "name": "rethink-76-arm64-v8a.apk",
+     "size": 32801623,
+     "size_human": "31.3 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-70-arm64-v8a.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-76-arm64-v8a.apk"
     },
     {
-     "name": "rethink-v0.5.8-izzy-arm64-v8a.apk",
-     "size": 30940198,
-     "size_human": "29.5 MB",
+     "name": "rethink-v0.5.9-izzy-arm64-v8a.apk",
+     "size": 31930739,
+     "size_human": "30.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-v0.5.8-izzy-arm64-v8a.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-v0.5.9-izzy-arm64-v8a.apk"
     },
     {
-     "name": "rethink-70-armeabi-v7a.apk",
-     "size": 31188568,
-     "size_human": "29.7 MB",
+     "name": "rethink-76-armeabi-v7a.apk",
+     "size": 32105670,
+     "size_human": "30.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-70-armeabi-v7a.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-76-armeabi-v7a.apk"
     },
     {
-     "name": "rethink-v0.5.8-izzy-armeabi-v7a.apk",
-     "size": 30348340,
-     "size_human": "28.9 MB",
+     "name": "rethink-v0.5.9-izzy-armeabi-v7a.apk",
+     "size": 31234791,
+     "size_human": "29.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-v0.5.8-izzy-armeabi-v7a.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-v0.5.9-izzy-armeabi-v7a.apk"
     },
     {
-     "name": "rethink-70-x86_64.apk",
-     "size": 33119817,
-     "size_human": "31.6 MB",
+     "name": "rethink-76-x86_64.apk",
+     "size": 34150381,
+     "size_human": "32.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-70-x86_64.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-76-x86_64.apk"
     },
     {
-     "name": "rethink-v0.5.8-izzy-x86_64.apk",
-     "size": 32279577,
+     "name": "rethink-v0.5.9-izzy-x86_64.apk",
+     "size": 33279491,
+     "size_human": "31.7 MB",
+     "platform": "android",
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-v0.5.9-izzy-x86_64.apk"
+    },
+    {
+     "name": "rethink-76-x86.apk",
+     "size": 32330199,
      "size_human": "30.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-v0.5.8-izzy-x86_64.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-76-x86.apk"
     },
     {
-     "name": "rethink-70-x86.apk",
-     "size": 31398810,
-     "size_human": "29.9 MB",
+     "name": "rethink-v0.5.9-izzy-x86.apk",
+     "size": 31459317,
+     "size_human": "30.0 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-70-x86.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-v0.5.9-izzy-x86.apk"
     },
     {
-     "name": "rethink-v0.5.8-izzy-x86.apk",
-     "size": 30558564,
-     "size_human": "29.1 MB",
+     "name": "rethink-76.apk",
+     "size": 73783604,
+     "size_human": "70.4 MB",
      "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-v0.5.8-izzy-x86.apk"
-    },
-    {
-     "name": "rethink-70.apk",
-     "size": 72146804,
-     "size_human": "68.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.8/rethink-70.apk"
+     "download_url": "https://github.com/celzero/rethink-app/releases/download/v0.5.9/rethink-76.apk"
     }
    ],
-   "updated": "2026-10-13",
+   "updated": "2026-12-24",
    "license": "Apache-2.0",
-   "stars": 6176,
+   "stars": 6184,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -442,7 +442,7 @@
    ],
    "updated": "2026-10-12",
    "license": "AGPL-3.0",
-   "stars": 59,
+   "stars": 60,
    "language": "HTML",
    "icon": "https://raw.githubusercontent.com/xanb-ship-it/RezeDesign-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -679,40 +679,40 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.442",
+   "version": "v1.0.444",
    "platforms": [
     "android"
    ],
-   "file_size": 98845823,
+   "file_size": 98932231,
    "size_human": "94.3 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.442",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.442/BansifyBrowser-v1.0.442-arm64-v8a-Release.apk",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.444",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.444/BansifyBrowser-v1.0.444-arm64-v8a-Release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.442-arm64-v8a-Release.apk",
-     "size": 98845823,
+     "name": "BansifyBrowser-v1.0.444-arm64-v8a-Release.apk",
+     "size": 98932231,
      "size_human": "94.3 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.442/BansifyBrowser-v1.0.442-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.444/BansifyBrowser-v1.0.444-arm64-v8a-Release.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.442-arm64-v8a-Release.apk",
-     "size": 98845823,
+     "name": "BansifyBrowser-v1.0.444-arm64-v8a-Release.apk",
+     "size": 98932231,
      "size_human": "94.3 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.442/BansifyBrowser-v1.0.442-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.444/BansifyBrowser-v1.0.444-arm64-v8a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.442-armeabi-v7a-Release.apk",
-     "size": 95904929,
+     "name": "BansifyBrowser-v1.0.444-armeabi-v7a-Release.apk",
+     "size": 95995433,
      "size_human": "91.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.442/BansifyBrowser-v1.0.442-armeabi-v7a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.444/BansifyBrowser-v1.0.444-armeabi-v7a-Release.apk"
     }
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "license": "GPL-3.0",
    "stars": 33,
    "language": "Kotlin",
@@ -797,7 +797,7 @@
    ],
    "updated": "2026-10-22",
    "license": "GPL-3.0",
-   "stars": 24,
+   "stars": 25,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/AIM-IT4/kosh/main/fastlane/metadata/android/en-US/images/icon.png"
   },
@@ -2010,99 +2010,99 @@
    "developer": "DeepuExplainsAi",
    "repo": "DeepuExplainsAi/ALWAYSWISPR",
    "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
-   "version": "v5.2.1",
+   "version": "v5.2.7",
    "platforms": [
     "android",
     "windows",
     "macos",
     "linux"
    ],
-   "file_size": 401761,
+   "file_size": 401353,
    "size_human": "392 KB",
-   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.2.1",
-   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-v5.2.1.apk",
+   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.2.7",
+   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-v5.2.7.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Wispr-by-Deepu-Gupta-v5.2.1.apk",
-     "size": 401761,
+     "name": "Wispr-by-Deepu-Gupta-v5.2.7.apk",
+     "size": 401353,
      "size_human": "392 KB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-v5.2.1.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-v5.2.7.apk"
     },
     {
      "platform": "windows",
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-win-x64.exe",
-     "size": 121739359,
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-win-x64.exe",
+     "size": 121741585,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-win-x64.exe"
     },
     {
      "platform": "macos",
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-mac-arm64.dmg",
-     "size": 121712876,
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-mac-arm64.dmg",
+     "size": 121713040,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-mac-arm64.dmg"
     },
     {
      "platform": "linux",
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-linux-x86_64.AppImage",
-     "size": 126453052,
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-linux-x86_64.AppImage",
+     "size": 126453129,
      "size_human": "120.6 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-linux-x86_64.AppImage"
     }
    ],
    "assets": [
     {
-     "name": "Wispr-by-Deepu-Gupta-v5.2.1.apk",
-     "size": 401761,
+     "name": "Wispr-by-Deepu-Gupta-v5.2.7.apk",
+     "size": 401353,
      "size_human": "392 KB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-v5.2.1.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-v5.2.7.apk"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-win-x64.exe",
-     "size": 121739359,
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-win-x64.exe",
+     "size": 121741585,
      "size_human": "116.1 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-win-x64.exe"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-portable.exe",
-     "size": 110697058,
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-portable.exe",
+     "size": 110729234,
      "size_human": "105.6 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-portable.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-portable.exe"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-mac-arm64.dmg",
-     "size": 121712876,
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-mac-arm64.dmg",
+     "size": 121713040,
      "size_human": "116.1 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-mac-arm64.dmg"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-mac-x64.dmg",
-     "size": 125508480,
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-mac-x64.dmg",
+     "size": 125514916,
      "size_human": "119.7 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-mac-x64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-mac-x64.dmg"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-linux-x86_64.AppImage",
-     "size": 126453052,
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-linux-x86_64.AppImage",
+     "size": 126453129,
      "size_human": "120.6 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-linux-x86_64.AppImage"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.1-linux-amd64.deb",
-     "size": 102101768,
-     "size_human": "97.4 MB",
+     "name": "Wispr-by-Deepu-Gupta-5.2.7-linux-amd64.deb",
+     "size": 102409532,
+     "size_human": "97.7 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.1/Wispr-by-Deepu-Gupta-5.2.1-linux-amd64.deb"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-linux-amd64.deb"
     }
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-25",
    "license": "Apache-2.0",
    "stars": 2,
    "language": "Kotlin",
@@ -3603,6 +3603,44 @@
    "icon": ""
   },
   {
+   "name": "News",
+   "description": "UPSC current affairs from India's top coachings in one calm Android app: hourly feed, Prelims/Mains & GS filters, quiz with UPSC marking, spaced revision. No ads, no login, ₹0 to run.",
+   "developer": "ashusnapx",
+   "repo": "ashusnapx/news",
+   "repo_url": "https://github.com/ashusnapx/news",
+   "version": "v1.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 1828794,
+   "size_human": "1.7 MB",
+   "release_url": "https://github.com/ashusnapx/news/releases/tag/v1.0",
+   "download_url": "https://github.com/ashusnapx/news/releases/download/v1.0/UPSC-Today.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "UPSC-Today.apk",
+     "size": 1828794,
+     "size_human": "1.7 MB",
+     "download_url": "https://github.com/ashusnapx/news/releases/download/v1.0/UPSC-Today.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "UPSC-Today.apk",
+     "size": 1828794,
+     "size_human": "1.7 MB",
+     "platform": "android",
+     "download_url": "https://github.com/ashusnapx/news/releases/download/v1.0/UPSC-Today.apk"
+    }
+   ],
+   "updated": "2026-10-28",
+   "license": "NOASSERTION",
+   "stars": 1,
+   "language": "Kotlin",
+   "icon": ""
+  },
+  {
    "name": "News App",
    "description": "Flutter news reader for Android: headlines by category, search, offline bookmarks, English/Urdu/Arabic UI, light and dark themes. Signed APKs in Releases.",
    "developer": "Umair-Habibx123",
@@ -3650,24 +3688,24 @@
    "platforms": [
     "android"
    ],
-   "file_size": 9488572,
-   "size_human": "9.0 MB",
+   "file_size": 9492151,
+   "size_human": "9.1 MB",
    "release_url": "https://github.com/nijatva/nijatva-browser/releases/tag/latest",
    "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "Nijatva-debug.apk",
-     "size": 9488572,
-     "size_human": "9.0 MB",
+     "size": 9492151,
+     "size_human": "9.1 MB",
      "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk"
     }
    ],
    "assets": [
     {
      "name": "Nijatva-debug.apk",
-     "size": 9488572,
-     "size_human": "9.0 MB",
+     "size": 9492151,
+     "size_human": "9.1 MB",
      "platform": "android",
      "download_url": "https://github.com/nijatva/nijatva-browser/releases/download/latest/Nijatva-debug.apk"
     }
@@ -3885,7 +3923,7 @@
    "platforms": [
     "android"
    ],
-   "file_size": 19292334,
+   "file_size": 19293239,
    "size_human": "18.4 MB",
    "release_url": "https://github.com/nijatva/nijatva-music-player/releases/tag/v1.1.2",
    "download_url": "https://github.com/nijatva/nijatva-music-player/releases/download/v1.1.2/nijatva-music-1.1.2-debug.apk",
@@ -3893,7 +3931,7 @@
     {
      "platform": "android",
      "name": "nijatva-music-1.1.2-debug.apk",
-     "size": 19292334,
+     "size": 19293239,
      "size_human": "18.4 MB",
      "download_url": "https://github.com/nijatva/nijatva-music-player/releases/download/v1.1.2/nijatva-music-1.1.2-debug.apk"
     }
@@ -3901,7 +3939,7 @@
    "assets": [
     {
      "name": "nijatva-music-1.1.2-debug.apk",
-     "size": 19292334,
+     "size": 19293239,
      "size_human": "18.4 MB",
      "platform": "android",
      "download_url": "https://github.com/nijatva/nijatva-music-player/releases/download/v1.1.2/nijatva-music-1.1.2-debug.apk"
@@ -3995,33 +4033,33 @@
    "developer": "nijatva",
    "repo": "nijatva/nijatva-photos",
    "repo_url": "https://github.com/nijatva/nijatva-photos",
-   "version": "v1.0.0",
+   "version": "v1.2.1",
    "platforms": [
     "android"
    ],
-   "file_size": 65751241,
-   "size_human": "62.7 MB",
-   "release_url": "https://github.com/nijatva/nijatva-photos/releases/tag/v1.0.0",
-   "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.0.0/NijatvaPhotos-debug.apk",
+   "file_size": 172624976,
+   "size_human": "164.6 MB",
+   "release_url": "https://github.com/nijatva/nijatva-photos/releases/tag/v1.2.1",
+   "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.1/NijatvaPhotos-1.2.1.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "NijatvaPhotos-debug.apk",
-     "size": 65751241,
-     "size_human": "62.7 MB",
-     "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.0.0/NijatvaPhotos-debug.apk"
+     "name": "NijatvaPhotos-1.2.1.apk",
+     "size": 172624976,
+     "size_human": "164.6 MB",
+     "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.1/NijatvaPhotos-1.2.1.apk"
     }
    ],
    "assets": [
     {
-     "name": "NijatvaPhotos-debug.apk",
-     "size": 65751241,
-     "size_human": "62.7 MB",
+     "name": "NijatvaPhotos-1.2.1.apk",
+     "size": 172624976,
+     "size_human": "164.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.0.0/NijatvaPhotos-debug.apk"
+     "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.1/NijatvaPhotos-1.2.1.apk"
     }
    ],
-   "updated": "2026-11-15",
+   "updated": "2026-12-25",
    "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
@@ -6828,44 +6866,6 @@
    "icon": ""
   },
   {
-   "name": "News",
-   "description": "UPSC current affairs from India's top coachings in one calm Android app: hourly feed, Prelims/Mains & GS filters, quiz with UPSC marking, spaced revision. No ads, no login, ₹0 to run.",
-   "developer": "ashusnapx",
-   "repo": "ashusnapx/news",
-   "repo_url": "https://github.com/ashusnapx/news",
-   "version": "v1.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 1828794,
-   "size_human": "1.7 MB",
-   "release_url": "https://github.com/ashusnapx/news/releases/tag/v1.0",
-   "download_url": "https://github.com/ashusnapx/news/releases/download/v1.0/UPSC-Today.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "UPSC-Today.apk",
-     "size": 1828794,
-     "size_human": "1.7 MB",
-     "download_url": "https://github.com/ashusnapx/news/releases/download/v1.0/UPSC-Today.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "UPSC-Today.apk",
-     "size": 1828794,
-     "size_human": "1.7 MB",
-     "platform": "android",
-     "download_url": "https://github.com/ashusnapx/news/releases/download/v1.0/UPSC-Today.apk"
-    }
-   ],
-   "updated": "2026-10-28",
-   "license": "NOASSERTION",
-   "stars": 0,
-   "language": "Kotlin",
-   "icon": ""
-  },
-  {
    "name": "Nhis Ecard App",
    "description": "Elder-friendly Android app: type a PPO number, get the Tamil Nadu NHIS health e-card as a PDF (English + Tamil)",
    "developer": "Shadow-Borg",
@@ -7754,33 +7754,33 @@
    "developer": "dharmendra3840",
    "repo": "dharmendra3840/takkar-app",
    "repo_url": "https://github.com/dharmendra3840/takkar-app",
-   "version": "v0.12.2",
+   "version": "v0.13.0",
    "platforms": [
     "android"
    ],
-   "file_size": 7519558,
+   "file_size": 7530411,
    "size_human": "7.2 MB",
-   "release_url": "https://github.com/dharmendra3840/takkar-app/releases/tag/v0.12.2",
-   "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.2/Takkar-beta.apk",
+   "release_url": "https://github.com/dharmendra3840/takkar-app/releases/tag/v0.13.0",
+   "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.13.0/Takkar-beta.apk",
    "downloads": [
     {
      "platform": "android",
      "name": "Takkar-beta.apk",
-     "size": 7519558,
+     "size": 7530411,
      "size_human": "7.2 MB",
-     "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.2/Takkar-beta.apk"
+     "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.13.0/Takkar-beta.apk"
     }
    ],
    "assets": [
     {
      "name": "Takkar-beta.apk",
-     "size": 7519558,
+     "size": 7530411,
      "size_human": "7.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.12.2/Takkar-beta.apk"
+     "download_url": "https://github.com/dharmendra3840/takkar-app/releases/download/v0.13.0/Takkar-beta.apk"
     }
    ],
-   "updated": "2026-12-15",
+   "updated": "2026-12-25",
    "license": "",
    "stars": 0,
    "language": "",
