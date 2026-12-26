@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:33:54Z",
+ "generated": "2026-12-26T09:59:29Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 49005,
+   "stars": 49007,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-12-24",
    "license": "Apache-2.0",
-   "stars": 6184,
+   "stars": 6190,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -636,44 +636,6 @@
    "icon": "https://raw.githubusercontent.com/ankithans/Covid-19-Tracker/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
-   "name": "Manglish",
-   "description": "A malayalam to manglish converter Android app",
-   "developer": "subins2000",
-   "repo": "subins2000/manglish",
-   "repo_url": "https://github.com/subins2000/manglish",
-   "version": "7.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 1567999,
-   "size_human": "1.5 MB",
-   "release_url": "https://github.com/subins2000/manglish/releases/tag/7.0",
-   "download_url": "https://github.com/subins2000/manglish/releases/download/7.0/app-release.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "app-release.apk",
-     "size": 1567999,
-     "size_human": "1.5 MB",
-     "download_url": "https://github.com/subins2000/manglish/releases/download/7.0/app-release.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "app-release.apk",
-     "size": 1567999,
-     "size_human": "1.5 MB",
-     "platform": "android",
-     "download_url": "https://github.com/subins2000/manglish/releases/download/7.0/app-release.apk"
-    }
-   ],
-   "updated": "2021-05-31",
-   "license": "GPL-3.0",
-   "stars": 35,
-   "language": "Java",
-   "icon": "https://raw.githubusercontent.com/subins2000/manglish/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
    "name": "Gothwad Browser",
    "description": "A small Android browser from GothwadTech.",
    "developer": "Bansify",
@@ -714,9 +676,47 @@
    ],
    "updated": "2026-12-25",
    "license": "GPL-3.0",
-   "stars": 33,
+   "stars": 35,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+   "name": "Manglish",
+   "description": "A malayalam to manglish converter Android app",
+   "developer": "subins2000",
+   "repo": "subins2000/manglish",
+   "repo_url": "https://github.com/subins2000/manglish",
+   "version": "7.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 1567999,
+   "size_human": "1.5 MB",
+   "release_url": "https://github.com/subins2000/manglish/releases/tag/7.0",
+   "download_url": "https://github.com/subins2000/manglish/releases/download/7.0/app-release.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "app-release.apk",
+     "size": 1567999,
+     "size_human": "1.5 MB",
+     "download_url": "https://github.com/subins2000/manglish/releases/download/7.0/app-release.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "app-release.apk",
+     "size": 1567999,
+     "size_human": "1.5 MB",
+     "platform": "android",
+     "download_url": "https://github.com/subins2000/manglish/releases/download/7.0/app-release.apk"
+    }
+   ],
+   "updated": "2021-05-31",
+   "license": "GPL-3.0",
+   "stars": 35,
+   "language": "Java",
+   "icon": "https://raw.githubusercontent.com/subins2000/manglish/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Sanchitra",
@@ -1839,6 +1839,109 @@
    "icon": "https://raw.githubusercontent.com/dilipsuthar264/echolite-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
   },
   {
+   "name": "Invoiceo",
+   "description": "Invoiceo: free offline billing and GST invoice software for Windows, macOS and Linux (based on Invoiso, MIT)",
+   "developer": "madhanprasath1307",
+   "repo": "madhanprasath1307/invoiceo",
+   "repo_url": "https://github.com/madhanprasath1307/invoiceo",
+   "version": "v1.0.17",
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "file_size": 19642934,
+   "size_human": "18.7 MB",
+   "release_url": "https://github.com/madhanprasath1307/invoiceo/releases/tag/v1.0.17",
+   "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe",
+   "downloads": [
+    {
+     "platform": "windows",
+     "name": "invoiceo-1.0.17-windows-setup.exe",
+     "size": 19642934,
+     "size_human": "18.7 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe"
+    },
+    {
+     "platform": "macos",
+     "name": "invoiceo-1.0.17-macos.dmg",
+     "size": 34486426,
+     "size_human": "32.9 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-macos.dmg"
+    },
+    {
+     "platform": "linux",
+     "name": "Invoiceo-1.0.17-x86_64.AppImage",
+     "size": 29850104,
+     "size_human": "28.5 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-x86_64.AppImage"
+    }
+   ],
+   "assets": [
+    {
+     "name": "invoiceo-1.0.17-windows-setup.exe",
+     "size": 19642934,
+     "size_human": "18.7 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe"
+    },
+    {
+     "name": "Invoiceo-Setup-Windows.exe",
+     "size": 19642934,
+     "size_human": "18.7 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Setup-Windows.exe"
+    },
+    {
+     "name": "invoiceo-1.0.17-macos.dmg",
+     "size": 34486426,
+     "size_human": "32.9 MB",
+     "platform": "macos",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-macos.dmg"
+    },
+    {
+     "name": "Invoiceo-macOS.dmg",
+     "size": 34486426,
+     "size_human": "32.9 MB",
+     "platform": "macos",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-macOS.dmg"
+    },
+    {
+     "name": "Invoiceo-1.0.17-x86_64.AppImage",
+     "size": 29850104,
+     "size_human": "28.5 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-x86_64.AppImage"
+    },
+    {
+     "name": "Invoiceo-Linux.AppImage",
+     "size": 29850104,
+     "size_human": "28.5 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Linux.AppImage"
+    },
+    {
+     "name": "Invoiceo-1.0.17-ubuntu22.deb",
+     "size": 24821398,
+     "size_human": "23.7 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-ubuntu22.deb"
+    },
+    {
+     "name": "Invoiceo-Linux.deb",
+     "size": 24821398,
+     "size_human": "23.7 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Linux.deb"
+    }
+   ],
+   "updated": "2026-12-12",
+   "license": "MIT",
+   "stars": 3,
+   "language": "Dart",
+   "icon": "https://raw.githubusercontent.com/madhanprasath1307/invoiceo/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
    "name": "NeoFit",
    "description": "Neo Fit - a science-informed Indian health & fitness app (Kotlin/Compose). Calorie tracking for Indian foods, Health Connect, workouts, wellness. Free for non-commercial use.",
    "developer": "naveenneog",
@@ -2006,100 +2109,107 @@
   },
   {
    "name": "ALWAYSWISPR",
-   "description": "Free, open-source Wispr Flow alternative. Voice typing for Windows, macOS, Linux & Android. Hinglish, Hindi, English + 25 languages. Works in any app, private, no account (Groq Whisper).",
+   "description": "Free open-source Wispr Flow alternative: AI voice typing app & voice keyboard for Android, Windows, macOS, Linux. Hindi, Hinglish & English speech to text (Whisper).",
    "developer": "DeepuExplainsAi",
    "repo": "DeepuExplainsAi/ALWAYSWISPR",
    "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
-   "version": "v5.2.7",
+   "version": "v5.7.5",
    "platforms": [
     "android",
     "windows",
     "macos",
     "linux"
    ],
-   "file_size": 401353,
-   "size_human": "392 KB",
-   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.2.7",
-   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-v5.2.7.apk",
+   "file_size": 406845,
+   "size_human": "397 KB",
+   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.7.5",
+   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-Orb-v5.7.5.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Wispr-by-Deepu-Gupta-v5.2.7.apk",
-     "size": 401353,
-     "size_human": "392 KB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-v5.2.7.apk"
+     "name": "Wispr-Orb-v5.7.5.apk",
+     "size": 406845,
+     "size_human": "397 KB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-Orb-v5.7.5.apk"
     },
     {
      "platform": "windows",
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-win-x64.exe",
-     "size": 121741585,
+     "name": "Wispr-5.7.5-win-x64.exe",
+     "size": 121742283,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-win-x64.exe"
     },
     {
      "platform": "macos",
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-mac-arm64.dmg",
-     "size": 121713040,
+     "name": "Wispr-5.7.5-mac-arm64.dmg",
+     "size": 121714058,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-mac-arm64.dmg"
     },
     {
      "platform": "linux",
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-linux-x86_64.AppImage",
-     "size": 126453129,
+     "name": "Wispr-5.7.5-linux-x86_64.AppImage",
+     "size": 126457248,
      "size_human": "120.6 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-linux-x86_64.AppImage"
     }
    ],
    "assets": [
     {
-     "name": "Wispr-by-Deepu-Gupta-v5.2.7.apk",
-     "size": 401353,
-     "size_human": "392 KB",
+     "name": "Wispr-Orb-v5.7.5.apk",
+     "size": 406845,
+     "size_human": "397 KB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-v5.2.7.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-Orb-v5.7.5.apk"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-win-x64.exe",
-     "size": 121741585,
+     "name": "Keyboard-Wispr-v5.7.5.apk",
+     "size": 397813,
+     "size_human": "388 KB",
+     "platform": "android",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Keyboard-Wispr-v5.7.5.apk"
+    },
+    {
+     "name": "Wispr-5.7.5-win-x64.exe",
+     "size": 121742283,
      "size_human": "116.1 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-win-x64.exe"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-portable.exe",
-     "size": 110729234,
+     "name": "Wispr-5.7.5-portable.exe",
+     "size": 110696946,
      "size_human": "105.6 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-portable.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-portable.exe"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-mac-arm64.dmg",
-     "size": 121713040,
+     "name": "Wispr-5.7.5-mac-arm64.dmg",
+     "size": 121714058,
      "size_human": "116.1 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-mac-arm64.dmg"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-mac-x64.dmg",
-     "size": 125514916,
+     "name": "Wispr-5.7.5-mac-x64.dmg",
+     "size": 125517263,
      "size_human": "119.7 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-mac-x64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-mac-x64.dmg"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-linux-x86_64.AppImage",
-     "size": 126453129,
+     "name": "Wispr-5.7.5-linux-x86_64.AppImage",
+     "size": 126457248,
      "size_human": "120.6 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-linux-x86_64.AppImage"
     },
     {
-     "name": "Wispr-by-Deepu-Gupta-5.2.7-linux-amd64.deb",
-     "size": 102409532,
+     "name": "Wispr-5.7.5-linux-amd64.deb",
+     "size": 102409472,
      "size_human": "97.7 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.2.7/Wispr-by-Deepu-Gupta-5.2.7-linux-amd64.deb"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-linux-amd64.deb"
     }
    ],
    "updated": "2026-12-25",
@@ -2183,109 +2293,6 @@
    "stars": 2,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/DarkAbhi/COVID-Karnataka/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Invoiceo",
-   "description": "Invoiceo: free offline billing and GST invoice software for Windows, macOS and Linux (based on Invoiso, MIT)",
-   "developer": "madhanprasath1307",
-   "repo": "madhanprasath1307/invoiceo",
-   "repo_url": "https://github.com/madhanprasath1307/invoiceo",
-   "version": "v1.0.17",
-   "platforms": [
-    "windows",
-    "macos",
-    "linux"
-   ],
-   "file_size": 19642934,
-   "size_human": "18.7 MB",
-   "release_url": "https://github.com/madhanprasath1307/invoiceo/releases/tag/v1.0.17",
-   "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe",
-   "downloads": [
-    {
-     "platform": "windows",
-     "name": "invoiceo-1.0.17-windows-setup.exe",
-     "size": 19642934,
-     "size_human": "18.7 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe"
-    },
-    {
-     "platform": "macos",
-     "name": "invoiceo-1.0.17-macos.dmg",
-     "size": 34486426,
-     "size_human": "32.9 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-macos.dmg"
-    },
-    {
-     "platform": "linux",
-     "name": "Invoiceo-1.0.17-x86_64.AppImage",
-     "size": 29850104,
-     "size_human": "28.5 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-x86_64.AppImage"
-    }
-   ],
-   "assets": [
-    {
-     "name": "invoiceo-1.0.17-windows-setup.exe",
-     "size": 19642934,
-     "size_human": "18.7 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe"
-    },
-    {
-     "name": "Invoiceo-Setup-Windows.exe",
-     "size": 19642934,
-     "size_human": "18.7 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Setup-Windows.exe"
-    },
-    {
-     "name": "invoiceo-1.0.17-macos.dmg",
-     "size": 34486426,
-     "size_human": "32.9 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-macos.dmg"
-    },
-    {
-     "name": "Invoiceo-macOS.dmg",
-     "size": 34486426,
-     "size_human": "32.9 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-macOS.dmg"
-    },
-    {
-     "name": "Invoiceo-1.0.17-x86_64.AppImage",
-     "size": 29850104,
-     "size_human": "28.5 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-x86_64.AppImage"
-    },
-    {
-     "name": "Invoiceo-Linux.AppImage",
-     "size": 29850104,
-     "size_human": "28.5 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Linux.AppImage"
-    },
-    {
-     "name": "Invoiceo-1.0.17-ubuntu22.deb",
-     "size": 24821398,
-     "size_human": "23.7 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-ubuntu22.deb"
-    },
-    {
-     "name": "Invoiceo-Linux.deb",
-     "size": 24821398,
-     "size_human": "23.7 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Linux.deb"
-    }
-   ],
-   "updated": "2026-12-12",
-   "license": "MIT",
-   "stars": 2,
-   "language": "Dart",
-   "icon": "https://raw.githubusercontent.com/madhanprasath1307/invoiceo/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Ipfreetv",
@@ -3957,33 +3964,33 @@
    "developer": "nijatva",
    "repo": "nijatva/nijatva-notes",
    "repo_url": "https://github.com/nijatva/nijatva-notes",
-   "version": "v0.3.0",
+   "version": "v0.4.0",
    "platforms": [
     "android"
    ],
-   "file_size": 153921,
-   "size_human": "150 KB",
-   "release_url": "https://github.com/nijatva/nijatva-notes/releases/tag/v0.3.0",
-   "download_url": "https://github.com/nijatva/nijatva-notes/releases/download/v0.3.0/nijatva-notes-0.3.0.apk",
+   "file_size": 718377,
+   "size_human": "702 KB",
+   "release_url": "https://github.com/nijatva/nijatva-notes/releases/tag/v0.4.0",
+   "download_url": "https://github.com/nijatva/nijatva-notes/releases/download/v0.4.0/app-release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "nijatva-notes-0.3.0.apk",
-     "size": 153921,
-     "size_human": "150 KB",
-     "download_url": "https://github.com/nijatva/nijatva-notes/releases/download/v0.3.0/nijatva-notes-0.3.0.apk"
+     "name": "app-release.apk",
+     "size": 718377,
+     "size_human": "702 KB",
+     "download_url": "https://github.com/nijatva/nijatva-notes/releases/download/v0.4.0/app-release.apk"
     }
    ],
    "assets": [
     {
-     "name": "nijatva-notes-0.3.0.apk",
-     "size": 153921,
-     "size_human": "150 KB",
+     "name": "app-release.apk",
+     "size": 718377,
+     "size_human": "702 KB",
      "platform": "android",
-     "download_url": "https://github.com/nijatva/nijatva-notes/releases/download/v0.3.0/nijatva-notes-0.3.0.apk"
+     "download_url": "https://github.com/nijatva/nijatva-notes/releases/download/v0.4.0/app-release.apk"
     }
    ],
-   "updated": "2026-11-18",
+   "updated": "2026-12-25",
    "license": "GPL-3.0",
    "stars": 1,
    "language": "Java",
@@ -4033,30 +4040,30 @@
    "developer": "nijatva",
    "repo": "nijatva/nijatva-photos",
    "repo_url": "https://github.com/nijatva/nijatva-photos",
-   "version": "v1.2.1",
+   "version": "v1.2.6",
    "platforms": [
     "android"
    ],
-   "file_size": 172624976,
-   "size_human": "164.6 MB",
-   "release_url": "https://github.com/nijatva/nijatva-photos/releases/tag/v1.2.1",
-   "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.1/NijatvaPhotos-1.2.1.apk",
+   "file_size": 167522730,
+   "size_human": "159.8 MB",
+   "release_url": "https://github.com/nijatva/nijatva-photos/releases/tag/v1.2.6",
+   "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.6/NijatvaPhotos-1.2.6.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "NijatvaPhotos-1.2.1.apk",
-     "size": 172624976,
-     "size_human": "164.6 MB",
-     "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.1/NijatvaPhotos-1.2.1.apk"
+     "name": "NijatvaPhotos-1.2.6.apk",
+     "size": 167522730,
+     "size_human": "159.8 MB",
+     "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.6/NijatvaPhotos-1.2.6.apk"
     }
    ],
    "assets": [
     {
-     "name": "NijatvaPhotos-1.2.1.apk",
-     "size": 172624976,
-     "size_human": "164.6 MB",
+     "name": "NijatvaPhotos-1.2.6.apk",
+     "size": 167522730,
+     "size_human": "159.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.1/NijatvaPhotos-1.2.1.apk"
+     "download_url": "https://github.com/nijatva/nijatva-photos/releases/download/v1.2.6/NijatvaPhotos-1.2.6.apk"
     }
    ],
    "updated": "2026-12-25",
