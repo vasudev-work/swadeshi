@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:59:29Z",
+ "generated": "2026-12-27T10:18:25Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 49007,
+   "stars": 49034,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-12-24",
    "license": "Apache-2.0",
-   "stars": 6190,
+   "stars": 6196,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 353,
+   "stars": 354,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -676,7 +676,7 @@
    ],
    "updated": "2026-12-25",
    "license": "GPL-3.0",
-   "stars": 35,
+   "stars": 36,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -802,44 +802,6 @@
    "icon": "https://raw.githubusercontent.com/AIM-IT4/kosh/main/fastlane/metadata/android/en-US/images/icon.png"
   },
   {
-   "name": "Volta",
-   "description": "Open-source Android app by irshadm.",
-   "developer": "irshadm",
-   "repo": "irshadm/volta-android",
-   "repo_url": "https://github.com/irshadm/volta-android",
-   "version": "v0.1.8",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 13443619,
-   "size_human": "12.8 MB",
-   "release_url": "https://github.com/irshadm/volta-android/releases/tag/v0.1.8",
-   "download_url": "https://github.com/irshadm/volta-android/releases/download/v0.1.8/volta.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "volta.apk",
-     "size": 13443619,
-     "size_human": "12.8 MB",
-     "download_url": "https://github.com/irshadm/volta-android/releases/download/v0.1.8/volta.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "volta.apk",
-     "size": 13443619,
-     "size_human": "12.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/irshadm/volta-android/releases/download/v0.1.8/volta.apk"
-    }
-   ],
-   "updated": "2026-11-23",
-   "license": "Apache-2.0",
-   "stars": 16,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/irshadm/volta-android/main/app/src/main/res/drawable-nodpi/ic_launcher_foreground.webp"
-  },
-  {
    "name": "Gpay India Accessibility Fix",
    "description": "No-root Android fix for Google Pay India blocking payments when a legitimate accessibility app (MacroDroid, launchers, etc.) is enabled. Toggles accessibility off while you pay and back on after.",
    "developer": "gdr1999",
@@ -880,9 +842,47 @@
    ],
    "updated": "2026-11-07",
    "license": "MIT",
-   "stars": 15,
+   "stars": 16,
    "language": "Kotlin",
    "icon": ""
+  },
+  {
+   "name": "Volta",
+   "description": "Open-source Android app by irshadm.",
+   "developer": "irshadm",
+   "repo": "irshadm/volta-android",
+   "repo_url": "https://github.com/irshadm/volta-android",
+   "version": "v0.1.8",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 13443619,
+   "size_human": "12.8 MB",
+   "release_url": "https://github.com/irshadm/volta-android/releases/tag/v0.1.8",
+   "download_url": "https://github.com/irshadm/volta-android/releases/download/v0.1.8/volta.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "volta.apk",
+     "size": 13443619,
+     "size_human": "12.8 MB",
+     "download_url": "https://github.com/irshadm/volta-android/releases/download/v0.1.8/volta.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "volta.apk",
+     "size": 13443619,
+     "size_human": "12.8 MB",
+     "platform": "android",
+     "download_url": "https://github.com/irshadm/volta-android/releases/download/v0.1.8/volta.apk"
+    }
+   ],
+   "updated": "2026-11-23",
+   "license": "Apache-2.0",
+   "stars": 16,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/irshadm/volta-android/main/app/src/main/res/drawable-nodpi/ic_launcher_foreground.webp"
   },
   {
    "name": "Covid19 Stats IN",
@@ -1844,98 +1844,98 @@
    "developer": "madhanprasath1307",
    "repo": "madhanprasath1307/invoiceo",
    "repo_url": "https://github.com/madhanprasath1307/invoiceo",
-   "version": "v1.0.17",
+   "version": "v1.0.19",
    "platforms": [
     "windows",
     "macos",
     "linux"
    ],
-   "file_size": 19642934,
-   "size_human": "18.7 MB",
-   "release_url": "https://github.com/madhanprasath1307/invoiceo/releases/tag/v1.0.17",
-   "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe",
+   "file_size": 20452429,
+   "size_human": "19.5 MB",
+   "release_url": "https://github.com/madhanprasath1307/invoiceo/releases/tag/v1.0.19",
+   "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/invoiceo-1.0.19-windows-setup.exe",
    "downloads": [
     {
      "platform": "windows",
-     "name": "invoiceo-1.0.17-windows-setup.exe",
-     "size": 19642934,
-     "size_human": "18.7 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe"
+     "name": "invoiceo-1.0.19-windows-setup.exe",
+     "size": 20452429,
+     "size_human": "19.5 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/invoiceo-1.0.19-windows-setup.exe"
     },
     {
      "platform": "macos",
-     "name": "invoiceo-1.0.17-macos.dmg",
-     "size": 34486426,
-     "size_human": "32.9 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-macos.dmg"
+     "name": "invoiceo-1.0.19-macos.dmg",
+     "size": 35410159,
+     "size_human": "33.8 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/invoiceo-1.0.19-macos.dmg"
     },
     {
      "platform": "linux",
-     "name": "Invoiceo-1.0.17-x86_64.AppImage",
-     "size": 29850104,
-     "size_human": "28.5 MB",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-x86_64.AppImage"
+     "name": "Invoiceo-1.0.19-x86_64.AppImage",
+     "size": 30677496,
+     "size_human": "29.3 MB",
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/Invoiceo-1.0.19-x86_64.AppImage"
     }
    ],
    "assets": [
     {
-     "name": "invoiceo-1.0.17-windows-setup.exe",
-     "size": 19642934,
-     "size_human": "18.7 MB",
+     "name": "invoiceo-1.0.19-windows-setup.exe",
+     "size": 20452429,
+     "size_human": "19.5 MB",
      "platform": "windows",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-windows-setup.exe"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/invoiceo-1.0.19-windows-setup.exe"
     },
     {
      "name": "Invoiceo-Setup-Windows.exe",
-     "size": 19642934,
-     "size_human": "18.7 MB",
+     "size": 20452429,
+     "size_human": "19.5 MB",
      "platform": "windows",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Setup-Windows.exe"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/Invoiceo-Setup-Windows.exe"
     },
     {
-     "name": "invoiceo-1.0.17-macos.dmg",
-     "size": 34486426,
-     "size_human": "32.9 MB",
+     "name": "invoiceo-1.0.19-macos.dmg",
+     "size": 35410159,
+     "size_human": "33.8 MB",
      "platform": "macos",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/invoiceo-1.0.17-macos.dmg"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/invoiceo-1.0.19-macos.dmg"
     },
     {
      "name": "Invoiceo-macOS.dmg",
-     "size": 34486426,
-     "size_human": "32.9 MB",
+     "size": 35410159,
+     "size_human": "33.8 MB",
      "platform": "macos",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-macOS.dmg"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/Invoiceo-macOS.dmg"
     },
     {
-     "name": "Invoiceo-1.0.17-x86_64.AppImage",
-     "size": 29850104,
-     "size_human": "28.5 MB",
+     "name": "Invoiceo-1.0.19-x86_64.AppImage",
+     "size": 30677496,
+     "size_human": "29.3 MB",
      "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-x86_64.AppImage"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/Invoiceo-1.0.19-x86_64.AppImage"
     },
     {
      "name": "Invoiceo-Linux.AppImage",
-     "size": 29850104,
-     "size_human": "28.5 MB",
+     "size": 30677496,
+     "size_human": "29.3 MB",
      "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Linux.AppImage"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/Invoiceo-Linux.AppImage"
     },
     {
-     "name": "Invoiceo-1.0.17-ubuntu22.deb",
-     "size": 24821398,
-     "size_human": "23.7 MB",
+     "name": "Invoiceo-1.0.19-ubuntu22.deb",
+     "size": 25627098,
+     "size_human": "24.4 MB",
      "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-1.0.17-ubuntu22.deb"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/Invoiceo-1.0.19-ubuntu22.deb"
     },
     {
      "name": "Invoiceo-Linux.deb",
-     "size": 24821398,
-     "size_human": "23.7 MB",
+     "size": 25627098,
+     "size_human": "24.4 MB",
      "platform": "linux",
-     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.17/Invoiceo-Linux.deb"
+     "download_url": "https://github.com/madhanprasath1307/invoiceo/releases/download/v1.0.19/Invoiceo-Linux.deb"
     }
    ],
-   "updated": "2026-12-12",
+   "updated": "2026-12-26",
    "license": "MIT",
    "stars": 3,
    "language": "Dart",
@@ -2113,106 +2113,106 @@
    "developer": "DeepuExplainsAi",
    "repo": "DeepuExplainsAi/ALWAYSWISPR",
    "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
-   "version": "v5.7.5",
+   "version": "v5.8.3",
    "platforms": [
     "android",
     "windows",
     "macos",
     "linux"
    ],
-   "file_size": 406845,
-   "size_human": "397 KB",
-   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.7.5",
-   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-Orb-v5.7.5.apk",
+   "file_size": 420081,
+   "size_human": "410 KB",
+   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.8.3",
+   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-Orb-v5.8.3.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Wispr-Orb-v5.7.5.apk",
-     "size": 406845,
-     "size_human": "397 KB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-Orb-v5.7.5.apk"
+     "name": "Wispr-Orb-v5.8.3.apk",
+     "size": 420081,
+     "size_human": "410 KB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-Orb-v5.8.3.apk"
     },
     {
      "platform": "windows",
-     "name": "Wispr-5.7.5-win-x64.exe",
-     "size": 121742283,
+     "name": "Wispr-5.8.3-win-x64.exe",
+     "size": 121749363,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-win-x64.exe"
     },
     {
      "platform": "macos",
-     "name": "Wispr-5.7.5-mac-arm64.dmg",
-     "size": 121714058,
+     "name": "Wispr-5.8.3-mac-arm64.dmg",
+     "size": 121722362,
      "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-mac-arm64.dmg"
     },
     {
      "platform": "linux",
-     "name": "Wispr-5.7.5-linux-x86_64.AppImage",
-     "size": 126457248,
+     "name": "Wispr-5.8.3-linux-x86_64.AppImage",
+     "size": 126465355,
      "size_human": "120.6 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-linux-x86_64.AppImage"
     }
    ],
    "assets": [
     {
-     "name": "Wispr-Orb-v5.7.5.apk",
-     "size": 406845,
-     "size_human": "397 KB",
+     "name": "Wispr-Orb-v5.8.3.apk",
+     "size": 420081,
+     "size_human": "410 KB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-Orb-v5.7.5.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-Orb-v5.8.3.apk"
     },
     {
-     "name": "Keyboard-Wispr-v5.7.5.apk",
-     "size": 397813,
-     "size_human": "388 KB",
+     "name": "Keyboard-Wispr-v5.8.3.apk",
+     "size": 412069,
+     "size_human": "402 KB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Keyboard-Wispr-v5.7.5.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Keyboard-Wispr-v5.8.3.apk"
     },
     {
-     "name": "Wispr-5.7.5-win-x64.exe",
-     "size": 121742283,
+     "name": "Wispr-5.8.3-win-x64.exe",
+     "size": 121749363,
      "size_human": "116.1 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-win-x64.exe"
     },
     {
-     "name": "Wispr-5.7.5-portable.exe",
-     "size": 110696946,
+     "name": "Wispr-5.8.3-portable.exe",
+     "size": 110712737,
      "size_human": "105.6 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-portable.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-portable.exe"
     },
     {
-     "name": "Wispr-5.7.5-mac-arm64.dmg",
-     "size": 121714058,
+     "name": "Wispr-5.8.3-mac-arm64.dmg",
+     "size": 121722362,
      "size_human": "116.1 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-mac-arm64.dmg"
     },
     {
-     "name": "Wispr-5.7.5-mac-x64.dmg",
-     "size": 125517263,
+     "name": "Wispr-5.8.3-mac-x64.dmg",
+     "size": 125521928,
      "size_human": "119.7 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-mac-x64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-mac-x64.dmg"
     },
     {
-     "name": "Wispr-5.7.5-linux-x86_64.AppImage",
-     "size": 126457248,
+     "name": "Wispr-5.8.3-linux-x86_64.AppImage",
+     "size": 126465355,
      "size_human": "120.6 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-linux-x86_64.AppImage"
     },
     {
-     "name": "Wispr-5.7.5-linux-amd64.deb",
-     "size": 102409472,
+     "name": "Wispr-5.8.3-linux-amd64.deb",
+     "size": 102418352,
      "size_human": "97.7 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.7.5/Wispr-5.7.5-linux-amd64.deb"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-linux-amd64.deb"
     }
    ],
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "license": "Apache-2.0",
    "stars": 2,
    "language": "Kotlin",
@@ -2300,33 +2300,33 @@
    "developer": "AbhijitDeyDev",
    "repo": "AbhijitDeyDev/ipfreetv",
    "repo_url": "https://github.com/AbhijitDeyDev/ipfreetv",
-   "version": "v2.1.0",
+   "version": "v2.1.1",
    "platforms": [
     "android"
    ],
-   "file_size": 32092258,
-   "size_human": "30.6 MB",
-   "release_url": "https://github.com/AbhijitDeyDev/ipfreetv/releases/tag/v2.1.0",
-   "download_url": "https://github.com/AbhijitDeyDev/ipfreetv/releases/download/v2.1.0/ipfreetv-release-v2.1.0-1792262505.apk",
+   "file_size": 32984629,
+   "size_human": "31.5 MB",
+   "release_url": "https://github.com/AbhijitDeyDev/ipfreetv/releases/tag/v2.1.1",
+   "download_url": "https://github.com/AbhijitDeyDev/ipfreetv/releases/download/v2.1.1/ipfreetv-release-v2.1.1-1798317823.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "ipfreetv-release-v2.1.0-1792262505.apk",
-     "size": 32092258,
-     "size_human": "30.6 MB",
-     "download_url": "https://github.com/AbhijitDeyDev/ipfreetv/releases/download/v2.1.0/ipfreetv-release-v2.1.0-1792262505.apk"
+     "name": "ipfreetv-release-v2.1.1-1798317823.apk",
+     "size": 32984629,
+     "size_human": "31.5 MB",
+     "download_url": "https://github.com/AbhijitDeyDev/ipfreetv/releases/download/v2.1.1/ipfreetv-release-v2.1.1-1798317823.apk"
     }
    ],
    "assets": [
     {
-     "name": "ipfreetv-release-v2.1.0-1792262505.apk",
-     "size": 32092258,
-     "size_human": "30.6 MB",
+     "name": "ipfreetv-release-v2.1.1-1798317823.apk",
+     "size": 32984629,
+     "size_human": "31.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/AbhijitDeyDev/ipfreetv/releases/download/v2.1.0/ipfreetv-release-v2.1.0-1792262505.apk"
+     "download_url": "https://github.com/AbhijitDeyDev/ipfreetv/releases/download/v2.1.1/ipfreetv-release-v2.1.1-1798317823.apk"
     }
    ],
-   "updated": "2026-10-17",
+   "updated": "2026-12-26",
    "license": "MIT",
    "stars": 2,
    "language": "TypeScript",
@@ -2338,37 +2338,37 @@
    "developer": "AkashPriyadarshii",
    "repo": "AkashPriyadarshii/kharcha",
    "repo_url": "https://github.com/AkashPriyadarshii/kharcha",
-   "version": "v1.0.7",
+   "version": "v1.0.10",
    "platforms": [
     "android"
    ],
-   "file_size": 48039072,
-   "size_human": "45.8 MB",
-   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.7",
-   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.7/kharcha-v1.0.7-arm64-v8a.apk",
+   "file_size": 10146637,
+   "size_human": "9.7 MB",
+   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.10",
+   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.10/kharcha-v1.0.10-arm64-v8a.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "kharcha-v1.0.7-arm64-v8a.apk",
-     "size": 48039072,
-     "size_human": "45.8 MB",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.7/kharcha-v1.0.7-arm64-v8a.apk"
+     "name": "kharcha-v1.0.10-arm64-v8a.apk",
+     "size": 10146637,
+     "size_human": "9.7 MB",
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.10/kharcha-v1.0.10-arm64-v8a.apk"
     }
    ],
    "assets": [
     {
-     "name": "kharcha-v1.0.7-arm64-v8a.apk",
-     "size": 48039072,
-     "size_human": "45.8 MB",
+     "name": "kharcha-v1.0.10-arm64-v8a.apk",
+     "size": 10146637,
+     "size_human": "9.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.7/kharcha-v1.0.7-arm64-v8a.apk"
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.10/kharcha-v1.0.10-arm64-v8a.apk"
     }
    ],
-   "updated": "2026-12-14",
+   "updated": "2026-12-26",
    "license": "NOASSERTION",
    "stars": 2,
-   "language": "TypeScript",
-   "icon": "https://raw.githubusercontent.com/AkashPriyadarshii/kharcha/main/assets/images/icon.png"
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/AkashPriyadarshii/kharcha/main/app/src/main/res/drawable-nodpi/ic_launcher_monochrome_img.png"
   },
   {
    "name": "Notation Translator",
