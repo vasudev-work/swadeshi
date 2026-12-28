@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:18:25Z",
+ "generated": "2026-12-28T11:30:41Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 49034,
+   "stars": 49048,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-12-24",
    "license": "Apache-2.0",
-   "stars": 6196,
+   "stars": 6205,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -676,7 +676,7 @@
    ],
    "updated": "2026-12-25",
    "license": "GPL-3.0",
-   "stars": 36,
+   "stars": 37,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -4233,37 +4233,37 @@
   },
   {
    "name": "RP Android Apps",
-   "description": "25 free open-source Tamil & English Android apps — Tamilan Keyboard & Store, SMS/Live Guard, Ramesh Radio, Oor Arivippu, PulseEQ, TV Guard, Elderly Launcher, finance, voice & more. Offline-first, no backend, GPL-3.0.",
+   "description": "25 free open-source Tamil & English Android apps — Tamilan Keyboard & Store, SMS/Live Guard, Ramesh Radio, Oor Arivippu, PulseEQ, TV Guard, Elderly Launcher,KP Astrology,finance, voice & more. Offline-first, no backend, GPL-3.0.",
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "secret-message-v1.3.0",
+   "version": "rp-astrology-v0.8.13",
    "platforms": [
     "android"
    ],
-   "file_size": 78801832,
-   "size_human": "75.2 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/secret-message-v1.3.0",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.3.0/Secret-Message-v1.3.0.apk",
+   "file_size": 12189442,
+   "size_human": "11.6 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/rp-astrology-v0.8.13",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-v0.8.13/RP-Astrology-v0.8.13.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Secret-Message-v1.3.0.apk",
-     "size": 78801832,
-     "size_human": "75.2 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.3.0/Secret-Message-v1.3.0.apk"
+     "name": "RP-Astrology-v0.8.13.apk",
+     "size": 12189442,
+     "size_human": "11.6 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-v0.8.13/RP-Astrology-v0.8.13.apk"
     }
    ],
    "assets": [
     {
-     "name": "Secret-Message-v1.3.0.apk",
-     "size": 78801832,
-     "size_human": "75.2 MB",
+     "name": "RP-Astrology-v0.8.13.apk",
+     "size": 12189442,
+     "size_human": "11.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/secret-message-v1.3.0/Secret-Message-v1.3.0.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-v0.8.13/RP-Astrology-v0.8.13.apk"
     }
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-28",
    "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
