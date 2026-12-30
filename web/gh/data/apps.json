@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:59:27Z",
+ "generated": "2026-12-30T10:46:56Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 49069,
+   "stars": 49086,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-12-24",
    "license": "Apache-2.0",
-   "stars": 6211,
+   "stars": 6218,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -290,7 +290,7 @@
    ],
    "updated": "2024-08-15",
    "license": "MIT",
-   "stars": 354,
+   "stars": 355,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/kananinirav/Indian-IPTV-App/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -676,7 +676,7 @@
    ],
    "updated": "2026-12-25",
    "license": "GPL-3.0",
-   "stars": 37,
+   "stars": 38,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/GothwadTech/browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -842,7 +842,7 @@
    ],
    "updated": "2026-11-07",
    "license": "MIT",
-   "stars": 17,
+   "stars": 18,
    "language": "Kotlin",
    "icon": ""
   },
@@ -1687,6 +1687,124 @@
    "icon": "https://raw.githubusercontent.com/abishekvashok/vaccine-finder/main/app/src/main/ic_launcher-playstore.png"
   },
   {
+   "name": "ALWAYSWISPR",
+   "description": "Free open-source AI voice typing app and voice keyboard for Android, Windows, macOS, Linux. Hindi, Hinglish & English speech to text (Whisper).",
+   "developer": "DeepuExplainsAi",
+   "repo": "DeepuExplainsAi/ALWAYSWISPR",
+   "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
+   "version": "v5.9.7",
+   "platforms": [
+    "android",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "file_size": 833984,
+   "size_human": "814 KB",
+   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.9.7",
+   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Advanced-Whisper-Keyboard-v5.9.7.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "Advanced-Whisper-Keyboard-v5.9.7.apk",
+     "size": 833984,
+     "size_human": "814 KB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Advanced-Whisper-Keyboard-v5.9.7.apk"
+    },
+    {
+     "platform": "windows",
+     "name": "Wispr-5.9.7-win-x64.exe",
+     "size": 121758392,
+     "size_human": "116.1 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-win-x64.exe"
+    },
+    {
+     "platform": "macos",
+     "name": "Wispr-5.9.7-mac-arm64.dmg",
+     "size": 121760873,
+     "size_human": "116.1 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-mac-arm64.dmg"
+    },
+    {
+     "platform": "linux",
+     "name": "Wispr-5.9.7-linux-x86_64.AppImage",
+     "size": 126477608,
+     "size_human": "120.6 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-linux-x86_64.AppImage"
+    }
+   ],
+   "assets": [
+    {
+     "name": "Advanced-Whisper-Keyboard-v5.9.7.apk",
+     "size": 833984,
+     "size_human": "814 KB",
+     "platform": "android",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Advanced-Whisper-Keyboard-v5.9.7.apk"
+    },
+    {
+     "name": "Wispr-Orb-v5.9.7.apk",
+     "size": 527962,
+     "size_human": "516 KB",
+     "platform": "android",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-Orb-v5.9.7.apk"
+    },
+    {
+     "name": "Keyboard-Wispr-v5.9.7.apk",
+     "size": 523654,
+     "size_human": "511 KB",
+     "platform": "android",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Keyboard-Wispr-v5.9.7.apk"
+    },
+    {
+     "name": "Wispr-5.9.7-win-x64.exe",
+     "size": 121758392,
+     "size_human": "116.1 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-win-x64.exe"
+    },
+    {
+     "name": "Wispr-5.9.7-portable.exe",
+     "size": 110759993,
+     "size_human": "105.6 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-portable.exe"
+    },
+    {
+     "name": "Wispr-5.9.7-mac-arm64.dmg",
+     "size": 121760873,
+     "size_human": "116.1 MB",
+     "platform": "macos",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-mac-arm64.dmg"
+    },
+    {
+     "name": "Wispr-5.9.7-mac-x64.dmg",
+     "size": 125533764,
+     "size_human": "119.7 MB",
+     "platform": "macos",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-mac-x64.dmg"
+    },
+    {
+     "name": "Wispr-5.9.7-linux-x86_64.AppImage",
+     "size": 126477608,
+     "size_human": "120.6 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-linux-x86_64.AppImage"
+    },
+    {
+     "name": "Wispr-5.9.7-linux-amd64.deb",
+     "size": 102425488,
+     "size_human": "97.7 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-linux-amd64.deb"
+    }
+   ],
+   "updated": "2026-12-30",
+   "license": "Apache-2.0",
+   "stars": 4,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/DeepuExplainsAi/ALWAYSWISPR/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
    "name": "BingleFlix",
    "description": "An Android app allows user to watch, download and share latest-old movies from a range of 9000+ movies & series in english/hindi .",
    "developer": "rachit0904",
@@ -2108,117 +2226,6 @@
    "icon": "https://raw.githubusercontent.com/vaari-dev/aangan/main/docs/icon.png"
   },
   {
-   "name": "ALWAYSWISPR",
-   "description": "Free open-source Wispr Flow alternative: AI voice typing app & voice keyboard for Android, Windows, macOS, Linux. Hindi, Hinglish & English speech to text (Whisper).",
-   "developer": "DeepuExplainsAi",
-   "repo": "DeepuExplainsAi/ALWAYSWISPR",
-   "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
-   "version": "v5.8.3",
-   "platforms": [
-    "android",
-    "windows",
-    "macos",
-    "linux"
-   ],
-   "file_size": 420081,
-   "size_human": "410 KB",
-   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.8.3",
-   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-Orb-v5.8.3.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "Wispr-Orb-v5.8.3.apk",
-     "size": 420081,
-     "size_human": "410 KB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-Orb-v5.8.3.apk"
-    },
-    {
-     "platform": "windows",
-     "name": "Wispr-5.8.3-win-x64.exe",
-     "size": 121749363,
-     "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-win-x64.exe"
-    },
-    {
-     "platform": "macos",
-     "name": "Wispr-5.8.3-mac-arm64.dmg",
-     "size": 121722362,
-     "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-mac-arm64.dmg"
-    },
-    {
-     "platform": "linux",
-     "name": "Wispr-5.8.3-linux-x86_64.AppImage",
-     "size": 126465355,
-     "size_human": "120.6 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-linux-x86_64.AppImage"
-    }
-   ],
-   "assets": [
-    {
-     "name": "Wispr-Orb-v5.8.3.apk",
-     "size": 420081,
-     "size_human": "410 KB",
-     "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-Orb-v5.8.3.apk"
-    },
-    {
-     "name": "Keyboard-Wispr-v5.8.3.apk",
-     "size": 412069,
-     "size_human": "402 KB",
-     "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Keyboard-Wispr-v5.8.3.apk"
-    },
-    {
-     "name": "Wispr-5.8.3-win-x64.exe",
-     "size": 121749363,
-     "size_human": "116.1 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-win-x64.exe"
-    },
-    {
-     "name": "Wispr-5.8.3-portable.exe",
-     "size": 110712737,
-     "size_human": "105.6 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-portable.exe"
-    },
-    {
-     "name": "Wispr-5.8.3-mac-arm64.dmg",
-     "size": 121722362,
-     "size_human": "116.1 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-mac-arm64.dmg"
-    },
-    {
-     "name": "Wispr-5.8.3-mac-x64.dmg",
-     "size": 125521928,
-     "size_human": "119.7 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-mac-x64.dmg"
-    },
-    {
-     "name": "Wispr-5.8.3-linux-x86_64.AppImage",
-     "size": 126465355,
-     "size_human": "120.6 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-linux-x86_64.AppImage"
-    },
-    {
-     "name": "Wispr-5.8.3-linux-amd64.deb",
-     "size": 102418352,
-     "size_human": "97.7 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.8.3/Wispr-5.8.3-linux-amd64.deb"
-    }
-   ],
-   "updated": "2026-12-26",
-   "license": "Apache-2.0",
-   "stars": 2,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/DeepuExplainsAi/ALWAYSWISPR/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
    "name": "BahiKhata",
    "description": "BahiKhata is a modern, 100% offline digital ledger and credit tracking Android app for Indian shopkeepers. Built with React 19, TypeScript, IndexedDB, and Capacitor, it offers zero-rounding-error financial accuracy, multilingual WhatsApp payment reminders (English, Hindi, Bengali), independent te...",
    "developer": "joydeepdas-01",
@@ -2338,33 +2345,40 @@
    "developer": "AkashPriyadarshii",
    "repo": "AkashPriyadarshii/kharcha",
    "repo_url": "https://github.com/AkashPriyadarshii/kharcha",
-   "version": "v1.0.10",
+   "version": "v1.0.11",
    "platforms": [
     "android"
    ],
-   "file_size": 10146637,
-   "size_human": "9.7 MB",
-   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.10",
-   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.10/kharcha-v1.0.10-arm64-v8a.apk",
+   "file_size": 4746814,
+   "size_human": "4.5 MB",
+   "release_url": "https://github.com/AkashPriyadarshii/kharcha/releases/tag/v1.0.11",
+   "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.11/kharcha-v1.0.11-arm64-v8a.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "kharcha-v1.0.10-arm64-v8a.apk",
-     "size": 10146637,
-     "size_human": "9.7 MB",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.10/kharcha-v1.0.10-arm64-v8a.apk"
+     "name": "kharcha-v1.0.11-arm64-v8a.apk",
+     "size": 4746814,
+     "size_human": "4.5 MB",
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.11/kharcha-v1.0.11-arm64-v8a.apk"
     }
    ],
    "assets": [
     {
-     "name": "kharcha-v1.0.10-arm64-v8a.apk",
-     "size": 10146637,
-     "size_human": "9.7 MB",
+     "name": "kharcha-v1.0.11-arm64-v8a.apk",
+     "size": 4746814,
+     "size_human": "4.5 MB",
      "platform": "android",
-     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.10/kharcha-v1.0.10-arm64-v8a.apk"
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.11/kharcha-v1.0.11-arm64-v8a.apk"
+    },
+    {
+     "name": "kharcha-v1.0.11-x86_64.apk",
+     "size": 4785498,
+     "size_human": "4.6 MB",
+     "platform": "android",
+     "download_url": "https://github.com/AkashPriyadarshii/kharcha/releases/download/v1.0.11/kharcha-v1.0.11-x86_64.apk"
     }
    ],
-   "updated": "2026-12-26",
+   "updated": "2026-12-30",
    "license": "NOASSERTION",
    "stars": 2,
    "language": "Kotlin",
@@ -4290,33 +4304,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "sms-guard-v1.1.28",
+   "version": "daily-collection-v1.1",
    "platforms": [
     "android"
    ],
-   "file_size": 1901697,
-   "size_human": "1.8 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/sms-guard-v1.1.28",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.28/SMS-Guard-v1.1.28.apk",
+   "file_size": 12358510,
+   "size_human": "11.8 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/daily-collection-v1.1",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.1/Daily-Collection-v1.1.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "SMS-Guard-v1.1.28.apk",
-     "size": 1901697,
-     "size_human": "1.8 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.28/SMS-Guard-v1.1.28.apk"
+     "name": "Daily-Collection-v1.1.apk",
+     "size": 12358510,
+     "size_human": "11.8 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.1/Daily-Collection-v1.1.apk"
     }
    ],
    "assets": [
     {
-     "name": "SMS-Guard-v1.1.28.apk",
-     "size": 1901697,
-     "size_human": "1.8 MB",
+     "name": "Daily-Collection-v1.1.apk",
+     "size": 12358510,
+     "size_human": "11.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/sms-guard-v1.1.28/SMS-Guard-v1.1.28.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.1/Daily-Collection-v1.1.apk"
     }
    ],
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
