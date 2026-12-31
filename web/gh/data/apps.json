@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:46:56Z",
+ "generated": "2026-12-31T10:55:29Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 49086,
+   "stars": 49109,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-12-24",
    "license": "Apache-2.0",
-   "stars": 6218,
+   "stars": 6220,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -1445,6 +1445,44 @@
    "icon": "https://raw.githubusercontent.com/fin1te/HackOverflow-Android/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
+   "name": "Movix",
+   "description": "🎬 MOVIX - High-Speed 4K Movie & Series Streaming App for Android, Windows & Mac with Universal Multi-Language Regional Audio (Hindi, Tamil, Telugu), Ad-Free Cinema Engine & PWA",
+   "developer": "muthumanikandanb2005-ux",
+   "repo": "muthumanikandanb2005-ux/Movix",
+   "repo_url": "https://github.com/muthumanikandanb2005-ux/Movix",
+   "version": "v2.3.2",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 16001457,
+   "size_human": "15.3 MB",
+   "release_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/tag/v2.3.2",
+   "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "movix-app-v2.3.2.apk",
+     "size": 16001457,
+     "size_human": "15.3 MB",
+     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "movix-app-v2.3.2.apk",
+     "size": 16001457,
+     "size_human": "15.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
+    }
+   ],
+   "updated": "2026-11-24",
+   "license": "",
+   "stars": 7,
+   "language": "TypeScript",
+   "icon": "https://raw.githubusercontent.com/muthumanikandanb2005-ux/Movix/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
    "name": "Promise Keeper",
    "description": "Offline Android app that spots promises you make in WhatsApp (\"kal bhej dunga\", \"I'll call you at 5\") and reminds you. English, Hinglish & Hindi. On-device AI, no internet permission, your messages never leave your phone.",
    "developer": "PixxySynchronous",
@@ -1521,44 +1559,6 @@
    "icon": "https://raw.githubusercontent.com/rajureddi/TurantPay/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
   },
   {
-   "name": "Movix",
-   "description": "🎬 MOVIX - High-Speed 4K Movie & Series Streaming App for Android, Windows & Mac with Universal Multi-Language Regional Audio (Hindi, Tamil, Telugu), Ad-Free Cinema Engine & PWA",
-   "developer": "muthumanikandanb2005-ux",
-   "repo": "muthumanikandanb2005-ux/Movix",
-   "repo_url": "https://github.com/muthumanikandanb2005-ux/Movix",
-   "version": "v2.3.2",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 16001457,
-   "size_human": "15.3 MB",
-   "release_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/tag/v2.3.2",
-   "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "movix-app-v2.3.2.apk",
-     "size": 16001457,
-     "size_human": "15.3 MB",
-     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "movix-app-v2.3.2.apk",
-     "size": 16001457,
-     "size_human": "15.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
-    }
-   ],
-   "updated": "2026-11-24",
-   "license": "",
-   "stars": 6,
-   "language": "TypeScript",
-   "icon": "https://raw.githubusercontent.com/muthumanikandanb2005-ux/Movix/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
    "name": "FresherFlow",
    "description": "Verified jobs, internships, and walk-in opportunities for students and fresh graduates across India.",
    "developer": "FresherFlow",
@@ -1606,9 +1606,127 @@
    ],
    "updated": "2026-12-06",
    "license": "MIT",
-   "stars": 5,
+   "stars": 6,
    "language": "TypeScript",
    "icon": "https://raw.githubusercontent.com/FresherFlow/FresherFlow/main/apps/mobile/assets/icon.png"
+  },
+  {
+   "name": "ALWAYSWISPR",
+   "description": "Free open-source AI voice typing app and voice keyboard for Android, Windows, macOS, Linux. Hindi, Hinglish & English speech to text (Whisper).",
+   "developer": "DeepuExplainsAi",
+   "repo": "DeepuExplainsAi/ALWAYSWISPR",
+   "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
+   "version": "v5.9.14",
+   "platforms": [
+    "android",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "file_size": 839440,
+   "size_human": "820 KB",
+   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.9.14",
+   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Advanced-Whisper-Keyboard-v5.9.14.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "Advanced-Whisper-Keyboard-v5.9.14.apk",
+     "size": 839440,
+     "size_human": "820 KB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Advanced-Whisper-Keyboard-v5.9.14.apk"
+    },
+    {
+     "platform": "windows",
+     "name": "Wispr-5.9.14-win-x64.exe",
+     "size": 121760034,
+     "size_human": "116.1 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-win-x64.exe"
+    },
+    {
+     "platform": "macos",
+     "name": "Wispr-5.9.14-mac-arm64.dmg",
+     "size": 121770921,
+     "size_human": "116.1 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-mac-arm64.dmg"
+    },
+    {
+     "platform": "linux",
+     "name": "Wispr-5.9.14-linux-x86_64.AppImage",
+     "size": 126477778,
+     "size_human": "120.6 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-linux-x86_64.AppImage"
+    }
+   ],
+   "assets": [
+    {
+     "name": "Advanced-Whisper-Keyboard-v5.9.14.apk",
+     "size": 839440,
+     "size_human": "820 KB",
+     "platform": "android",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Advanced-Whisper-Keyboard-v5.9.14.apk"
+    },
+    {
+     "name": "Wispr-Orb-v5.9.14.apk",
+     "size": 532742,
+     "size_human": "520 KB",
+     "platform": "android",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-Orb-v5.9.14.apk"
+    },
+    {
+     "name": "Keyboard-Wispr-v5.9.14.apk",
+     "size": 528830,
+     "size_human": "516 KB",
+     "platform": "android",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Keyboard-Wispr-v5.9.14.apk"
+    },
+    {
+     "name": "Wispr-5.9.14-win-x64.exe",
+     "size": 121760034,
+     "size_human": "116.1 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-win-x64.exe"
+    },
+    {
+     "name": "Wispr-5.9.14-portable.exe",
+     "size": 110726466,
+     "size_human": "105.6 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-portable.exe"
+    },
+    {
+     "name": "Wispr-5.9.14-mac-arm64.dmg",
+     "size": 121770921,
+     "size_human": "116.1 MB",
+     "platform": "macos",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-mac-arm64.dmg"
+    },
+    {
+     "name": "Wispr-5.9.14-mac-x64.dmg",
+     "size": 125532457,
+     "size_human": "119.7 MB",
+     "platform": "macos",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-mac-x64.dmg"
+    },
+    {
+     "name": "Wispr-5.9.14-linux-x86_64.AppImage",
+     "size": 126477778,
+     "size_human": "120.6 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-linux-x86_64.AppImage"
+    },
+    {
+     "name": "Wispr-5.9.14-linux-amd64.deb",
+     "size": 102144580,
+     "size_human": "97.4 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-linux-amd64.deb"
+    }
+   ],
+   "updated": "2026-12-30",
+   "license": "Apache-2.0",
+   "stars": 5,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/DeepuExplainsAi/ALWAYSWISPR/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Truth In Song",
@@ -1685,124 +1803,6 @@
    "stars": 5,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/abishekvashok/vaccine-finder/main/app/src/main/ic_launcher-playstore.png"
-  },
-  {
-   "name": "ALWAYSWISPR",
-   "description": "Free open-source AI voice typing app and voice keyboard for Android, Windows, macOS, Linux. Hindi, Hinglish & English speech to text (Whisper).",
-   "developer": "DeepuExplainsAi",
-   "repo": "DeepuExplainsAi/ALWAYSWISPR",
-   "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
-   "version": "v5.9.7",
-   "platforms": [
-    "android",
-    "windows",
-    "macos",
-    "linux"
-   ],
-   "file_size": 833984,
-   "size_human": "814 KB",
-   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.9.7",
-   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Advanced-Whisper-Keyboard-v5.9.7.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "Advanced-Whisper-Keyboard-v5.9.7.apk",
-     "size": 833984,
-     "size_human": "814 KB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Advanced-Whisper-Keyboard-v5.9.7.apk"
-    },
-    {
-     "platform": "windows",
-     "name": "Wispr-5.9.7-win-x64.exe",
-     "size": 121758392,
-     "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-win-x64.exe"
-    },
-    {
-     "platform": "macos",
-     "name": "Wispr-5.9.7-mac-arm64.dmg",
-     "size": 121760873,
-     "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-mac-arm64.dmg"
-    },
-    {
-     "platform": "linux",
-     "name": "Wispr-5.9.7-linux-x86_64.AppImage",
-     "size": 126477608,
-     "size_human": "120.6 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-linux-x86_64.AppImage"
-    }
-   ],
-   "assets": [
-    {
-     "name": "Advanced-Whisper-Keyboard-v5.9.7.apk",
-     "size": 833984,
-     "size_human": "814 KB",
-     "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Advanced-Whisper-Keyboard-v5.9.7.apk"
-    },
-    {
-     "name": "Wispr-Orb-v5.9.7.apk",
-     "size": 527962,
-     "size_human": "516 KB",
-     "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-Orb-v5.9.7.apk"
-    },
-    {
-     "name": "Keyboard-Wispr-v5.9.7.apk",
-     "size": 523654,
-     "size_human": "511 KB",
-     "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Keyboard-Wispr-v5.9.7.apk"
-    },
-    {
-     "name": "Wispr-5.9.7-win-x64.exe",
-     "size": 121758392,
-     "size_human": "116.1 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-win-x64.exe"
-    },
-    {
-     "name": "Wispr-5.9.7-portable.exe",
-     "size": 110759993,
-     "size_human": "105.6 MB",
-     "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-portable.exe"
-    },
-    {
-     "name": "Wispr-5.9.7-mac-arm64.dmg",
-     "size": 121760873,
-     "size_human": "116.1 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-mac-arm64.dmg"
-    },
-    {
-     "name": "Wispr-5.9.7-mac-x64.dmg",
-     "size": 125533764,
-     "size_human": "119.7 MB",
-     "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-mac-x64.dmg"
-    },
-    {
-     "name": "Wispr-5.9.7-linux-x86_64.AppImage",
-     "size": 126477608,
-     "size_human": "120.6 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-linux-x86_64.AppImage"
-    },
-    {
-     "name": "Wispr-5.9.7-linux-amd64.deb",
-     "size": 102425488,
-     "size_human": "97.7 MB",
-     "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.7/Wispr-5.9.7-linux-amd64.deb"
-    }
-   ],
-   "updated": "2026-12-30",
-   "license": "Apache-2.0",
-   "stars": 4,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/DeepuExplainsAi/ALWAYSWISPR/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "BingleFlix",
@@ -4304,33 +4304,33 @@
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "daily-collection-v1.1",
+   "version": "rp-astrology-v0.8.20",
    "platforms": [
     "android"
    ],
-   "file_size": 12358510,
-   "size_human": "11.8 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/daily-collection-v1.1",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.1/Daily-Collection-v1.1.apk",
+   "file_size": 12304062,
+   "size_human": "11.7 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/rp-astrology-v0.8.20",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-v0.8.20/RP-Astrology-v0.8.20.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Daily-Collection-v1.1.apk",
-     "size": 12358510,
-     "size_human": "11.8 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.1/Daily-Collection-v1.1.apk"
+     "name": "RP-Astrology-v0.8.20.apk",
+     "size": 12304062,
+     "size_human": "11.7 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-v0.8.20/RP-Astrology-v0.8.20.apk"
     }
    ],
    "assets": [
     {
-     "name": "Daily-Collection-v1.1.apk",
-     "size": 12358510,
-     "size_human": "11.8 MB",
+     "name": "RP-Astrology-v0.8.20.apk",
+     "size": 12304062,
+     "size_human": "11.7 MB",
      "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/daily-collection-v1.1/Daily-Collection-v1.1.apk"
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-v0.8.20/RP-Astrology-v0.8.20.apk"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
