@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:06:18Z",
+ "generated": "2027-01-02T10:23:47Z",
  "source": "GitHub Releases",
  "count": 189,
  "apps": [
@@ -144,7 +144,7 @@
    ],
    "updated": "2026-11-24",
    "license": "MIT",
-   "stars": 49132,
+   "stars": 49146,
    "language": "JavaScript",
    "icon": "https://raw.githubusercontent.com/usebruno/bruno/main/packages/bruno-electron/resources/icons/png/16x16.png"
   },
@@ -245,7 +245,7 @@
    ],
    "updated": "2026-12-24",
    "license": "Apache-2.0",
-   "stars": 6228,
+   "stars": 6238,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/celzero/rethink-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -641,40 +641,40 @@
    "developer": "Bansify",
    "repo": "GothwadTech/browser",
    "repo_url": "https://github.com/Bansify/browser",
-   "version": "v1.0.444",
+   "version": "v1.0.464",
    "platforms": [
     "android"
    ],
-   "file_size": 98932231,
-   "size_human": "94.3 MB",
-   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.444",
-   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.444/BansifyBrowser-v1.0.444-arm64-v8a-Release.apk",
+   "file_size": 99186289,
+   "size_human": "94.6 MB",
+   "release_url": "https://github.com/Bansify/browser/releases/tag/v1.0.464",
+   "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.464/BansifyBrowser-v1.0.464-arm64-v8a-Release.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "BansifyBrowser-v1.0.444-arm64-v8a-Release.apk",
-     "size": 98932231,
-     "size_human": "94.3 MB",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.444/BansifyBrowser-v1.0.444-arm64-v8a-Release.apk"
+     "name": "BansifyBrowser-v1.0.464-arm64-v8a-Release.apk",
+     "size": 99186289,
+     "size_human": "94.6 MB",
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.464/BansifyBrowser-v1.0.464-arm64-v8a-Release.apk"
     }
    ],
    "assets": [
     {
-     "name": "BansifyBrowser-v1.0.444-arm64-v8a-Release.apk",
-     "size": 98932231,
-     "size_human": "94.3 MB",
+     "name": "BansifyBrowser-v1.0.464-arm64-v8a-Release.apk",
+     "size": 99186289,
+     "size_human": "94.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.444/BansifyBrowser-v1.0.444-arm64-v8a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.464/BansifyBrowser-v1.0.464-arm64-v8a-Release.apk"
     },
     {
-     "name": "BansifyBrowser-v1.0.444-armeabi-v7a-Release.apk",
-     "size": 95995433,
-     "size_human": "91.5 MB",
+     "name": "BansifyBrowser-v1.0.464-armeabi-v7a-Release.apk",
+     "size": 96249491,
+     "size_human": "91.8 MB",
      "platform": "android",
-     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.444/BansifyBrowser-v1.0.444-armeabi-v7a-Release.apk"
+     "download_url": "https://github.com/Bansify/browser/releases/download/v1.0.464/BansifyBrowser-v1.0.464-armeabi-v7a-Release.apk"
     }
    ],
-   "updated": "2026-12-25",
+   "updated": "2027-01-02",
    "license": "GPL-3.0",
    "stars": 39,
    "language": "Kotlin",
@@ -1288,9 +1288,47 @@
    ],
    "updated": "2026-12-28",
    "license": "",
-   "stars": 9,
+   "stars": 10,
    "language": "",
    "icon": ""
+  },
+  {
+   "name": "Movix",
+   "description": "🎬 MOVIX - High-Speed 4K Movie & Series Streaming App for Android, Windows & Mac with Universal Multi-Language Regional Audio (Hindi, Tamil, Telugu), Ad-Free Cinema Engine & PWA",
+   "developer": "muthumanikandanb2005-ux",
+   "repo": "muthumanikandanb2005-ux/Movix",
+   "repo_url": "https://github.com/muthumanikandanb2005-ux/Movix",
+   "version": "v2.3.2",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 16001457,
+   "size_human": "15.3 MB",
+   "release_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/tag/v2.3.2",
+   "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "movix-app-v2.3.2.apk",
+     "size": 16001457,
+     "size_human": "15.3 MB",
+     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "movix-app-v2.3.2.apk",
+     "size": 16001457,
+     "size_human": "15.3 MB",
+     "platform": "android",
+     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
+    }
+   ],
+   "updated": "2026-11-24",
+   "license": "",
+   "stars": 9,
+   "language": "TypeScript",
+   "icon": "https://raw.githubusercontent.com/muthumanikandanb2005-ux/Movix/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "Krishi Mitra",
@@ -1329,44 +1367,6 @@
    "stars": 8,
    "language": "Kotlin",
    "icon": "https://raw.githubusercontent.com/adword01/Krishi-Mitra/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-  },
-  {
-   "name": "Movix",
-   "description": "🎬 MOVIX - High-Speed 4K Movie & Series Streaming App for Android, Windows & Mac with Universal Multi-Language Regional Audio (Hindi, Tamil, Telugu), Ad-Free Cinema Engine & PWA",
-   "developer": "muthumanikandanb2005-ux",
-   "repo": "muthumanikandanb2005-ux/Movix",
-   "repo_url": "https://github.com/muthumanikandanb2005-ux/Movix",
-   "version": "v2.3.2",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 16001457,
-   "size_human": "15.3 MB",
-   "release_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/tag/v2.3.2",
-   "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "movix-app-v2.3.2.apk",
-     "size": 16001457,
-     "size_human": "15.3 MB",
-     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "movix-app-v2.3.2.apk",
-     "size": 16001457,
-     "size_human": "15.3 MB",
-     "platform": "android",
-     "download_url": "https://github.com/muthumanikandanb2005-ux/Movix/releases/download/v2.3.2/movix-app-v2.3.2.apk"
-    }
-   ],
-   "updated": "2026-11-24",
-   "license": "",
-   "stars": 8,
-   "language": "TypeScript",
-   "icon": "https://raw.githubusercontent.com/muthumanikandanb2005-ux/Movix/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
    "name": "QRail Apk",
@@ -1612,117 +1612,117 @@
   },
   {
    "name": "ALWAYSWISPR",
-   "description": "Free open-source AI voice typing app and voice keyboard for Android, Windows, macOS, Linux. Hindi, Hinglish & English speech to text (Whisper).",
+   "description": "Free, open-source AI voice typing app and voice keyboard for Android, Windows, macOS and Linux. Hindi, Hinglish, English and 70+ more languages; works even offline with built-in ASR. AI keyboard,Better than Wispr Flow, Open wispr and any voice dictation app.",
    "developer": "DeepuExplainsAi",
    "repo": "DeepuExplainsAi/ALWAYSWISPR",
    "repo_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR",
-   "version": "v5.9.14",
+   "version": "v5.10.3",
    "platforms": [
     "android",
     "windows",
     "macos",
     "linux"
    ],
-   "file_size": 839440,
-   "size_human": "820 KB",
-   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.9.14",
-   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Advanced-Whisper-Keyboard-v5.9.14.apk",
+   "file_size": 38983360,
+   "size_human": "37.2 MB",
+   "release_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/tag/v5.10.3",
+   "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Advanced-Whisper-Keyboard-v5.10.3.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Advanced-Whisper-Keyboard-v5.9.14.apk",
-     "size": 839440,
-     "size_human": "820 KB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Advanced-Whisper-Keyboard-v5.9.14.apk"
+     "name": "Advanced-Whisper-Keyboard-v5.10.3.apk",
+     "size": 38983360,
+     "size_human": "37.2 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Advanced-Whisper-Keyboard-v5.10.3.apk"
     },
     {
      "platform": "windows",
-     "name": "Wispr-5.9.14-win-x64.exe",
-     "size": 121760034,
-     "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-win-x64.exe"
+     "name": "Always-Wispr-5.10.3-win-x64.exe",
+     "size": 155387577,
+     "size_human": "148.2 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-win-x64.exe"
     },
     {
      "platform": "macos",
-     "name": "Wispr-5.9.14-mac-arm64.dmg",
-     "size": 121770921,
-     "size_human": "116.1 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-mac-arm64.dmg"
+     "name": "Always-Wispr-5.10.3-mac-arm64.dmg",
+     "size": 155891304,
+     "size_human": "148.7 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-mac-arm64.dmg"
     },
     {
      "platform": "linux",
-     "name": "Wispr-5.9.14-linux-x86_64.AppImage",
-     "size": 126477778,
-     "size_human": "120.6 MB",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-linux-x86_64.AppImage"
+     "name": "Always-Wispr-5.10.3-linux-x86_64.AppImage",
+     "size": 160661229,
+     "size_human": "153.2 MB",
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-linux-x86_64.AppImage"
     }
    ],
    "assets": [
     {
-     "name": "Advanced-Whisper-Keyboard-v5.9.14.apk",
-     "size": 839440,
-     "size_human": "820 KB",
+     "name": "Advanced-Whisper-Keyboard-v5.10.3.apk",
+     "size": 38983360,
+     "size_human": "37.2 MB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Advanced-Whisper-Keyboard-v5.9.14.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Advanced-Whisper-Keyboard-v5.10.3.apk"
     },
     {
-     "name": "Wispr-Orb-v5.9.14.apk",
-     "size": 532742,
-     "size_human": "520 KB",
+     "name": "Wispr-Orb-v5.10.3.apk",
+     "size": 38682550,
+     "size_human": "36.9 MB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-Orb-v5.9.14.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Wispr-Orb-v5.10.3.apk"
     },
     {
-     "name": "Keyboard-Wispr-v5.9.14.apk",
-     "size": 528830,
-     "size_human": "516 KB",
+     "name": "Keyboard-Wispr-v5.10.3.apk",
+     "size": 38681930,
+     "size_human": "36.9 MB",
      "platform": "android",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Keyboard-Wispr-v5.9.14.apk"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Keyboard-Wispr-v5.10.3.apk"
     },
     {
-     "name": "Wispr-5.9.14-win-x64.exe",
-     "size": 121760034,
-     "size_human": "116.1 MB",
+     "name": "Always-Wispr-5.10.3-win-x64.exe",
+     "size": 155387577,
+     "size_human": "148.2 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-win-x64.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-win-x64.exe"
     },
     {
-     "name": "Wispr-5.9.14-portable.exe",
-     "size": 110726466,
-     "size_human": "105.6 MB",
+     "name": "Always-Wispr-5.10.3-portable.exe",
+     "size": 144375440,
+     "size_human": "137.7 MB",
      "platform": "windows",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-portable.exe"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-portable.exe"
     },
     {
-     "name": "Wispr-5.9.14-mac-arm64.dmg",
-     "size": 121770921,
-     "size_human": "116.1 MB",
+     "name": "Always-Wispr-5.10.3-mac-arm64.dmg",
+     "size": 155891304,
+     "size_human": "148.7 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-mac-arm64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-mac-arm64.dmg"
     },
     {
-     "name": "Wispr-5.9.14-mac-x64.dmg",
-     "size": 125532457,
-     "size_human": "119.7 MB",
+     "name": "Always-Wispr-5.10.3-mac-x64.dmg",
+     "size": 159677421,
+     "size_human": "152.3 MB",
      "platform": "macos",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-mac-x64.dmg"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-mac-x64.dmg"
     },
     {
-     "name": "Wispr-5.9.14-linux-x86_64.AppImage",
-     "size": 126477778,
-     "size_human": "120.6 MB",
+     "name": "Always-Wispr-5.10.3-linux-x86_64.AppImage",
+     "size": 160661229,
+     "size_human": "153.2 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-linux-x86_64.AppImage"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-linux-x86_64.AppImage"
     },
     {
-     "name": "Wispr-5.9.14-linux-amd64.deb",
-     "size": 102144580,
-     "size_human": "97.4 MB",
+     "name": "Always-Wispr-5.10.3-linux-amd64.deb",
+     "size": 136623468,
+     "size_human": "130.3 MB",
      "platform": "linux",
-     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.9.14/Wispr-5.9.14-linux-amd64.deb"
+     "download_url": "https://github.com/DeepuExplainsAi/ALWAYSWISPR/releases/download/v5.10.3/Always-Wispr-5.10.3-linux-amd64.deb"
     }
    ],
-   "updated": "2026-12-30",
+   "updated": "2027-01-02",
    "license": "Apache-2.0",
    "stars": 5,
    "language": "Kotlin",
@@ -1881,82 +1881,6 @@
    "icon": "https://raw.githubusercontent.com/shaheennamboori/CovidHotspotsKerala/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
-   "name": "ScreenSaathi",
-   "description": "Open-source AI copilot for Android: understands the live screen via the Accessibility API, resolves the exact UI element you need in natural language (Hindi, Tamil, English), and visually guides you to it — built for people who find modern app UIs hard to navigate.",
-   "developer": "NITISH-R-G",
-   "repo": "NITISH-R-G/ScreenSaathi",
-   "repo_url": "https://github.com/NITISH-R-G/ScreenSaathi",
-   "version": "v0.1.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 6482762,
-   "size_human": "6.2 MB",
-   "release_url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/tag/v0.1.0",
-   "download_url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/download/v0.1.0/ScreenSaathi-v0.1.0-debug.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "ScreenSaathi-v0.1.0-debug.apk",
-     "size": 6482762,
-     "size_human": "6.2 MB",
-     "download_url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/download/v0.1.0/ScreenSaathi-v0.1.0-debug.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "ScreenSaathi-v0.1.0-debug.apk",
-     "size": 6482762,
-     "size_human": "6.2 MB",
-     "platform": "android",
-     "download_url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/download/v0.1.0/ScreenSaathi-v0.1.0-debug.apk"
-    }
-   ],
-   "updated": "2026-08-12",
-   "license": "MIT",
-   "stars": 4,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/NITISH-R-G/ScreenSaathi/main/site/assets/icon-192.png"
-  },
-  {
-   "name": "Echolite Android",
-   "description": "Echolite is a lightweight music streaming app for Android, designed to provide a simple and efficient listening experience, especially for Indian songs. 🇮🇳",
-   "developer": "dilipsuthar264",
-   "repo": "dilipsuthar264/echolite-android",
-   "repo_url": "https://github.com/dilipsuthar264/echolite-android",
-   "version": "v1.0",
-   "platforms": [
-    "android"
-   ],
-   "file_size": 12374911,
-   "size_human": "11.8 MB",
-   "release_url": "https://github.com/dilipsuthar264/echolite-android/releases/tag/v1.0",
-   "download_url": "https://github.com/dilipsuthar264/echolite-android/releases/download/v1.0/echolite_v1.0.apk",
-   "downloads": [
-    {
-     "platform": "android",
-     "name": "echolite_v1.0.apk",
-     "size": 12374911,
-     "size_human": "11.8 MB",
-     "download_url": "https://github.com/dilipsuthar264/echolite-android/releases/download/v1.0/echolite_v1.0.apk"
-    }
-   ],
-   "assets": [
-    {
-     "name": "echolite_v1.0.apk",
-     "size": 12374911,
-     "size_human": "11.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/dilipsuthar264/echolite-android/releases/download/v1.0/echolite_v1.0.apk"
-    }
-   ],
-   "updated": "2025-04-07",
-   "license": "GPL-3.0",
-   "stars": 3,
-   "language": "Kotlin",
-   "icon": "https://raw.githubusercontent.com/dilipsuthar264/echolite-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
-  },
-  {
    "name": "Invoiceo",
    "description": "Invoiceo: free offline billing and GST invoice software for Windows, macOS and Linux (based on Invoiso, MIT)",
    "developer": "madhanprasath1307",
@@ -2055,9 +1979,85 @@
    ],
    "updated": "2026-12-28",
    "license": "MIT",
-   "stars": 3,
+   "stars": 4,
    "language": "Dart",
    "icon": "https://raw.githubusercontent.com/madhanprasath1307/invoiceo/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+   "name": "ScreenSaathi",
+   "description": "Open-source AI copilot for Android: understands the live screen via the Accessibility API, resolves the exact UI element you need in natural language (Hindi, Tamil, English), and visually guides you to it — built for people who find modern app UIs hard to navigate.",
+   "developer": "NITISH-R-G",
+   "repo": "NITISH-R-G/ScreenSaathi",
+   "repo_url": "https://github.com/NITISH-R-G/ScreenSaathi",
+   "version": "v0.1.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 6482762,
+   "size_human": "6.2 MB",
+   "release_url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/tag/v0.1.0",
+   "download_url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/download/v0.1.0/ScreenSaathi-v0.1.0-debug.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "ScreenSaathi-v0.1.0-debug.apk",
+     "size": 6482762,
+     "size_human": "6.2 MB",
+     "download_url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/download/v0.1.0/ScreenSaathi-v0.1.0-debug.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "ScreenSaathi-v0.1.0-debug.apk",
+     "size": 6482762,
+     "size_human": "6.2 MB",
+     "platform": "android",
+     "download_url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/download/v0.1.0/ScreenSaathi-v0.1.0-debug.apk"
+    }
+   ],
+   "updated": "2026-08-12",
+   "license": "MIT",
+   "stars": 4,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/NITISH-R-G/ScreenSaathi/main/site/assets/icon-192.png"
+  },
+  {
+   "name": "Echolite Android",
+   "description": "Echolite is a lightweight music streaming app for Android, designed to provide a simple and efficient listening experience, especially for Indian songs. 🇮🇳",
+   "developer": "dilipsuthar264",
+   "repo": "dilipsuthar264/echolite-android",
+   "repo_url": "https://github.com/dilipsuthar264/echolite-android",
+   "version": "v1.0",
+   "platforms": [
+    "android"
+   ],
+   "file_size": 12374911,
+   "size_human": "11.8 MB",
+   "release_url": "https://github.com/dilipsuthar264/echolite-android/releases/tag/v1.0",
+   "download_url": "https://github.com/dilipsuthar264/echolite-android/releases/download/v1.0/echolite_v1.0.apk",
+   "downloads": [
+    {
+     "platform": "android",
+     "name": "echolite_v1.0.apk",
+     "size": 12374911,
+     "size_human": "11.8 MB",
+     "download_url": "https://github.com/dilipsuthar264/echolite-android/releases/download/v1.0/echolite_v1.0.apk"
+    }
+   ],
+   "assets": [
+    {
+     "name": "echolite_v1.0.apk",
+     "size": 12374911,
+     "size_human": "11.8 MB",
+     "platform": "android",
+     "download_url": "https://github.com/dilipsuthar264/echolite-android/releases/download/v1.0/echolite_v1.0.apk"
+    }
+   ],
+   "updated": "2025-04-07",
+   "license": "GPL-3.0",
+   "stars": 3,
+   "language": "Kotlin",
+   "icon": "https://raw.githubusercontent.com/dilipsuthar264/echolite-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
   },
   {
    "name": "NeoFit",
@@ -4300,37 +4300,52 @@
   },
   {
    "name": "RP Android Apps",
-   "description": "25 free open-source Tamil & English Android apps — Tamilan Keyboard & Store, SMS/Live Guard, Ramesh Radio, Oor Arivippu, PulseEQ, TV Guard, Elderly Launcher,KP Astrology,finance, voice & more. Offline-first, no backend, GPL-3.0.",
+   "description": "26 free open-source Tamil & English Android apps — Tamilan Keyboard & Store, SMS/Live Guard, Ramesh Radio, Oor Arivippu, PulseEQ, TV Guard, Elderly Launcher,KP Astrology,finance, voice & more. Offline-first, no backend, GPL-3.0.",
    "developer": "universalrp2003",
    "repo": "universalrp2003/RP-Android-Apps",
    "repo_url": "https://github.com/universalrp2003/RP-Android-Apps",
-   "version": "live-guard-v3.24",
+   "version": "rp-astrology-desktop-v0.8.27",
    "platforms": [
-    "android"
+    "windows",
+    "linux"
    ],
-   "file_size": 2924168,
-   "size_human": "2.8 MB",
-   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/live-guard-v3.24",
-   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.24/CleanSweep-v3.24.apk",
+   "file_size": 64741504,
+   "size_human": "61.7 MB",
+   "release_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/tag/rp-astrology-desktop-v0.8.27",
+   "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-desktop-v0.8.27/RP-Astrology-Desktop-0.8.27-windows-x64.msi",
    "downloads": [
     {
-     "platform": "android",
-     "name": "CleanSweep-v3.24.apk",
-     "size": 2924168,
-     "size_human": "2.8 MB",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.24/CleanSweep-v3.24.apk"
+     "platform": "windows",
+     "name": "RP-Astrology-Desktop-0.8.27-windows-x64.msi",
+     "size": 64741504,
+     "size_human": "61.7 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-desktop-v0.8.27/RP-Astrology-Desktop-0.8.27-windows-x64.msi"
+    },
+    {
+     "platform": "linux",
+     "name": "RP-Astrology-Desktop-0.8.27-linux-x64.deb",
+     "size": 60986382,
+     "size_human": "58.2 MB",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-desktop-v0.8.27/RP-Astrology-Desktop-0.8.27-linux-x64.deb"
     }
    ],
    "assets": [
     {
-     "name": "CleanSweep-v3.24.apk",
-     "size": 2924168,
-     "size_human": "2.8 MB",
-     "platform": "android",
-     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/live-guard-v3.24/CleanSweep-v3.24.apk"
+     "name": "RP-Astrology-Desktop-0.8.27-windows-x64.msi",
+     "size": 64741504,
+     "size_human": "61.7 MB",
+     "platform": "windows",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-desktop-v0.8.27/RP-Astrology-Desktop-0.8.27-windows-x64.msi"
+    },
+    {
+     "name": "RP-Astrology-Desktop-0.8.27-linux-x64.deb",
+     "size": 60986382,
+     "size_human": "58.2 MB",
+     "platform": "linux",
+     "download_url": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/rp-astrology-desktop-v0.8.27/RP-Astrology-Desktop-0.8.27-linux-x64.deb"
     }
    ],
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "license": "GPL-3.0",
    "stars": 1,
    "language": "Kotlin",
@@ -7123,37 +7138,37 @@
    "developer": "sudharamachandranrajeev",
    "repo": "sudharamachandranrajeev/paattu-music-player",
    "repo_url": "https://github.com/sudharamachandranrajeev/paattu-music-player",
-   "version": "v1.2.0",
+   "version": "v1.5.0",
    "platforms": [
     "android"
    ],
-   "file_size": 76643968,
-   "size_human": "73.1 MB",
-   "release_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/tag/v1.2.0",
-   "download_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/download/v1.2.0/Paattu-1.2.0-android.apk",
+   "file_size": 78508209,
+   "size_human": "74.9 MB",
+   "release_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/tag/v1.5.0",
+   "download_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/download/v1.5.0/Paattu-1.5.0-android.apk",
    "downloads": [
     {
      "platform": "android",
-     "name": "Paattu-1.2.0-android.apk",
-     "size": 76643968,
-     "size_human": "73.1 MB",
-     "download_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/download/v1.2.0/Paattu-1.2.0-android.apk"
+     "name": "Paattu-1.5.0-android.apk",
+     "size": 78508209,
+     "size_human": "74.9 MB",
+     "download_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/download/v1.5.0/Paattu-1.5.0-android.apk"
     }
    ],
    "assets": [
     {
-     "name": "Paattu-1.2.0-android.apk",
-     "size": 76643968,
-     "size_human": "73.1 MB",
+     "name": "Paattu-1.5.0-android.apk",
+     "size": 78508209,
+     "size_human": "74.9 MB",
      "platform": "android",
-     "download_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/download/v1.2.0/Paattu-1.2.0-android.apk"
+     "download_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/download/v1.5.0/Paattu-1.5.0-android.apk"
     },
     {
-     "name": "Paattu-1.2.0-android-tv.apk",
-     "size": 50151044,
-     "size_human": "47.8 MB",
+     "name": "Paattu-1.5.0-android-tv.apk",
+     "size": 52015285,
+     "size_human": "49.6 MB",
      "platform": "android",
-     "download_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/download/v1.2.0/Paattu-1.2.0-android-tv.apk"
+     "download_url": "https://github.com/sudharamachandranrajeev/paattu-music-player/releases/download/v1.5.0/Paattu-1.5.0-android-tv.apk"
     }
    ],
    "updated": "2027-01-01",
